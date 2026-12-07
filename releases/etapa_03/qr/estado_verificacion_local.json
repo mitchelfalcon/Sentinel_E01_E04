@@ -1,0 +1,14 @@
+[
+  {
+    "target": "https://github.com/mitchelfalcon/Sentinel_E01_E04",
+    "http_status": null,
+    "state": "no verificable: HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /mitchelfalcon/Sentinel_E01_E04 (Caused by NameResolutionError(\"HTTPSConnection(host='github.com', port=443): Failed to resolve 'github.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "fragment_present": null
+  },
+  {
+    "target": "https://github.com/mitchelfalcon/Sentinel_E01_E04#video-demostrativo",
+    "http_status": null,
+    "state": "no verificable: HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /mitchelfalcon/Sentinel_E01_E04 (Caused by NameResolutionError(\"HTTPSConnection(host='github.com', port=443): Failed to resolve 'github.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "fragment_present": null
+  }
+]

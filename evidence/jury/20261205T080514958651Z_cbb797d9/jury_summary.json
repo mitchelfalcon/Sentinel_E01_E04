@@ -1,0 +1,134 @@
+{
+  "scope": "FULL_INTEGRATED",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Windows-10-10.0.19045-SP0"
+  },
+  "elapsed_seconds": 26.815307500000927,
+  "steps": [
+    {
+      "name": "rf_tests",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-m",
+        "unittest",
+        "lab_sentinel.test_models",
+        "-v"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.608159199997317,
+      "log": "rf_tests.log"
+    },
+    {
+      "name": "rf_virtual",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-m",
+        "lab_sentinel.run",
+        "--output-root",
+        "C:\\Users\\naile\\source\\repos\\sentinel_integrado\\runs\\jury\\20261205T080514958651Z_cbb797d9\\rf"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.8658502999969642,
+      "log": "rf_virtual.log"
+    },
+    {
+      "name": "main_tests",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.6627665999985766,
+      "log": "main_tests.log"
+    },
+    {
+      "name": "legacy_tests",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "legacy/e01_e02/tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 7.842059799997514,
+      "log": "legacy_tests.log"
+    },
+    {
+      "name": "observed_integrity",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-m",
+        "scripts.verify_data_integrity"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.11634079999930691,
+      "log": "observed_integrity.log"
+    },
+    {
+      "name": "e_experiments",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "scripts/run_experiments.py",
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E04-S",
+        "--seed",
+        "42",
+        "--seed-e04-s",
+        "20261123",
+        "--count",
+        "100",
+        "--n",
+        "200",
+        "--output-root",
+        "C:\\Users\\naile\\source\\repos\\sentinel_integrado\\runs\\jury\\20261205T080514958651Z_cbb797d9\\e"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 10.972687299999961,
+      "log": "e_experiments.log"
+    },
+    {
+      "name": "g_experiments",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "scripts/run_g_simulations.py",
+        "all",
+        "--output-root",
+        "C:\\Users\\naile\\source\\repos\\sentinel_integrado\\runs\\jury\\20261205T080514958651Z_cbb797d9\\g"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.4662747000002128,
+      "log": "g_experiments.log"
+    }
+  ],
+  "verification": {
+    "rf": {
+      "files": 10,
+      "verified": true,
+      "differences": []
+    },
+    "g": {
+      "files": 24,
+      "verified": true,
+      "differences": []
+    },
+    "e": {
+      "manifests": 5,
+      "listed_entries_verified": 13,
+      "coverage": "listed files; outer jury manifest covers all generated files"
+    }
+  },
+  "error": null,
+  "exit_code": 0
+}

@@ -1,0 +1,23 @@
+{
+  "provenance": "MOD_EXPLORATORY_NO_RF_NO_PEOPLE",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "mesh_events": 4000,
+  "mesh_scenarios": 8,
+  "detector_windows": 40000,
+  "detector_scenarios": 24,
+  "data_toa_ms": 56.57599999999999,
+  "ack10_toa_ms": 41.215999999999994,
+  "ack12_toa_ms": 41.215999999999994,
+  "source_sha256": {
+    "measure.py": "d8fed060490962297795b5d63ceadfea0cd11459a29827f89eb1a3edae142a6b",
+    "detector.py": "e060a590c7ae61329d6bda4154385c5543f9502d4e215ed1632803cbb0a554fc",
+    "mesh.py": "92de568367a6827f09b257d1d73f63ebae107ecc168f5abd86b24eff767eb968",
+    "__main__.py": "04dfd07d3878fe060e013ce116ce4f4f93a05ff43f9a19f90c2353d3caf2b5d1",
+    "__init__.py": "51c6495c30fc39a14d3f91a66d6f89c6e2b2ee44187e7a4ccc74352666f56637",
+    "protocol.py": "01c9c020612aecfe2bb347119a93e7c86610948b1bfb16474439cdf9bd638e60",
+    "audit.py": "db5bb9d14c8edff85fb7ffafe182306ae0c3ee0d440833dc6afcb82285916c27"
+  },
+  "reference_radio_sha256": "0e7f82b4218d4d9fb6af062cd3ca358bce5a1c5f50d1e0b24e403b2b18bb5f97",
+  "physical_validations": false
+}

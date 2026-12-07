@@ -1,0 +1,206 @@
+{
+  "nominal": [
+    {
+      "step": 1,
+      "state": "DETECT",
+      "attempt": 0,
+      "reason": "synthetic trigger"
+    },
+    {
+      "step": 2,
+      "state": "TX",
+      "attempt": 1,
+      "reason": "virtual frame"
+    },
+    {
+      "step": 3,
+      "state": "WAIT_ACK",
+      "attempt": 1,
+      "reason": "virtual receiver"
+    },
+    {
+      "step": 4,
+      "state": "SUCCESS",
+      "attempt": 1,
+      "reason": "valid virtual ACK"
+    }
+  ],
+  "retry": [
+    {
+      "step": 1,
+      "state": "DETECT",
+      "attempt": 0,
+      "reason": "synthetic trigger"
+    },
+    {
+      "step": 2,
+      "state": "TX",
+      "attempt": 1,
+      "reason": "virtual frame"
+    },
+    {
+      "step": 3,
+      "state": "WAIT_ACK",
+      "attempt": 1,
+      "reason": "virtual receiver"
+    },
+    {
+      "step": 4,
+      "state": "RETRY",
+      "attempt": 1,
+      "reason": "timeout"
+    },
+    {
+      "step": 5,
+      "state": "TX",
+      "attempt": 2,
+      "reason": "virtual frame"
+    },
+    {
+      "step": 6,
+      "state": "WAIT_ACK",
+      "attempt": 2,
+      "reason": "virtual receiver"
+    },
+    {
+      "step": 7,
+      "state": "SUCCESS",
+      "attempt": 2,
+      "reason": "valid virtual ACK"
+    }
+  ],
+  "ack_invalid": [
+    {
+      "step": 1,
+      "state": "DETECT",
+      "attempt": 0,
+      "reason": "synthetic trigger"
+    },
+    {
+      "step": 2,
+      "state": "TX",
+      "attempt": 1,
+      "reason": "virtual frame"
+    },
+    {
+      "step": 3,
+      "state": "WAIT_ACK",
+      "attempt": 1,
+      "reason": "virtual receiver"
+    },
+    {
+      "step": 4,
+      "state": "RETRY",
+      "attempt": 1,
+      "reason": "bad_ack"
+    },
+    {
+      "step": 5,
+      "state": "TX",
+      "attempt": 2,
+      "reason": "virtual frame"
+    },
+    {
+      "step": 6,
+      "state": "WAIT_ACK",
+      "attempt": 2,
+      "reason": "virtual receiver"
+    },
+    {
+      "step": 7,
+      "state": "SUCCESS",
+      "attempt": 2,
+      "reason": "valid virtual ACK"
+    }
+  ],
+  "link_loss": [
+    {
+      "step": 1,
+      "state": "DETECT",
+      "attempt": 0,
+      "reason": "synthetic trigger"
+    },
+    {
+      "step": 2,
+      "state": "TX",
+      "attempt": 1,
+      "reason": "virtual frame"
+    },
+    {
+      "step": 3,
+      "state": "WAIT_ACK",
+      "attempt": 1,
+      "reason": "virtual receiver"
+    },
+    {
+      "step": 4,
+      "state": "RETRY",
+      "attempt": 1,
+      "reason": "timeout"
+    },
+    {
+      "step": 5,
+      "state": "TX",
+      "attempt": 2,
+      "reason": "virtual frame"
+    },
+    {
+      "step": 6,
+      "state": "WAIT_ACK",
+      "attempt": 2,
+      "reason": "virtual receiver"
+    },
+    {
+      "step": 7,
+      "state": "RETRY",
+      "attempt": 2,
+      "reason": "timeout"
+    },
+    {
+      "step": 8,
+      "state": "TX",
+      "attempt": 3,
+      "reason": "virtual frame"
+    },
+    {
+      "step": 9,
+      "state": "WAIT_ACK",
+      "attempt": 3,
+      "reason": "virtual receiver"
+    },
+    {
+      "step": 10,
+      "state": "FAILED",
+      "attempt": 3,
+      "reason": "attempts exhausted or input ended"
+    }
+  ],
+  "low_battery": [
+    {
+      "step": 1,
+      "state": "DETECT",
+      "attempt": 0,
+      "reason": "synthetic trigger"
+    },
+    {
+      "step": 2,
+      "state": "FAILED",
+      "attempt": 0,
+      "reason": "battery guard"
+    }
+  ],
+  "radio_fault": [
+    {
+      "step": 1,
+      "state": "DETECT",
+      "attempt": 0,
+      "reason": "synthetic trigger"
+    },
+    {
+      "step": 2,
+      "state": "FAILED",
+      "attempt": 0,
+      "reason": "radio unavailable"
+    }
+  ]
+}

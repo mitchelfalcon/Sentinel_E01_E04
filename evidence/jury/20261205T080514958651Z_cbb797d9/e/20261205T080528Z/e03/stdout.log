@@ -1,0 +1,26 @@
+{
+  "directa": {
+    "procedencia": "MEDIDO_HTTP_LOCALHOST_REPETICION",
+    "n": 60,
+    "confirmados": 60,
+    "pdr_pct": 100.0,
+    "p50_ms": 1.249,
+    "p95_ms": 5.826,
+    "ic95_wilson_pct": [
+      93.98,
+      100.0
+    ]
+  },
+  "dos_relays": {
+    "procedencia": "MEDIDO_HTTP_LOCALHOST_REPETICION",
+    "n": 60,
+    "confirmados": 60,
+    "pdr_pct": 100.0,
+    "p50_ms": 4.006,
+    "p95_ms": 12.866,
+    "ic95_wilson_pct": [
+      93.98,
+      100.0
+    ]
+  }
+}

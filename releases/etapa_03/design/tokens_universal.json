@@ -1,0 +1,59 @@
+{
+  "color": {
+    "navy": "#082747",
+    "cherry": "#B30732",
+    "ink": "#152B41",
+    "muted": "#52677F",
+    "line": "#D5DFE8",
+    "surface": "#F2F6FA",
+    "alertSurface": "#FBEFF2",
+    "white": "#FFFFFF",
+    "simulation": "#8299B0",
+    "calculation": "#3E6383",
+    "pending": "#B30732"
+  },
+  "typography": {
+    "family": "Arial, Arimo, Helvetica, sans-serif",
+    "mono": "DejaVu Sans Mono, monospace",
+    "display": "38pt",
+    "h1": "24pt",
+    "h2": "15pt",
+    "body": "10.5pt",
+    "caption": "8.5pt",
+    "screenBody": "15px",
+    "screenDisplay": "64px",
+    "screenChapter": "27px",
+    "printDisplay": "43pt",
+    "printChapter": "21pt",
+    "printBodyGraphic": "10.2pt",
+    "printBodyText": "11.25pt",
+    "printSubheading": "12.5pt",
+    "printTable": "8.8pt",
+    "printTableText": "9.5pt",
+    "printCaption": "8.2pt"
+  },
+  "spacing": {
+    "unit": "4px",
+    "xs": "4px",
+    "sm": "8px",
+    "md": "16px",
+    "lg": "24px",
+    "xl": "32px"
+  },
+  "geometry": {
+    "radius": "8px",
+    "border": "1px",
+    "accent": "3px",
+    "line": "2px",
+    "diagramArrow": "2px solid navy",
+    "pendingArrow": "2px dashed cherry"
+  },
+  "evidence": {
+    "OBS": "azul marino sólido; observado software/LAN",
+    "MOD": "azul secundario; simulación",
+    "CALC": "contorno azul; cálculo",
+    "EST": "contorno cherry; estimación",
+    "PROP": "línea azul discontinua; propuesta",
+    "PEND": "fondo rosa claro y borde cherry discontinuo; pendiente"
+  }
+}

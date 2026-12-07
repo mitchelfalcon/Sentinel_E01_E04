@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+<rect width="960" height="560" fill="#fcfafb"/>
+<g font-family="Arial,sans-serif" fill="#253d60">
+<text x="32" y="40" font-weight="bold" font-size="25">Multihop | NLOS</text>
+<text x="32" y="68" fill="#873b63" font-size="15">SENTINEL | Modelo exploratorio, no RF / no hardware</text>
+<path d="M96 436.0 H876" stroke="#ded8df"/><text x="84" y="440.0" font-size="13" text-anchor="end">0</text>
+<path d="M96 370.0 H876" stroke="#ded8df"/><text x="84" y="374.0" font-size="13" text-anchor="end">20</text>
+<path d="M96 304.0 H876" stroke="#ded8df"/><text x="84" y="308.0" font-size="13" text-anchor="end">40</text>
+<path d="M96 238.0 H876" stroke="#ded8df"/><text x="84" y="242.0" font-size="13" text-anchor="end">60</text>
+<path d="M96 172.0 H876" stroke="#ded8df"/><text x="84" y="176.0" font-size="13" text-anchor="end">80</text>
+<path d="M96 106.0 H876" stroke="#ded8df"/><text x="84" y="110.0" font-size="13" text-anchor="end">100</text>
+<text x="96.0" y="460" text-anchor="middle" font-size="13">0.5</text>
+<text x="137.05263157894737" y="460" text-anchor="middle" font-size="13">1</text>
+<text x="260.2105263157895" y="460" text-anchor="middle" font-size="13">2.5</text>
+<text x="465.4736842105263" y="460" text-anchor="middle" font-size="13">5</text>
+<text x="876.0" y="460" text-anchor="middle" font-size="13">10</text>
+<text x="486.0" y="487" text-anchor="middle" font-size="14">Distancia total (km)</text><text transform="translate(25 271.0) rotate(-90)" text-anchor="middle" font-size="14">PDR confirmado (%)</text>
+<polyline points="96.00,106.00 137.05,148.90 260.21,339.64 465.47,431.38 876.00,436.00" fill="none" stroke="#873b63" stroke-width="3"/>
+<circle cx="96.0" cy="106.0" r="4" fill="#873b63"/>
+<circle cx="137.05263157894737" cy="148.89999999999998" r="4" fill="#873b63"/>
+<circle cx="260.2105263157895" cy="339.64" r="4" fill="#873b63"/>
+<circle cx="465.4736842105263" cy="431.38" r="4" fill="#873b63"/>
+<circle cx="876.0" cy="436.0" r="4" fill="#873b63"/>
+<text x="96" y="535" font-size="14" fill="#873b63">1 salto(s)</text>
+<polyline points="96.00,106.00 137.05,109.96 260.21,223.48 465.47,414.88 876.00,435.34" fill="none" stroke="#253d60" stroke-width="3"/>
+<circle cx="96.0" cy="106.0" r="4" fill="#253d60"/>
+<circle cx="137.05263157894737" cy="109.95999999999998" r="4" fill="#253d60"/>
+<circle cx="260.2105263157895" cy="223.47999999999996" r="4" fill="#253d60"/>
+<circle cx="465.4736842105263" cy="414.88" r="4" fill="#253d60"/>
+<circle cx="876.0" cy="435.34" r="4" fill="#253d60"/>
+<text x="246" y="535" font-size="14" fill="#253d60">2 salto(s)</text>
+<polyline points="96.00,106.00 137.05,106.00 260.21,160.12 465.47,373.30 876.00,436.00" fill="none" stroke="#477d79" stroke-width="3"/>
+<circle cx="96.0" cy="106.0" r="4" fill="#477d79"/>
+<circle cx="137.05263157894737" cy="106.0" r="4" fill="#477d79"/>
+<circle cx="260.2105263157895" cy="160.12000000000006" r="4" fill="#477d79"/>
+<circle cx="465.4736842105263" cy="373.3" r="4" fill="#477d79"/>
+<circle cx="876.0" cy="436.0" r="4" fill="#477d79"/>
+<text x="396" y="535" font-size="14" fill="#477d79">3 salto(s)</text>
+</g></svg>

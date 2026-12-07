@@ -1,0 +1,7 @@
+{
+  "provenance": "PROP_OFFLINE_NEW_FORMAT_NOT_LEGACY",
+  "data_hex": "3101123401020304567803000102030405e8d5a255",
+  "ack_hex": "3102123401020304361d04a4",
+  "data_bytes": 21,
+  "ack_bytes": 12
+}

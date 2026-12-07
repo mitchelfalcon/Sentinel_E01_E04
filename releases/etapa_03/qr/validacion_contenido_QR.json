@@ -1,0 +1,14 @@
+[
+  {
+    "file": "QR_01_Repositorio_GitHub_SENTINEL.png",
+    "decoded_url": "https://github.com/mitchelfalcon/Sentinel_E01_E04",
+    "decoded_ok": true,
+    "http_browser_state": "repositorio publico consultado mediante navegador; HTTP local no verificado"
+  },
+  {
+    "file": "QR_02_Video_Demostrativo_60s.png",
+    "decoded_url": "https://github.com/mitchelfalcon/Sentinel_E01_E04#video-demostrativo",
+    "decoded_ok": true,
+    "http_browser_state": "repositorio publico consultado; ancla video pendiente de publicar"
+  }
+]

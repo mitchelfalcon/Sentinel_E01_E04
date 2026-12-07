@@ -1,0 +1,17 @@
+test_airtime (lab_sentinel.test_models.TestModels.test_airtime) ... ok
+test_bad_ack (lab_sentinel.test_models.TestModels.test_bad_ack) ... ok
+test_determinism (lab_sentinel.test_models.TestModels.test_determinism) ... ok
+test_failed_link (lab_sentinel.test_models.TestModels.test_failed_link) ... ok
+test_fspl (lab_sentinel.test_models.TestModels.test_fspl) ... ok
+test_log_reference (lab_sentinel.test_models.TestModels.test_log_reference) ... ok
+test_manifest (lab_sentinel.test_models.TestModels.test_manifest) ... ok
+test_perfect_link (lab_sentinel.test_models.TestModels.test_perfect_link) ... ok
+test_sensitivity (lab_sentinel.test_models.TestModels.test_sensitivity) ... ok
+test_validation (lab_sentinel.test_models.TestModels.test_validation) ... ok
+test_virtual (lab_sentinel.test_models.TestModels.test_virtual) ... ok
+test_wilson (lab_sentinel.test_models.TestModels.test_wilson) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.099s
+
+OK

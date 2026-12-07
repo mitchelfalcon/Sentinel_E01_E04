@@ -1,0 +1,7 @@
+scenario,expected,actual,attempts,pass
+nominal,SUCCESS,SUCCESS,1,True
+retry,SUCCESS,SUCCESS,2,True
+ack_invalid,SUCCESS,SUCCESS,2,True
+link_loss,FAILED,FAILED,3,True
+low_battery,FAILED,FAILED,0,True
+radio_fault,FAILED,FAILED,0,True

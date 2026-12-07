@@ -1,0 +1,7 @@
+# SENTINEL E03
+
+Tipo: observed.
+
+Estado: Observado segun la directriz; revisar evidencia original.
+
+No inventar datos ni resultados.

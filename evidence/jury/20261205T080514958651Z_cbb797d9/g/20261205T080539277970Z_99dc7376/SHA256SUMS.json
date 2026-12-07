@@ -1,0 +1,98 @@
+{
+  "execution_summary.json": {
+    "bytes": 6092,
+    "sha256": "61dbf0da01a5e74a6049ae80f7544dc702b489fe34f09cbf0049120c41685d19"
+  },
+  "g04/config.json": {
+    "bytes": 440,
+    "sha256": "8c9781feec5ccd64556372f31259b8b55a865fa17d6bede140710d5a1357a900"
+  },
+  "g04/events.csv": {
+    "bytes": 5585216,
+    "sha256": "ccedc4fe7e6f44ccaf3451469de6a29fbd6c3840f89eacb8c39d828d25dc9f1a"
+  },
+  "g04/execution.json": {
+    "bytes": 1748,
+    "sha256": "4a6af17920d1892dc07d1e64f5a6eed4a8aee354e9e42746d90f9aa8cd3258eb"
+  },
+  "g04/metrics.csv": {
+    "bytes": 828,
+    "sha256": "9489dc8ea924030f488701bc384baa71226dc66a2c869717b283caf1a8eb7e34"
+  },
+  "g04/on_time.svg": {
+    "bytes": 2974,
+    "sha256": "3383f4dae9cddf7928d99f307b7cb96ce856b6ea82d31a9d76dc04973dc89d5a"
+  },
+  "g04/pdr.svg": {
+    "bytes": 2948,
+    "sha256": "267826930ef61db3fd550404844cc3e2fca1fce895ee3f1ef006c4f782224754"
+  },
+  "g04/replications.csv": {
+    "bytes": 5689,
+    "sha256": "0f0b5b4dc3d48af2936f6fd032e442c7ba4dd46d11b4f1abb482381f6b2fc1ae"
+  },
+  "g04/summary.json": {
+    "bytes": 3454,
+    "sha256": "af5eb007f9432b1c5338585c3f00cf5115ff3c177a52193613b067f17dd1fd58"
+  },
+  "g05/autonomy.svg": {
+    "bytes": 2661,
+    "sha256": "92243e2b7a70ad6e884568928b32a0e66e9e3d6d9f40785864bee5c55e3a41ae"
+  },
+  "g05/charge_budget.svg": {
+    "bytes": 2640,
+    "sha256": "68e0d804354b282366ad19d75679f24f8496ffecf676810da3209ea036268c87"
+  },
+  "g05/config.json": {
+    "bytes": 528,
+    "sha256": "b66d6ec081f164b25fd121d15379e244428f0818a9d2786be66dd400e013c91c"
+  },
+  "g05/execution.json": {
+    "bytes": 1629,
+    "sha256": "26c438ab7105f9649a87dc9b5a6135a89ae77825ed1361b6ff77d881690d00f0"
+  },
+  "g05/metrics.csv": {
+    "bytes": 2221,
+    "sha256": "f6656080e515dda24c6ea9a232c48f7e8453ae7046506c1b815ecb69c1772193"
+  },
+  "g05/replications.csv": {
+    "bytes": 717249,
+    "sha256": "32a52272f19bdb35f308407535e28b942699bc089e25cdc45024f6472e391c4b"
+  },
+  "g05/summary.json": {
+    "bytes": 7543,
+    "sha256": "a683e11fc15b286e857b935a208e18f716f1121dc7f07cdce392fbfee22509a1"
+  },
+  "g06/config.json": {
+    "bytes": 539,
+    "sha256": "c547336ab3e4ca2d2940d1b5ee58c55e042e1704279f9549c0ef45985e3da415"
+  },
+  "g06/execution.json": {
+    "bytes": 1786,
+    "sha256": "b0e09a774facf243448997295291f93109d8a7d1ca129f44cb4e0c4d03ffd981"
+  },
+  "g06/false_alerts.svg": {
+    "bytes": 3579,
+    "sha256": "3597b624b60bb57efff8becbe332bc180a350b1c2ee0bac8db15792568a2c1ac"
+  },
+  "g06/metrics.csv": {
+    "bytes": 2155,
+    "sha256": "5fe4e1b04125864d1132e130bebc64a50767f0079431729082a6098100192233"
+  },
+  "g06/on_time_recall.svg": {
+    "bytes": 3580,
+    "sha256": "3cf5f71e2810266a38b1a9665051c83b5a3120cca5f935346f5af58b51de0497"
+  },
+  "g06/replications.csv": {
+    "bytes": 14557,
+    "sha256": "ee3be525a72aec5b39cc04a96833ecf060977ea5efb6059a2116ca194c9fec23"
+  },
+  "g06/summary.json": {
+    "bytes": 9239,
+    "sha256": "0a5f88f793155975d0fce4d7c025cf81691784aab1ffad0c864bc16c2755b456"
+  },
+  "g06/synthetic_windows.csv": {
+    "bytes": 3047504,
+    "sha256": "e1de8eb023e4c7c86b9aa81f621fdb8578111767c453cdd6a103cd1aa12f949a"
+  }
+}

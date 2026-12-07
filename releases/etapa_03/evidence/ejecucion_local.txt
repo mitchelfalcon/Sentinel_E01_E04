@@ -1,0 +1,15 @@
+E04 nuevo {'n': 100, 'delivered': 95, 'pdr_pct': 95.0, 'wilson_low_pct': 88.825, 'wilson_high_pct': 97.8456, 'p50_ms': 45.7452, 'p95_ms': 59.0012}
+E04-S nuevo: 2000 eventos
+test_duplicate (test_sentinel.TestSentinel.test_duplicate) ... ok
+test_empty_field (test_sentinel.TestSentinel.test_empty_field) ... ok
+test_finance (test_sentinel.TestSentinel.test_finance) ... ok
+test_frame (test_sentinel.TestSentinel.test_frame) ... ok
+test_fspl (test_sentinel.TestSentinel.test_fspl) ... ok
+test_models (test_sentinel.TestSentinel.test_models) ... ok
+test_wilson (test_sentinel.TestSentinel.test_wilson) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.003s
+
+OK
+OK: modelos y cálculos regenerados. E05/E06 físicos, fotos y permisos siguen PEND.

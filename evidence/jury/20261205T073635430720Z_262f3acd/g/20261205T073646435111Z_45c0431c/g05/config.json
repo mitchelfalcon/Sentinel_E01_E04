@@ -1,0 +1,19 @@
+{
+  "model_version": "1.0.0-proposed",
+  "seed": 4052026,
+  "replications": 200,
+  "horizon_h": 72,
+  "nominal_capacity_mAh": [200, 300, 500],
+  "events_per_day": [5, 30, 120],
+  "profiles": {"low_idle": 0.8, "active_idle": 3.5},
+  "usable_capacity_fraction_range": [0.75, 0.95],
+  "idle_current_factor_range": [0.9, 1.1],
+  "process_current_mA": 35,
+  "process_seconds": 0.15,
+  "tx_current_mA": 100,
+  "tx_seconds": 0.1,
+  "rx_current_mA": 15,
+  "rx_seconds": 0.3,
+  "attempt_success_probability": 0.85,
+  "max_attempts": 3
+}

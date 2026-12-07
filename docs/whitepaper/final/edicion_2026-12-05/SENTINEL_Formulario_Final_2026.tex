@@ -1,0 +1,285 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+
+\usepackage[T1]{fontenc}
+
+\usepackage[spanish]{babel}
+
+\usepackage{amsmath,amssymb}
+
+\usepackage[margin=2cm]{geometry}
+
+\usepackage{xcolor}
+
+\definecolor{navy}{HTML}{102A43}
+
+\title{SENTINEL 2026: formulario matemático}
+
+\author{Nailea Mitchel Falcon Triana}
+
+\date{5 de diciembre de 2026}
+
+\begin{document}
+
+\maketitle
+
+\noindent Ecuaciones de cálculo y propuestas de la edición final. Los supuestos no constituyen mediciones físicas.
+
+\subsection*{F01\quad Hipótesis de transporte [PROP]}
+
+\begin{equation*}H_1:\quad \mathrm{PDR}\geq95\%,\quad L_{95}\geq95\%,\quad q_{0.95}(T_{\mathrm{gen-ACK}})<2.5\ \mathrm{s}\end{equation*}
+
+L95: límite inferior bilateral de Wilson. T: tiempo desde generación hasta ACK técnico de aplicación. No incluye despacho humano.
+
+\par\textbf{Ejemplo:} Los 97/100 de E04 no satisfacen el límite inferior.
+
+\subsection*{F02\quad Meta de detector [PROP]}
+
+\begin{equation*}\mathrm{FPR}=\frac{FP}{FP+TN}\leq 0.05\end{equation*}
+
+Meta propuesta para E06; umbral y sensibilidad mínima deben pre-registrarse y evaluarse con conjunto independiente.
+
+\par\textbf{Ejemplo:} G06 y P0 solo evalúan distribuciones sintéticas.
+
+\subsection*{F03\quad Confiabilidad de una ruta [CALC]}
+
+\begin{equation*}P_{\mathrm{ruta}}=\prod_{i=1}^{h}p_i\end{equation*}
+
+Para h enlaces independientes con probabilidades de éxito pi; no presupone independencia real.
+
+\par\textbf{Ejemplo:} Tres enlaces de 0.98: 0.98$^3$ = 0.9412.
+
+\subsection*{F04\quad Redundancia de dos rutas [CALC]}
+
+\begin{equation*}P_{\mathrm{alt}}=1-(1-P_1)(1-P_2)\end{equation*}
+
+Válida bajo independencia y disponibilidad de ambas rutas. Los fallos comunes, interferencia y carga pueden reducir el beneficio.
+
+\par\textbf{Ejemplo:} Dos rutas con P=0.90 $\to$ 0.99 bajo independencia.
+
+\subsection*{F05\quad Potencia isotrópica radiada equivalente [CALC]}
+
+\begin{equation*}\mathrm{PIRE}=P_{TX}+G_{TX}-L_{TX}\end{equation*}
+
+Magnitudes en dBm/dBi/dB. Se deben medir potencia y pérdidas de la configuración real.
+
+\par\textbf{Ejemplo:} 20 dBm + 0 dBi - 2 dB = 18 dBm si toda la pérdida correspondiera al TX; supuesto ilustrativo.
+
+\subsection*{F06\quad Intervalo de Wilson [CALC]}
+
+\begin{equation*}L,U=\frac{\hat p+\frac{z^2}{2n}\ \mp\ z\sqrt{\frac{\hat p(1-\hat p)}{n}+\frac{z^2}{4n^2}}}{1+\frac{z^2}{n}}\end{equation*}
+
+z=1.95996 para IC bilateral 95 \%. Para reportar en porcentaje multiplicar por 100; requiere unidades apropiadas.
+
+\par\textbf{Ejemplo:} 97/100: IC95 [91.55 \%, 98.97 \%].
+
+\subsection*{F07\quad Longitud de onda y monopolo de referencia [CALC]}
+
+\begin{equation*}\lambda=\frac{c}{f},\qquad \ell_{1/4}=\frac{\lambda}{4}\end{equation*}
+
+c$\approx$299,792,458 m/s; frecuencia 915 MHz. Longitud física real depende de dieléctricos, carcasa, cuerpo y adaptación.
+
+\par\textbf{Ejemplo:} $\lambda$/4 $\approx$81.91 mm, mayor que cualquiera de las cotas del wearable.
+
+\subsection*{F08\quad Energía nominal y demanda del relé [EST]}
+
+\begin{equation*}E_{\mathrm{nom}}=V\,C=84\ \mathrm{Wh},\quad E_{\mathrm{dia}}=0.35\cdot24=8.4\ \mathrm{Wh}\end{equation*}
+
+Batería 12 V$\times$7 Ah; potencia media hipotética 0.35 W.
+
+\par\textbf{Ejemplo:} Utilización del 35–50 \% de la capacidad nominal: 3.5–5 días sin recarga, idealmente.
+
+\subsection*{F09\quad Pérdida en espacio libre [CALC]}
+
+\begin{equation*}L_{\mathrm{FSPL}}=32.44+20\log_{10}(f_{\mathrm{MHz}})+20\log_{10}(d_{\mathrm{km}})\end{equation*}
+
+Pérdida en dB con distancia en km y frecuencia MHz; caso de espacio libre ideal.
+
+\par\textbf{Ejemplo:} 915 MHz, 2.5 km $\to$ 99.63 dB.
+
+\subsection*{F10\quad Modelo log-distancia [CALC]}
+
+\begin{equation*}L(d)=L(d_0)+10\eta\log_{10}(d/d_0)+X_\sigma\end{equation*}
+
+$\eta$ exponente de pérdida, X$\sigma$ variación de sombra en dB. Para curva determinista X$\sigma$=0, d0=0.1 km.
+
+\par\textbf{Ejemplo:} $\eta$=3, 2.5 km: aproximadamente 113.6 dB.
+
+\subsection*{F11\quad Presupuesto de enlace [CALC]}
+
+\begin{equation*}P_R=P_T+G_T+G_R-L_{\mathrm{trayecto}}-L_{\mathrm{sist}}\end{equation*}
+
+Potencias en dBm, ganancias en dBi, pérdidas en dB.
+
+\par\textbf{Ejemplo:} 14+0+2-99.63-3 $\approx$ -86.63 dBm a 2.5 km, espacio libre.
+
+\subsection*{F12\quad Margen nominal [CALC]}
+
+\begin{equation*}M=P_R-S_R\end{equation*}
+
+S\_R: sensibilidad de referencia en dBm. No confundir sensibilidad de radio con sensibilidad de detector.
+
+\par\textbf{Ejemplo:} S\_R = -123 dBm $\to$ margen $\approx$36.37 dB.
+
+\subsection*{F13\quad Ruido térmico y umbral [CALC]}
+
+\begin{equation*}N=-174+10\log_{10}(BW_{\mathrm{Hz}})+NF,\qquad S_R=N+\gamma_{\min}\end{equation*}
+
+Aproximación a temperatura ambiente; NF figura de ruido, $\gamma$min umbral SNR.
+
+\par\textbf{Ejemplo:} BW125 kHz, NF 6 dB y $\gamma$min -7.5 dB $\to$ N$\approx$-117.03 dBm; S\_R$\approx$-124.53 dBm (hipótesis RF-MH).
+
+\subsection*{F14\quad Símbolo y duración de paquete [CALC]}
+
+\begin{equation*}T_s=\frac{2^{SF}}{BW},\qquad T_{\mathrm{air}}=(N_{\mathrm{pre}}+4.25+N_{\mathrm{pay}})T_s\end{equation*}
+
+BW en Hz, SF factor de dispersión, Npre=8 símbolos. Resultado en s.
+
+\par\textbf{Ejemplo:} SF7/BW125: T\_s=1.024 ms.
+
+\subsection*{F15\quad Símbolos de payload LoRa [CALC]}
+
+\begin{equation*}N_{\mathrm{pay}}=8+\max\left(\left\lceil\frac{8B-4SF+28+16C_r-20H}{4(SF-2DE)}\right\rceil(CR+4),0\right)\end{equation*}
+
+B bytes, C\_r=1 CRC habilitado, H=0 cabecera explícita, CR=1 (4/5), DE=1 si T\_s $\geq$16 ms en este cálculo.
+
+\par\textbf{Ejemplo:} 21 B SF7/BW125: 56.576 ms; 29 B: 66.816 ms.
+
+\subsection*{F16\quad Tasa de entrega y pérdida [CALC]}
+
+\begin{equation*}\mathrm{PDR}=100\frac{k}{n},\qquad \mathrm{PER}=100\frac{n-k}{n}\end{equation*}
+
+n intentos válidos, k confirmados; incluye fallos.
+
+\par\textbf{Ejemplo:} E04: PDR=97 \%, PER=3 \%.
+
+\subsection*{F17\quad RTT y media [CALC]}
+
+\begin{equation*}RTT_i=t_{\mathrm{ACK},i}-t_{\mathrm{TX},i},\qquad \bar x=\frac{1}{m}\sum_{i=1}^{m}x_i\end{equation*}
+
+Usar el mismo reloj monótono y éxitos m para RTT. No confundir con latencia de una sola vía.
+
+\par\textbf{Ejemplo:} E01: media 1.460 ms.
+
+\subsection*{F18\quad Desviación muestral [CALC]}
+
+\begin{equation*}s=\sqrt{\frac{\sum_{i=1}^{m}(x_i-\bar{x})^2}{m-1}}\end{equation*}
+
+m$\geq$2; ms para RTT. Mantener extremos.
+
+\par\textbf{Ejemplo:} E02 HOT conciliado: 28.491 ms.
+
+\subsection*{F19\quad Percentil interpolado [CALC]}
+
+\begin{equation*}j=\lfloor(m-1)q\rfloor,\quad a=(m-1)q-j,\quad Q_q=(1-a)x_{(j)}+ax_{(j+1)}\end{equation*}
+
+Índices desde cero, valores ordenados; extremos tratados en el último índice.
+
+\par\textbf{Ejemplo:} E01 p95=2.504 ms; no confundir con máximo de 14.4 ms.
+
+\subsection*{F20\quad Entrega oportuna [CALC]}
+
+\begin{equation*}R_{\mathrm{time}}=\frac{\sum_{i=1}^{n}\mathbf{1}(A_i\wedge T_i<D)}{n}\end{equation*}
+
+A\_i indica confirmación; T\_i latencia, D plazo. Los fallos no satisfacen el criterio.
+
+\par\textbf{Ejemplo:} G04 a 8 alertas/s: PDR 95.97 \% no implica entrega oportuna; 8.51 \% dentro del plazo ilustrativo del modelo.
+
+\subsection*{F21\quad Carga ofrecida [CALC]}
+
+\begin{equation*}\rho=\lambda\,E[S]\end{equation*}
+
+$\lambda$ tasa de llegadas (eventos/s), E[S] servicio medio (s) en un servidor. En colas finitas no implica estabilidad o pérdida nula por sí sola.
+
+\par\textbf{Ejemplo:} G04 compara cargas de 1–12 alertas/s; tiempos de servicio y colas son supuestos.
+
+\subsection*{F22\quad Carga acumulada por estados [EST]}
+
+\begin{equation*}Q=\sum_j I_j\Delta t_j\end{equation*}
+
+I en mA y $\Delta$t en horas $\to$ mAh; evitar solapamiento de estados.
+
+\par\textbf{Ejemplo:} G05: perfiles de reposo 0.8 y 3.5 mA, hipotéticos.
+
+\subsection*{F23\quad Corriente medida: integración trapezoidal [CALC]}
+
+\begin{equation*}Q_{\mathrm{mAh}}=\sum_{j=1}^{m-1}\frac{(I_j+I_{j+1})(t_{j+1}-t_j)}{7200}\end{equation*}
+
+I en mA y t en s. La tensión permite estimar energía: integrar V(t)I(t)/3600000 para Wh.
+
+\par\textbf{Ejemplo:} Instrumento S-01 preparado, sin datos físicos.
+
+\subsection*{F24\quad Autonomía extrapolada [EST]}
+
+\begin{equation*}T=\frac{C_{\mathrm{efectiva}}}{\bar I}\end{equation*}
+
+Capacidad en mAh, corriente media mA, resultado h. Excluye dinámica de batería salvo que se modele.
+
+\par\textbf{Ejemplo:} G05: 300 mAh y perfil de mayor consumo, mediana 71.91 h en escenario de 120 eventos/día.
+
+\subsection*{F25\quad Suficiencia a un horizonte [EST]}
+
+\begin{equation*}\widehat P(Q_{72}\leq C_{\mathrm{efectiva}})=\frac{1}{R}\sum_{r=1}^{R}\mathbf{1}(Q_{72,r}\leq C_r)\end{equation*}
+
+R réplicas Monte Carlo; proporción de escenarios simulados, no probabilidad física certificada.
+
+\par\textbf{Ejemplo:} G05 evalúa 18 escenarios y 3,600 réplicas.
+
+\subsection*{F26\quad Sensibilidad y especificidad [CALC]}
+
+\begin{equation*}\mathrm{Sens}=\frac{TP}{TP+FN},\qquad \mathrm{Esp}=\frac{TN}{TN+FP}\end{equation*}
+
+TP/FP/TN/FN: positivos/negativos verdaderos y falsos.
+
+\par\textbf{Ejemplo:} P0 umbral 0.6: 563/761=73.98 \%; 37,603/39,239=95.83 \%.
+
+\subsection*{F27\quad Precisión y falsos positivos [CALC]}
+
+\begin{equation*}\mathrm{Prec}=\frac{TP}{TP+FP},\qquad \mathrm{FPR}=\frac{FP}{FP+TN}\end{equation*}
+
+Precisión depende de prevalencia; FPR usa negativos verdaderos y falsos como denominador.
+
+\par\textbf{Ejemplo:} P0 umbral 0.6: 25.60 \% y 4.17 \%.
+
+\subsection*{F28\quad F1 y exactitud [CALC]}
+
+\begin{equation*}F_1=\frac{2TP}{2TP+FP+FN},\qquad A=\frac{TP+TN}{TP+TN+FP+FN}\end{equation*}
+
+F1 balancea precisión y sensibilidad; exactitud puede ocultar desequilibrio de clases.
+
+\par\textbf{Ejemplo:} E06 sintético: F1$\approx$81.95 \%, exactitud 81.5 \%.
+
+\subsection*{F29\quad Recall oportuno de la cadena [CALC]}
+
+\begin{equation*}R_{\mathrm{cadena}}=\frac{\sum_i\mathbf{1}(y_i=1,\hat y_i=1,A_i,T_i<D)}{\sum_i\mathbf{1}(y_i=1)}\end{equation*}
+
+Denominador: todos los positivos, incluye no detectados y fallos de red.
+
+\par\textbf{Ejemplo:} P0 umbral 0.6: 73.98 \% LOS; 38.50 \% NLOS adaptativo.
+
+\subsection*{F30\quad Reserva de inversión [CALC]}
+
+\begin{equation*}C_{\mathrm{res}}=C_0(1+r)=66{,}800(1.10)=73{,}480\end{equation*}
+
+r=10 \% de reserva inicial; no se aplica automáticamente a OPEX.
+
+\par\textbf{Ejemplo:} Reserva de \$6,680 MXN.
+
+\subsection*{F31\quad Costo total de propiedad [CALC]}
+
+\begin{equation*}\mathrm{TCO}_{36}=\mathrm{CAPEX}+36\,\mathrm{OPEX}_{\mathrm{mes}}\end{equation*}
+
+Modelo sin inflación, tasa de descuento, IVA o operación humana continua.
+
+\par\textbf{Ejemplo:} 66,800 + 36$\times$2,140 = 143,840 MXN.
+
+\subsection*{F32\quad Costo por beneficiaria [EST]}
+
+\begin{equation*}c_B=\frac{\mathrm{TCO}_{36}}{B},\qquad B>0\end{equation*}
+
+B no se conoce. No usar las 163,291 mujeres proyectadas como denominador del piloto.
+
+\par\textbf{Ejemplo:} Ejemplos exclusivamente hipotéticos con TCO base \$143,840 MXN.
+
+\end{document}

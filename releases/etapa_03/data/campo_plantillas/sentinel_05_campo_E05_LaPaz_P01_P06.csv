@@ -1,0 +1,1 @@
+campaign_id,site_id,condition,distance_m,route,config_id,tx_node,seq_id,utc_time,tx_monotonic_ms,ack_monotonic_ms,ack_rtt_ms,delivered,rssi_dbm,snr_db,tx_power_dbm,tx_gain_dbi,rx_gain_dbi,cable_loss_db,sf,bw_khz,cr,frequency_mhz,packet_bytes,retries,duplicates,antenna_height_m,notes

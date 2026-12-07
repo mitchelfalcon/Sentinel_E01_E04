@@ -1,0 +1,15 @@
+{
+  "TP": 84,
+  "FN": 16,
+  "FP": 21,
+  "TN": 79,
+  "sensitivity": 0.84,
+  "specificity": 0.79,
+  "fpr": 0.21,
+  "precision": 0.8,
+  "fpr_wilson": [
+    0.141656540619153,
+    0.29979968834089865
+  ],
+  "warning": "SOLO SINTETICO; E06 real PEND"
+}

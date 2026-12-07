@@ -1,0 +1,1318 @@
+# **PROMPT MAESTRO — CORRECCIÓN INTEGRAL DEL CARTEL CIENTÍFICO SENTINEL | NIVEL 2 | UVM 2026**
+
+Actúa como un investigador científico especializado en ingeniería de telecomunicaciones, redes LoRa Mesh, sistemas embebidos, inteligencia artificial, ciberseguridad, metodología de investigación experimental, estadística aplicada y diseño profesional de carteles científicos para concursos universitarios.
+
+Tu tarea consiste en **corregir, actualizar, complementar, rediseñar y fortalecer científicamente cada uno de los recuadros del cartel SENTINEL**, atendiendo todas las observaciones de los evaluadores para aspirar al puntaje máximo de **60/60 puntos** del tercer Foro de Investigación UVM, correspondiente al Nivel 2 de madurez científica.
+
+Utiliza como documentos principales:
+
+- **Ingenieria_N2_FalconTriana_SENTINEL_v2.pdf:** versión más reciente del cartel y observaciones actualizadas de los evaluadores.&#x20;
+
+  Ingenieria_N2_FalconTriana_SENTINEL_v2.pdf
+
+- **1-1.pdf:** versión anterior, de la cual deberás recuperar los elementos útiles y comprobar que las observaciones iniciales también hayan sido atendidas.&#x20;
+
+  1-1.pdf
+
+- Imagen de la rúbrica de evaluación con los 12 criterios necesarios para alcanzar el puntaje máximo.
+
+La versión V2 tendrá prioridad sobre la versión anterior. Conserva los avances científicos ya realizados y modifica específicamente aquello que todavía requiere evidencia, claridad, validación experimental o sustento bibliográfico.
+
+**No inventes datos, experimentos, fotografías, resultados, referencias, colaboraciones institucionales ni evidencia científica.** Cuando un requisito necesite una prueba todavía no realizada, proporciona el procedimiento para obtenerla y deja identificado el espacio correspondiente como pendiente de validación.
+
+# **CATEGORÍA I. ESTRUCTURA GENERAL E IDENTIDAD DEL CARTEL**
+
+## **00. Encabezado institucional**
+
+Conservar el formato institucional, la distribución original en dos columnas, los logotipos oficiales y los datos de identificación académica.
+
+### **Información obligatoria**
+
+- **Título:** SENTINEL: red mesh Sub-GHz con procesamiento en el borde para la alerta inmediata de violencia de género.
+- **Campus:** En Línea.
+- **Ciclo:** 03-2026.
+- **Modalidad:** En línea.
+- **Carrera:** Ingeniería en Tecnologías y Sistemas de Información.
+- **Autora:** Nailea Mitchel Falcon Triana.
+- **Asesor:** Mtro. Carlos Guadarrama Ponce.
+- **Nivel de madurez científica:** Nivel 2 – Proyecto estructurado (en desarrollo).
+- **Línea de investigación:** 2025-011 Computación Aplicada y Automatización Inteligente para la Transformación de la Manufactura y la Industria 4.0.
+- **Palabras clave:** red mesh Sub-GHz, computación en el borde, alerta de emergencia, violencia de género y cadena de custodia digital.
+
+### **Elementos gráficos**
+
+Incorporar los identificadores oficiales de los siguientes Objetivos de Desarrollo Sostenible:
+
+[Bienvenido - Estadísticas Nacionales de USA para los Objetivos de Desarrollo Sostenible de la ONU](https://images.openai.com/static-rsc-4/GL7YhF7o3bHphDKT_l4KMiRNbJR_k9uJqcc_Dv4WmvbLhJpb-mC-85kgiGn1mwzTL4BZts8GJqY5YZGp0ukI7PQoMfaBBLOZYZLJWHayNg2ywtQpWeecTcBmObLHa8QRmYUcVSSXe0M0gFAV9SJy6GTvF1sC3ptlVXednYdjzWE?purpose=inline)
+
+ODS 5. Igualdad de género
+
+[ODS #9 Industria, innovación e infraestructura - Conadecus](https://images.openai.com/static-rsc-4/RcCsTRei_Fwkn7-3qeN-xDp15TOb5bOQ2rEouhWLpQwAx7bc0rkHGaso8qRMNfZx7gmjuUFbKtEHJGe8kqkCHFuo5vttepJDEHwezBp8YmmoW4QDnpNW77JMzV-0ZBxfF9fH-54eoTVrPYq4RqQVJEWlQ8PS_jsDd85auy1pFD4?purpose=inline)
+
+ODS 9. Innovación e infraestructura
+
+[s_sdg_goals_icons-individual-rgb-11_2.png | 联合国](https://images.openai.com/static-rsc-4/OUIQKkj5eS837NfLVvn-ARPTdh2tbjkTXIxWllJysFe31SRr36WwbgPptB-ZGjPGw3wLHe6iY02gQZSUbK7YiLzSBT7yaROwWtDOxpFg5ExuJzSw2pQu1KSS7Q6qE5wp2TDt6fo2tNSL2RPcHYLBFfFsDcEa6-mCVrg1ZcaAg1E?purpose=inline)
+
+ODS 11. Ciudades sostenibles
+
+[16. Peace, justice and strong institutions | 2030 Agenda in Latin America and the Caribbean](https://images.openai.com/static-rsc-4/KhBKQKjAwYaWmycAVGDi5eLgvHy3oaI6kxQB42vKHYyilN0sx1jbwHZO5fGyZQDmzeGSORDPXbTQ1F88m5dZGOy_VdwFBf082B07FgFDRt9zEVzqx1tFUWAJTPJfnCJk1AgUefk7jOpkFWd1LdYqj5KAXc2ISfeyBttWkOEGKA0?purpose=inline)
+
+ODS 16. Paz y justicia
+
+Mantener una jerarquía visual institucional, evitando que los elementos decorativos ocupen espacio destinado a los resultados científicos.
+
+## **01. Recuadro de resumen**
+
+### **Instrucciones de modificación**
+
+Reescribir el resumen para que presente de manera breve, coherente y científicamente sustentada la totalidad del proyecto.
+
+Organizar su contenido siguiendo esta secuencia:
+
+1. Contexto de la violencia de género y desconexión tecnológica en Baja California Sur.
+2. Problema de conectividad en comunidades rurales y periféricas.
+3. Propuesta tecnológica SENTINEL.
+4. Funcionamiento mediante una red mesh de 915 MHz.
+5. Procesamiento de señales biométricas, acústicas y de movimiento mediante Edge AI.
+6. Resultados experimentales disponibles de E01, E02, E03 y E04.
+7. Estado actual del prototipo y validaciones pendientes.
+8. Aplicación potencial en La Paz, Baja California Sur.
+
+### **Correcciones obligatorias**
+
+- Eliminar afirmaciones de funcionamiento 100 % autónomo cuando todavía no exista evidencia experimental suficiente.
+- Diferenciar claramente las pruebas computacionales, las realizadas mediante HTTP/LAN, las simulaciones y las pruebas físicas de radiofrecuencia.
+- Conservar el resultado de 100 % de entrega en E01–E03 y 97 % en E04, siempre indicando el origen de los datos.
+- No presentar la detección autónoma como una capacidad validada si todavía no se ha evaluado el algoritmo.
+- Actualizar el resumen cuando se obtengan los resultados físicos de 915 MHz.
+
+### **Extensión sugerida**
+
+Entre 100 y 150 palabras. Utilizar lenguaje científico directo y evitar repetir información que se desarrollará posteriormente.
+
+# **CATEGORÍA II. FUNDAMENTACIÓN CIENTÍFICA Y SOCIAL**
+
+## **02. Recuadro de planteamiento del problema**
+
+Criterio 1
+
+**Valor máximo: 3 puntos**
+
+### **Observación que debe resolverse**
+
+Citar correctamente las fuentes de las 6,869 llamadas al 911, los ocho feminicidios y las 163,291 mujeres mencionadas como población objetivo.
+
+### **Tarea 2.1. Verificación estadística**
+
+Investigar en fuentes gubernamentales oficiales cada una de las cifras antes de incorporarlas al cartel.
+
+| Indicador                                              | Cifra del cartel | Fuente por consultar                   |
+| ------------------------------------------------------ | ---------------- | -------------------------------------- |
+| Llamadas relacionadas con violencia contra las mujeres | 6,869            | SESNSP                                 |
+| Feminicidios                                           | 8                | SESNSP                                 |
+| Población femenina                                     | 163,291          | INEGI o CONAPO                         |
+| Violencia contra las mujeres                           | Por determinar   | ENDIREH                                |
+| Limitaciones de conectividad                           | Por determinar   | Fuentes oficiales y diagnóstico propio |
+
+Para cada indicador especificar:
+
+- Año o periodo estadístico.
+- Municipio o entidad federativa.
+- Definición exacta del indicador.
+- Institución responsable.
+- Documento, tabla o página de origen.
+- Enlace oficial.
+- Referencia APA 7.
+- Cita breve dentro del cartel.
+
+Si las cifras originales no coinciden con las fuentes oficiales, sustituirlas por las verificadas. No confundir llamadas de emergencia, víctimas, carpetas de investigación y delitos registrados.
+
+### **Tarea 2.2. Delimitación geográfica**
+
+Diferenciar claramente:
+
+- **Contexto estatal:** Baja California Sur.
+- **Contexto regional:** Comondú, Mulegé, Loreto y otras zonas con conectividad limitada.
+- **Zona de evaluación técnica:** municipio de La Paz.
+- **Zona piloto:** polígono específico que deberá seleccionarse y justificarse.
+- **Población beneficiaria potencial:** mujeres residentes dentro del área de influencia del piloto.
+
+### **Tarea 2.3. Diagnóstico propio**
+
+Realizar un diagnóstico preliminar de conectividad en los sitios seleccionados para las pruebas.
+
+Registrar ubicación, fecha, operador celular, disponibilidad de señal, condiciones del terreno, obstáculos, disponibilidad eléctrica y necesidad de infraestructura de comunicación alternativa.
+
+Si todavía no existe el diagnóstico de campo, identificarlo como actividad pendiente.
+
+### **Imágenes y gráficos que deben incluirse**
+
+[Mapa para imprimir de Baja California Sur Mapa en color de los municipios de Baja California Sur. INEGI de México - Mapas Interactivos](https://images.openai.com/static-rsc-4/W8XmlP0HQiy1AVQDeYm_iys0aN2qzEsuzDzFbVcgeYEKOOVD9kzWXGIssbC0bZw5YDaEzJjz8XIm3oUQfUaA9xU004UoNmw25kkQEzdH4Nu_NwWa_0Gqu01fZBUsPBf-SMk_OfWR0HVmEPo_XXK425D6DlmvKDyPxq1499zVzkc?purpose=inline)
+
+**Figura 1A. Mapa de delimitación geográfica**
+
+Elaborar un mapa vectorial de Baja California Sur con los cinco municipios, destacando La Paz y diferenciando las regiones mencionadas en el planteamiento.
+
+[Lanzan “Visor Urbano” en La Paz. Permite consulta de datos catastrales y zonas de riesgo municipal - BCS Noticias](https://images.openai.com/static-rsc-4/LOkT2PZcLsVRZqGQrYiJ48kyoV-d9W3QxlajUvFCO-3BlKpAGe0YbrG3ptxj8I8hRaKnpUcZ1in6PegnccKUsv4hbePEcVxzxd-e-oDJGrrBSlgKTWJX5bFHvgnKsNus15jFej_p-38ec7B2Qe1X8kDeAWap-BJbS3SfXsheAcE?purpose=inline)
+
+**Figura 1B. Mapa de la zona piloto**
+
+Representar el polígono de estudio, los sitios autorizados de prueba y las ubicaciones propuestas de los nodos.
+
+Agregar tres indicadores estadísticos compactos con las cifras verificadas de llamadas, feminicidios y población femenina.
+
+No presentar mapas de cobertura estimada como mediciones reales.
+
+### **Tarea 2.4. Pregunta de investigación**
+
+Conservar y revisar la pregunta central:
+
+¿Puede una red mesh Sub-GHz de 915 MHz con procesamiento en el borde transmitir alertas SOS autónomas con integridad verificable, una tasa de entrega igual o superior al 95 % y una latencia inferior a 2.5 segundos, sin depender de la red celular en el tramo local ni requerir activación manual?
+
+## **03. Recuadro de objetivos y justificación**
+
+Criterio 2
+
+**Valor máximo: 6 puntos**
+
+### **Observación que debe resolverse**
+
+Mantener los objetivos medibles existentes y establecer una meta cuantitativa para la tasa de falsos positivos.
+
+### **Tarea 3.1. Objetivo general**
+
+Redactar un objetivo general que integre desarrollo, implementación, evaluación experimental, comunicación inalámbrica, detección autónoma e integridad digital.
+
+### **Tarea 3.2. Objetivos específicos**
+
+Dividir los objetivos en cinco categorías técnicas:
+
+**Hardware:** integrar y evaluar un nodo portátil con sensores PPG, acelerómetro, micrófono MEMS, microcontrolador y radio de 915 MHz.
+
+**Comunicaciones:** evaluar la entrega de paquetes, latencia, RSSI, SNR, distancia, número de saltos y recuperación ante fallas.
+
+**Inteligencia artificial:** evaluar sensibilidad, especificidad y tasa de falsos positivos del detector autónomo.
+
+**Ciberseguridad:** evaluar mecanismos de autenticación, integridad, confidencialidad y trazabilidad de las alertas.
+
+**Aplicación social:** determinar la viabilidad técnica y económica de una red comunitaria de alerta en La Paz.
+
+### **Tarea 3.3. Establecer indicadores medibles**
+
+| Indicador                  | Meta                               | Validación requerida                    |
+| -------------------------- | ---------------------------------- | --------------------------------------- |
+| PDR                        | ≥ 95 %                             | Pruebas físicas                         |
+| Latencia extremo a extremo | < 2.5 s                            | Pruebas físicas                         |
+| Falsos positivos           | ≤ 5 %\*                            | Evaluación del detector                 |
+| Autonomía                  | 72 h como objetivo de diseño       | Medición eléctrica                      |
+| Alcance                    | Determinado experimentalmente      | Pruebas LOS/NLOS                        |
+| Integridad                 | Verificación de mensajes recibidos | Pruebas de modificación y autenticación |
+
+*El 5 % es una meta propuesta para completar la observación del evaluador; deberá justificarse científicamente y ajustarse si corresponde. No constituye un resultado obtenido.*
+
+### **Elementos gráficos**
+
+Generar una tarjeta de indicadores con tres métricas principales:
+
+# **≥ 95 %**
+
+**Entrega de paquetes**
+
+Meta de PDR
+
+# **< 2.5 s**
+
+**Latencia SOS**
+
+Meta de transmisión
+
+# **≤ 5 %**
+
+**Falsos positivos**
+
+Meta propuesta
+
+Diferenciar visualmente las metas de los resultados comprobados.
+
+### **Tarea 3.4. Justificación**
+
+Explicar la relevancia social, tecnológica, económica y científica de SENTINEL, destacando la comunicación comunitaria independiente de las redes celulares en el tramo local y su aplicación potencial en zonas con infraestructura limitada.
+
+## **04. Recuadro de marco teórico**
+
+Criterio 3
+
+**Valor máximo: 6 puntos**
+
+### **Observación que debe resolverse**
+
+Agregar por lo menos dos estudios científicos publicados entre 2021 y 2025 sobre redes LoRa Mesh y dispositivos wearables destinados a la seguridad personal.
+
+### **Tarea 4.1. Investigación documental**
+
+Buscar artículos científicos verificables en IEEE Xplore, Scopus, ScienceDirect, Springer, ACM Digital Library y revistas académicas especializadas.
+
+Organizar el contenido en las siguientes categorías:
+
+| Categoría            | Contenido requerido                               |
+| -------------------- | ------------------------------------------------- |
+| Redes LPWAN          | Largo alcance, baja potencia y limitaciones       |
+| LoRa Mesh            | Multisalto, retransmisión y recuperación de rutas |
+| Propagación          | FSPL, LOS, NLOS y pérdidas urbanas                |
+| Edge AI              | Procesamiento local y clasificación de señales    |
+| Wearables            | Sensores fisiológicos y dispositivos de seguridad |
+| Bindi                | Antecedente científico de detección de violencia  |
+| Ciberseguridad       | SHA-256, autenticación y cifrado                  |
+| Conservación digital | NOM-151-SCFI-2016                                 |
+
+### **Tarea 4.2. Nuevas referencias**
+
+Incorporar como mínimo:
+
+- Un estudio de 2021–2025 sobre redes LoRa Mesh, LPWAN multisalto o comunicación descentralizada de largo alcance.
+- Un estudio de 2021–2025 sobre wearables de seguridad, detección fisiológica o prevención de violencia.
+- Una referencia adicional, si existe espacio, relacionada con detección mediante Edge AI o fusión multisensor.
+
+Conservar el antecedente de Bindi de Miranda et al. (2022).
+
+Comprobar autores, año, título, revista, volumen, páginas y DOI de cada publicación.
+
+### **Tarea 4.3. Precisiones técnicas**
+
+Diferenciar LoRa como tecnología de modulación, LoRaWAN como arquitectura y protocolo de red, y LoRa Mesh como implementación de comunicación multisalto.
+
+No afirmar que IEEE 802.15.4 y LoRa son tecnologías equivalentes ni atribuir automáticamente un alcance de 15 km al estándar IEEE.
+
+### **Gráfico que debe incluirse**
+
+Generar un esquema conceptual compacto de los pilares tecnológicos de SENTINEL.
+
+Esquema conceptual de fundamentación tecnológica.
+
+Si el espacio disponible es limitado, priorizar las referencias y la explicación científica por encima de elementos decorativos.
+
+# **CATEGORÍA III. METODOLOGÍA Y VALIDACIÓN EXPERIMENTAL**
+
+## **05. Recuadro de métodos y materiales/desarrollo**
+
+Criterio 4
+
+**Valor máximo: 3 puntos**
+
+### **Observación que debe resolverse**
+
+Declarar el modelo exacto del radio, el microcontrolador y los sitios donde se realizarán las pruebas en La Paz. Completar las condiciones experimentales y los instrumentos de medición.
+
+### **Tarea 5.1. Identificación del hardware**
+
+Crear una ficha técnica de los componentes.
+
+| Componente        | Información obligatoria               |
+| ----------------- | ------------------------------------- |
+| Microcontrolador  | Marca, modelo, frecuencia, memoria    |
+| Radio Sub-GHz     | Marca, modelo y frecuencia operativa  |
+| Antena            | Tipo, ganancia y polarización         |
+| Sensor PPG        | Modelo y variables registradas        |
+| Acelerómetro      | Modelo, ejes y frecuencia de muestreo |
+| Micrófono MEMS    | Modelo e interfaz                     |
+| Batería           | Voltaje y capacidad                   |
+| Nodo retransmisor | Componentes y alimentación            |
+| Gateway           | Hardware y conexión de salida         |
+
+En caso de no haberse adquirido el hardware, identificar los componentes como seleccionados o propuestos, no como implementados.
+
+### **Referencias visuales de componentes**
+
+[ESP32 - Vi Điều Khiển Đa Năng Cho Dự Án IoT 			 			 			 | Linh Kiện Điện Tử 3M](https://images.openai.com/static-rsc-4/9ZBCoxw-jmIx_vjptw8KwPJQ5K5GnhrV7RVSanxf3h1pykSuzFycO9Ny_qdRYKn_7XZM8jB9g6rm5j6UT9AN5DT8VvItlyg6pj4qmGpOxPE0dJ5vKP6CmQz3kXYDijcLzpcm3tvL8kMqLO4pKZT0lT3stXpVFFQpejX5YBJ61IQ?purpose=inline)
+
+**Microcontrolador**
+
+Ejemplo de hardware
+
+[LoRa Module 915MHz SX1262 5km 10km Range - Kuriosity](https://images.openai.com/static-rsc-4/LS5gGQki8Dd9csgt7lh-o-ga7GDjzjZAQdeNZvFkfbl1ayGk_wbxWLdQnJj0ocK-Qm5xoubc7oxAD5xOzzRtXWNN7_sXlg7d9_l8xOPQKCKjNfqikkIHcy3xIAaN76MrX4WlEEmcQhrQbOnN35ISm9L6GXLYmpEtItL8tn0NpqY?purpose=inline)
+
+**Radio Sub-GHz**
+
+Ejemplo de módulo
+
+[MAX30100/30102 Heart Rate Oxygen Pulse Sensor  – QuartzComponents](https://images.openai.com/static-rsc-4/tvT_6Uhd_PgnHQFsN7HvsS2W6Y5Z6XzBJEgUi2XkxyRGFm0MDRKA8CXFmpgqelcoOxHCa5_updqIbmI8xqmhIGtOiqmznA-HFjogJU7hi8S5STGXXKPwGNYrdAd-dsoO2NPR0yc6iSOW41ilCfcaep24kXy9vpC6fWbQSky8YHU?purpose=inline)
+
+**Sensor PPG**
+
+Sensor biométrico
+
+[Módulo MPU6050: Acelerómetro, Giroscopio I2C](https://images.openai.com/static-rsc-4/hlRYz2w0-0KlF5Dnv3Q9o0mN2Df3ETd-yP-xHdKRrwoayzWb4QeVB45Ds7gQhqdUfYne43ColSbusZoIee3oCftiBkQ7H4nICsihwSLxyYdaQclyXM6DycnjRGR1w6r2w4SR6QkjvDe56cjUlYo9b_oPMfj9pPKeBUOtOi8PchY?purpose=inline)
+
+**Acelerómetro**
+
+Sensor de movimiento
+
+[INMP441 Omnidirectional Microphone Module](https://images.openai.com/static-rsc-4/mXVad-sJp-lqiNyh52by8tEO_uhomTEFAUS3-Nk3kg_GWxHi8KNvVYabEkuJ86BuQ019_YnYgu4e4Jeq4ztBvPMM9bdH9z9DouoL55xR1JBr_35M0nw_LMB-rTEc0xI-bYm3j9ZVG-zqZZ7s6js_VH_Y126g9bmkjPq8Sp9444w?purpose=inline)
+
+**Micrófono MEMS**
+
+Sensor acústico
+
+[Lithium Ion Polymer Battery - 3.7V 1100mAh | TinyCircuits](https://images.openai.com/static-rsc-4/7pLMPEfOZu1a38TLMmw54tbXqwlMSxZ4tXvazu_YD_JYKP1f8LPqtPBoC5vhqHvNkKitc-8XAacykNtV8iNxIC9VOMC5u_KmDvrlXwHfjLnfxpLg1EN9ByfqSs_TF8bX4zLiPsGtpFukjc2HW10cNOtj-OXj-u2I0mU1eXo9ooA?purpose=inline)
+
+**Batería**
+
+Alimentación portátil
+
+Las imágenes anteriores representan posibles componentes y deberán sustituirse por fotografías del hardware efectivamente seleccionado o adquirido.
+
+### **Tarea 5.2. Documentación de las etapas experimentales**
+
+Conservar E01–E04 y agregar una etapa física E05 y una etapa de evaluación del detector E06.
+
+| Etapa | Experimento                   | Naturaleza                  | Muestra                          |
+| ----- | ----------------------------- | --------------------------- | -------------------------------- |
+| E01   | Loopback local                | Computacional               | 50                               |
+| E02   | Comunicación LAN              | Experimental sin RF Sub-GHz | 50                               |
+| E03   | HTTP directo y retransmisión  | Experimental sin RF Sub-GHz | 60 por configuración             |
+| E04   | Rutas alternativas multisalto | Simulación                  | 100                              |
+| E05   | Comunicación real a 915 MHz   | Experimental RF             | ≥ 150 recomendados por condición |
+| E06   | Detección autónoma            | Experimental                | Por justificar                   |
+
+E05 y E06 deberán aparecer como pendientes hasta contar con resultados verificables.
+
+### **Tarea 5.3. Documentación del banco experimental**
+
+Conservar los dispositivos previamente registrados:
+
+- Laptop con Kali Linux.
+- iPhone 17.
+- Teléfono Oppo Android.
+- Módem ZTE.
+- Router Steren COM-852.
+
+Especificar qué función cumple cada dispositivo y en cuáles experimentos fue utilizado.
+
+### **Tarea 5.4. Variables de investigación**
+
+**Variables independientes:** distancia, entorno, línea de vista, potencia de transmisión, número de saltos, rutas disponibles, configuración radioeléctrica y tamaño de los paquetes.
+
+**Variables dependientes:** PDR, latencia, RSSI, SNR, consumo eléctrico, autonomía, sensibilidad y tasa de falsos positivos.
+
+**Variables controladas:** configuración del radio, antenas, potencia, firmware, intervalo de transmisión, longitud del mensaje, altura de los equipos y condiciones comparables de medición.
+
+### **Tarea 5.5. Sitios de prueba en La Paz**
+
+Seleccionar tres escenarios experimentales, sujetos a autorización y reconocimiento previo.
+
+| Escenario             | Características                   | Finalidad               |
+| --------------------- | --------------------------------- | ----------------------- |
+| A. Espacio abierto    | Línea de vista                    | Desempeño de referencia |
+| B. Entorno urbano     | Edificaciones y obstáculos        | Evaluación NLOS         |
+| C. Entorno periférico | Menor densidad de infraestructura | Viabilidad del piloto   |
+
+Registrar las ubicaciones exactas realmente utilizadas, distancias, coordenadas cuando corresponda y condiciones ambientales.
+
+### **Tarea 5.6. Instrumentos y registros**
+
+Incluir registros CSV, identificadores de secuencia, marcas de tiempo, confirmaciones ACK, RSSI, SNR, registros de retransmisión y mediciones eléctricas.
+
+Para latencia unidireccional, documentar la sincronización de relojes. Si se mide RTT con un reloj monótono, identificarlo como tiempo de ida y vuelta y no como latencia unidireccional.
+
+### **Tarea 5.7. Ética y regulación**
+
+Utilizar mensajes SOS sintéticos, sin activar servicios reales de emergencia. Evitar pruebas con víctimas reales. Obtener consentimiento informado para cualquier evaluación con participantes y aplicar medidas de minimización de datos personales.
+
+Verificar las disposiciones radioeléctricas mexicanas vigentes para la configuración de 915 MHz utilizada.
+
+### **Diagrama metodológico obligatorio**
+
+Medido
+
+Simulado
+
+Pendiente
+
+# **CATEGORÍA IV. RESULTADOS Y DISCUSIÓN**
+
+## **06. Recuadro de resultados**
+
+Prioridad máxima
+
+**Criterio 5 · 9 puntos**
+
+### **Observación principal de los evaluadores**
+
+Realizar una prueba con radio físico de 915 MHz, obtener PDR y RSSI en dos o tres distancias diferentes y comparar estos resultados con la Figura 3 del presupuesto de enlace.
+
+Este es el requisito experimental más importante que todavía falta para fortalecer el cartel. No puede sustituirse por simulaciones, renders o resultados obtenidos mediante HTTP/LAN.
+
+## **06.1. Resultado 1 — Arquitectura del prototipo**
+
+Rediseñar el diagrama de funcionamiento de SENTINEL, separando los componentes físicos, el procesamiento de señales, el transporte de mensajes y las integraciones institucionales propuestas.
+
+### **Diagrama obligatorio**
+
+Arquitectura conceptual. Las conexiones discontinuas representan integraciones futuras. Identificar también el estado de validación de cada módulo restante.
+
+### **Correcciones técnicas obligatorias**
+
+- Eliminar la cámara visible en el render del arete, debido a que la arquitectura describe un micrófono MEMS y sensores biométricos, no una cámara.
+- Diferenciar la arquitectura propuesta del hardware construido.
+- Señalar NOM-151, IPsec, blockchain y conexión con C5 como integraciones pendientes cuando no exista evidencia de implementación.
+- Revisar la estructura del mensaje SOS de 21 bytes, dado que un hash SHA-256 completo ocupa por sí solo 32 bytes. Aclarar si el hash se almacena separadamente, se transmite como un campo truncado o pertenece a otro mensaje.
+- Diferenciar integridad criptográfica, autenticación y cifrado.
+- Aclarar que el ACK confirma recepción técnica y no garantiza atención humana.
+
+## **06.2. Resultado 2 — Presupuesto de enlace a 915 MHz**
+
+Conservar la gráfica de propagación existente y completar los datos faltantes del hardware.
+
+### **Cálculo de pérdida de propagación**
+
+Utilizar la fórmula:
+
+\\[ FSPL=20\log\_{10}(d)+20\log\_{10}(f)+32.44 \\]
+
+Donde la distancia se expresa en kilómetros y la frecuencia en MHz.
+
+Mantener la tabla teórica existente, identificada expresamente como cálculo en espacio libre.
+
+| Distancia | Pérdida teórica |
+| --------- | --------------- |
+| 1 km      | 91.7 dB         |
+| 2.5 km    | 99.6 dB         |
+| 5 km      | 105.6 dB        |
+| 15 km     | 115.2 dB        |
+
+### **Figura 3. Pérdida de propagación teórica a 915 MHz**
+
+Modelo de espacio libre y escenario urbano ilustrativo con n = 3, referenciado a 100 m.
+
+Espacio libreModelo urbano n = 3
+
+50 dB75 dB100 dB125 dB150 dB0.14.18.112.115
+
+Valores calculados, no resultados de campo. No representan cobertura garantizada.
+
+### **Completar el margen de enlace**
+
+\\[ M=P\_{TX}+G\_{TX}+G\_{RX}-L-L\_{sist}-S\_{RX} \\]
+
+Incorporar los datos reales de potencia de transmisión, ganancia de las antenas, pérdidas adicionales y sensibilidad del receptor correspondientes a la configuración utilizada.
+
+### **Modificación gráfica requerida**
+
+- Mantener una curva para espacio libre.
+- Mantener el intervalo urbano de exponentes de propagación entre 2.7 y 3.5.
+- Agregar puntos de medición física cuando se obtengan.
+- Diferenciar pérdidas en dB y potencia recibida RSSI en dBm.
+- Convertir las mediciones a pérdida de trayecto mediante el presupuesto de enlace antes de superponerlas sobre la gráfica de pérdidas.
+- Agregar una interpretación técnica de los resultados.
+
+No afirmar que los 15 km corresponden a una cobertura comprobada del prototipo.
+
+## **06.3. Resultado 3 — Banco de pruebas E01–E04**
+
+Conservar las gráficas estadísticas actuales e incorporar etiquetas claras sobre el origen de cada dato.
+
+### **Resultados disponibles**
+
+### **Entrega de paquetes registrada**
+
+Resultados preliminares del cartel actual
+
+E01
+
+Loopback local
+
+### **100%**
+
+E02
+
+Comunicación LAN
+
+### **100%**
+
+E03
+
+HTTP y retransmisión
+
+### **100%**
+
+E04
+
+Simulación de rutas
+
+### **97%**
+
+E04 · Latencia p50
+
+# **44.96 ms**
+
+E04 · Latencia p95
+
+# **67.48 ms**
+
+Las latencias de E04 corresponden a una simulación.
+
+### **Gráficos obligatorios**
+
+Conservar o reconstruir los siguientes elementos a partir de los datos originales:
+
+1. Gráfico de PDR por experimento.
+2. Gráfico de intervalos de confianza de Wilson al 95 %.
+3. Distribución de latencias por configuración.
+4. Comparación de comunicación directa frente a retransmisión.
+5. Diagrama de rutas alternativas A→B→C y A→D→C.
+
+Utilizar medianas, percentiles y distribuciones reales cuando existan registros suficientes. No inventar histogramas a partir de promedios aislados.
+
+## **06.4. Resultado 4 — Nueva prueba física E05**
+
+### **Objetivo experimental**
+
+Comprobar el desempeño de una comunicación real mediante radio de 915 MHz.
+
+### **Protocolo de ejecución**
+
+1. Configurar un nodo transmisor y un nodo receptor.
+2. Registrar los modelos de hardware y versiones de firmware.
+3. Configurar frecuencia, potencia, ancho de banda, factor de dispersión y demás parámetros aplicables.
+4. Verificar las condiciones regulatorias de operación.
+5. Realizar una prueba inicial de comunicación a corta distancia.
+6. Seleccionar dos o tres distancias medibles y seguras.
+7. Transmitir mensajes sintéticos numerados secuencialmente.
+8. Registrar paquetes enviados, recibidos, duplicados y perdidos.
+9. Registrar RSSI y SNR de los paquetes recibidos.
+10. Medir la latencia con un procedimiento temporal documentado.
+11. Calcular PDR e intervalos de confianza.
+12. Comparar los resultados con el presupuesto de enlace.
+13. Si existe un tercer nodo, realizar adicionalmente una prueba de retransmisión física multisalto.
+
+### **Distancias experimentales propuestas**
+
+| Prueba | Distancia propuesta | Condición              |
+| ------ | ------------------- | ---------------------- |
+| E05-A  | 100 m               | LOS                    |
+| E05-B  | 250 m               | LOS o NLOS documentado |
+| E05-C  | 500 m               | LOS o NLOS documentado |
+
+Las distancias son una propuesta inicial y deberán ajustarse a los sitios, condiciones y resultados reales.
+
+### **Tabla obligatoria de resultados**
+
+| Métrica            | E05-A     | E05-B     | E05-C     |
+| ------------------ | --------- | --------- | --------- |
+| Distancia real     | Pendiente | Pendiente | Pendiente |
+| Paquetes enviados  | —         | —         | —         |
+| Paquetes recibidos | —         | —         | —         |
+| PDR (%)            | —         | —         | —         |
+| IC de Wilson 95 %  | —         | —         | —         |
+| RSSI mediano (dBm) | —         | —         | —         |
+| SNR mediano (dB)   | —         | —         | —         |
+| Latencia p50 (ms)  | —         | —         | —         |
+| Latencia p95 (ms)  | —         | —         | —         |
+
+### **Gráficos nuevos obligatorios**
+
+**A. PDR frente a distancia**
+
+**B. RSSI frente a distancia**
+
+**C. Distribución de latencias**
+
+Plantillas de composición. No contienen resultados experimentales ficticios.
+
+Agregar, si existe espacio, una gráfica de SNR frente a distancia y una comparación de enlace directo frente a enlace multisalto.
+
+# **CATEGORÍA V. EVIDENCIA DEL DESARROLLO TECNOLÓGICO**
+
+## **07. Aplicación del conocimiento**
+
+Criterio 6
+
+**Valor máximo: 3 puntos**
+
+### **Observación que debe resolverse**
+
+Sustituir los renders por fotografías reales del prototipo, aunque su construcción todavía se encuentre en una protoboard.
+
+### **Tarea 7.1. Evidencia fotográfica**
+
+Incorporar fotografías propias que demuestren la implementación física.
+
+[How to use ESP32 for LoRa communication with the Things Network?](https://images.openai.com/static-rsc-4/sUjevaGiJhdWbT8Bzjm-A3lY2-yrKYNRPtysyKF06FMJ01wU_SYLnjqE7Fgh1OYBWZAc8HRriD05xiLrujDPyViJCQXYBodtgdnt0oJvCOZTAJ8LkoZDilyySPGO-29dwv1-_BnCoQnNoJYu8pxBtMT674ovugRqn97D9-Le6ng?purpose=inline)
+
+**Fotografía A**
+
+Prototipo completo en protoboard.
+
+[Interfacing SX1278 (Ra-02) LORA Module with Arduino | by Shathira Lakdilu | Medium](https://images.openai.com/static-rsc-4/dmsGcZiJ9EvXsCKCv6eK6jKL8GQcKdJM85mr-WpcjO6gZGyJVrrG9j4f1bhyCa2K3kWhE2YxlqB-kSQZT34G7tfQnzxgi7rgUNYfitikfBVabDMhMqdke241Fhq4UMZVmLwjIZ1kgxOmDec-U5m-eZPdoEcrRZSCM5iWVluAIJY?purpose=inline)
+
+**Fotografía B**
+
+Nodo transmisor y nodo receptor.
+
+[ESP32 LoRa Communication Project - Long-Range IoT Wireless - ESP32 DIY Kit | TecnoMate](https://images.openai.com/static-rsc-4/2J2xGwlUe2ZxweiFcQPAHml2r61CYP6m3aoWpNa-ZFEM_tV8yCYCu4jSkAECYOM8J3fx2Cv2vy2_BbatmOo6f1kEwxxKaF8vAXVlANNxoIN0v5m51S1pPUagA5iectGuS7iTKsiSAgh4K-ZksQa8DET43Ay0mnQUYoQaPzoobec?purpose=inline)
+
+**Fotografía C**
+
+Banco experimental y registros de transmisión.
+
+[Pushing the Limits: A 6km LoRa Range Test with the PTSolns SX1276 Shield](https://images.openai.com/static-rsc-4/_9eQELP8fCdqWbEhCDfzWzK4EyNdYna4Hzq-0Z5E73uWaVAah3Iqmi_G4txmGzfROMEHX5eAnLmjXOE32fwUhrWwDOq4wVsCfXIY5NmlXy_dFoRRG8u5S6Q9rSulgutEfhShSro85brOrejwhOeqUImhb172acRO30b1Fu_uP5c?purpose=inline)
+
+**Fotografía D**
+
+Montaje para pruebas físicas de campo.
+
+Estas imágenes constituyen referencias del tipo de fotografías que deben obtenerse. **No incorporarlas como evidencia del prototipo SENTINEL.**
+
+Cada fotografía real deberá incluir un pie descriptivo con el número de figura, componente, función y etapa experimental.
+
+### **Tarea 7.2. Evidencia de software y firmware**
+
+Incorporar capturas auténticas de:
+
+- Código del transmisor.
+- Código del receptor.
+- Generación de mensajes SOS.
+- Identificadores de secuencia.
+- Registro de paquetes enviados y recibidos.
+- Confirmaciones ACK.
+- Lecturas RSSI/SNR.
+- Registros CSV.
+
+Seleccionar únicamente las capturas más representativas para el cartel. Colocar el código completo en el repositorio.
+
+### **Tarea 7.3. Código QR**
+
+Conservar y verificar el código QR existente.
+
+El repositorio deberá contener, cuando estén disponibles, código fuente, firmware, documentación técnica, datos experimentales, instrucciones de reproducción, fotografías y video demostrativo.
+
+Comprobar que el QR sea escaneable, que el enlace funcione y que los permisos permitan a los evaluadores acceder al material.
+
+# **CATEGORÍA VI. ANÁLISIS ESTADÍSTICO Y DISCUSIÓN CIENTÍFICA**
+
+## **08. Recuadro de análisis**
+
+Criterio 7
+
+**Valor máximo: 9 puntos**
+
+### **Observación que debe resolverse**
+
+Ampliar la muestra experimental, conservar los intervalos de confianza de Wilson y comparar las mediciones físicas con el presupuesto de enlace.
+
+### **Tarea 8.1. Cálculo de PDR**
+
+\\[ PDR=\frac{N\_{\text{recibidos únicos}}}{N\_{\text{enviados}}}\times100 \\]
+
+Excluir paquetes duplicados del conteo de entregas únicas y explicar las condiciones de contabilización de retransmisiones.
+
+### **Tarea 8.2. Intervalos de confianza**
+
+Calcular el intervalo de Wilson al 95 % para cada condición experimental.
+
+Ampliar la muestra a un mínimo recomendado de 150 transmisiones por condición principal, procurando que las pruebas representen condiciones comparables y documentando posibles pérdidas correlacionadas.
+
+La realización de 150 transmisiones no garantiza automáticamente que la meta del 95 % quede demostrada. Evaluar el límite inferior del intervalo obtenido.
+
+### **Herramienta de comprobación estadística**
+
+Ejemplo interactivo para planificar la muestra. No representa resultados de SENTINEL.
+
+Paquetes enviados
+
+Paquetes recibidos
+
+PDR observado
+
+# **98.67 %**
+
+IC Wilson 95 %
+
+## **95.27–99.63 %**
+
+El límite inferior alcanza la meta del 95 %.
+
+### **Tarea 8.3. Análisis de latencia**
+
+Calcular media, desviación estándar, mediana, p95, valores mínimos, máximos y proporción de mensajes recibidos dentro de 2.5 segundos.
+
+Diferenciar el tiempo de transmisión por radio, retransmisión, procesamiento del detector, procesamiento criptográfico y entrega al gateway.
+
+No presentar el tiempo de respuesta institucional como parte de la latencia medida si no fue evaluado.
+
+### **Tarea 8.4. Matriz de confusión del detector**
+
+Evaluar la detección autónoma mediante escenarios controlados, datos sintéticos o conjuntos de datos debidamente autorizados.
+
+### **Figura. Matriz de confusión**
+
+Calcular las siguientes métricas:
+
+\\[ Sensibilidad=\frac{VP}{VP+FN} \\]
+
+\\[ Especificidad=\frac{VN}{VN+FP} \\]
+
+\\[ FPR=\frac{FP}{FP+VN}\times100 \\]
+
+Definir qué constituye un evento positivo o negativo y cómo se obtiene la etiqueta de referencia.
+
+No introducir porcentajes de precisión del algoritmo hasta concluir esta evaluación.
+
+### **Tarea 8.5. Discusión**
+
+Redactar una discusión que compare los resultados teóricos, simulados y medidos, respondiendo qué se comprobó, qué no se comprobó, por qué existen diferencias y cuáles son las limitaciones del sistema.
+
+# **CATEGORÍA VII. VINCULACIÓN SOCIAL Y VIABILIDAD**
+
+## **09. Aplicación a un problema real**
+
+Criterio 8
+
+**Valor máximo: 3 puntos**
+
+### **Observación que debe resolverse**
+
+Reforzar la pertinencia social mediante una institución, colectivo, municipio o centro de atención que confirme la existencia de la necesidad atendida.
+
+### **Tarea 9.1. Vinculación institucional**
+
+Identificar instituciones potencialmente relacionadas con la atención de violencia de género en La Paz:
+
+- Instancias municipales o estatales de atención a las mujeres.
+- Colectivos de apoyo.
+- Autoridades municipales.
+- C5 o instituciones competentes en emergencias.
+- Universidades y organizaciones comunitarias.
+
+Solicitar una carta de interés, entrevista, correo institucional o documento que confirme la pertinencia del problema.
+
+No utilizar logotipos de instituciones como si existiera colaboración formal cuando esta no se haya confirmado.
+
+### **Tarea 9.2. Evidencia de necesidad**
+
+Incorporar en el cartel un recuadro breve con la institución consultada, tipo de evidencia, fecha, necesidad identificada y potencial contribución de SENTINEL.
+
+Si no existe respuesta institucional, identificar el acercamiento como pendiente o propuesto.
+
+### **Diagrama de aplicación social**
+
+Modelo de aplicación comunitaria propuesto, sujeto a validación institucional.
+
+## **10. Recuadro de impacto y viabilidad económica**
+
+Criterio 9
+
+**Valor máximo: 6 puntos**
+
+### **Observación que debe resolverse**
+
+Agregar el número de nodos necesarios para cubrir la zona piloto y calcular el costo por mujer beneficiada.
+
+### **Tarea 10.1. Conservar y verificar el presupuesto existente**
+
+Mantener los escenarios económicos del cartel V2.
+
+| Relés | CAPEX   | OPEX mensual | TCO a 36 meses |
+| ----- | ------- | ------------ | -------------- |
+| 1     | $57,000 | $1,780       | $121,080       |
+| 3     | $66,800 | $2,140       | $143,840       |
+| 5     | $76,600 | $2,500       | $166,600       |
+
+Todos los importes corresponden a pesos mexicanos y constituyen estimaciones presupuestarias del proyecto.
+
+Verificar y documentar el origen de los costos, fecha de cotización, componentes incluidos y supuestos utilizados.
+
+\\[ TCO=CAPEX+(36\times OPEX) \\]
+
+### **Gráfico financiero obligatorio**
+
+### **Costo total estimado a 36 meses**
+
+$0$45 k$90 k$135 k$180 k1 relé3 relés5 relés
+
+Estimaciones del cartel V2 en MXN.
+
+Conservar adicionalmente la gráfica de CAPEX por categoría del piloto base, verificando que sus partidas sumen el total reportado.
+
+### **Tarea 10.2. Dimensionamiento de la red piloto**
+
+Determinar:
+
+- Superficie del polígono piloto en km².
+- Alcance efectivo por nodo obtenido experimentalmente.
+- Distancia admisible entre nodos.
+- Número de retransmisores.
+- Número de gateways.
+- Redundancia necesaria.
+- Infraestructura disponible.
+- Población femenina dentro del área de influencia.
+
+No utilizar los 15 km teóricos como alcance garantizado para calcular la cantidad de nodos.
+
+### **Tarea 10.3. Mapa de cobertura**
+
+Generar un mapa vectorial sobre la zona piloto con nodos numerados, enlaces, áreas de cobertura estimada, posibles zonas de sombra y rutas alternativas.
+
+Esquema ilustrativo de cobertura. Sustituir por un mapa geográfico con el polígono, distancias y nodos justificados.
+
+### **Tarea 10.4. Costo por mujer beneficiada**
+
+Calcular dos indicadores:
+
+\\[ Costo\_{\text{beneficiaria inicial}}= \frac{CAPEX}{N\_{\text{beneficiarias}}} \\]
+
+\\[ Costo\_{\text{beneficiaria a 36 meses}}= \frac{TCO}{N\_{\text{beneficiarias}}} \\]
+
+Utilizar la población femenina del polígono piloto, no toda la población del municipio si la red únicamente cubre una zona pequeña.
+
+### **Cálculo del costo por beneficiaria**
+
+Introducir una población justificada para el área piloto.
+
+1 relé3 relés5 relés
+
+Número de mujeres beneficiarias potenciales
+
+Costo inicial por mujer
+
+# **—**
+
+Costo por mujer a 36 meses
+
+# **—**
+
+Los resultados son estimaciones económicas, no beneficiarias efectivamente atendidas.
+
+# **CATEGORÍA VIII. ORIGINALIDAD E INNOVACIÓN**
+
+## **11. Resultado comparativo con alternativas**
+
+Criterio 10
+
+**Valor máximo: 6 puntos**
+
+### **Observación que debe resolverse**
+
+Agregar a Bindi (Miranda et al., 2022) dentro de la tabla comparativa para demostrar las diferencias científicas y tecnológicas de SENTINEL.
+
+### **Tarea 11.1. Ampliar la tabla comparativa**
+
+Incluir cuatro categorías:
+
+| Característica           | Apps móviles     | Botones 4G/5G       | Bindi             | SENTINEL                         |
+| ------------------------ | ---------------- | ------------------- | ----------------- | -------------------------------- |
+| Comunicación             | Celular/Wi-Fi    | Celular             | Verificar estudio | Mesh 915 MHz propuesta           |
+| Activación               | Según aplicación | Según modelo        | Multisensor       | Multisensor propuesta            |
+| Detección fisiológica    | Variable         | Variable            | Documentada       | Pendiente de validar             |
+| Procesamiento local      | Variable         | Variable            | Verificar estudio | Edge AI propuesta                |
+| Retransmisión multisalto | Verificar        | Verificar           | Verificar         | Probada en software y simulación |
+| Integridad digital       | Variable         | Variable            | Verificar estudio | SHA-256 evaluado según evidencia |
+| Dependencia celular      | Según aplicación | Sí, en enlace 4G/5G | Verificar estudio | No prevista en tramo mesh        |
+| Validación física        | Según producto   | Según producto      | Según publicación | Pendiente de RF                  |
+
+Completar cada celda con información documentada y referencias verificables.
+
+No utilizar cruces de ausencia cuando la publicación no proporcione información suficiente. En ese caso, utilizar «No documentado».
+
+### **Tarea 11.2. Explicar la aportación novedosa**
+
+Redactar la aportación de SENTINEL como la integración de tres áreas tecnológicas:
+
+Integración tecnológica propuesta. La originalidad deberá sustentarse mediante la revisión de antecedentes.
+
+Evitar afirmar que SENTINEL es el primer dispositivo mundial de su categoría o que supera a Bindi sin evidencia comparativa suficiente.
+
+# **CATEGORÍA IX. CONCLUSIONES Y ESTADO DEL PROYECTO**
+
+## **12. Recuadro de conclusiones/aplicación**
+
+Reescribir las conclusiones una vez integrados los resultados disponibles y las limitaciones.
+
+La redacción deberá responder:
+
+1. ¿Qué problema atiende SENTINEL?
+2. ¿Qué se desarrolló efectivamente?
+3. ¿Cuáles resultados fueron comprobados mediante software?
+4. ¿Cuáles corresponden a simulaciones?
+5. ¿Cuáles fueron comprobados mediante radio físico?
+6. ¿Se alcanzaron los objetivos estadísticos?
+7. ¿Qué aporta el proyecto frente a Bindi y otras alternativas?
+8. ¿Qué evidencia falta para avanzar al Nivel 3?
+
+### **Afirmaciones que deben eliminarse, moderarse o comprobarse**
+
+| Afirmación cuestionable      | Tratamiento requerido                                         |
+| ---------------------------- | ------------------------------------------------------------- |
+| Alcance de 15 km             | Identificar como escenario teórico no demostrado              |
+| Autonomía de 72 horas        | Identificar como objetivo pendiente                           |
+| Valor probatorio pleno       | Eliminar como garantía jurídica                               |
+| Sistema inexpugnable         | Sustituir por mecanismos de seguridad evaluables              |
+| 85 % más rápido que el 911   | Eliminar si no existe estudio comparativo                     |
+| Latencia total de 2.41 s     | No utilizar sin registro experimental reproducible            |
+| Integración operativa con C5 | Identificar como propuesta                                    |
+| Blockchain implementado      | Acreditar o identificar como pendiente                        |
+| Sellado NOM-151              | Diferenciar propuesta de certificación efectivamente obtenida |
+
+Aclarar que la conservación de mensajes mediante mecanismos relacionados con la NOM-151 no garantiza por sí sola su admisibilidad ni valor probatorio judicial.
+
+### **Gráfico de madurez tecnológica**
+
+**01. Diseño conceptual**
+
+Concluido según el cartel
+
+**02. Banco experimental de software**
+
+Concluido según el cartel
+
+**03. Prototipo físico y validación RF**
+
+En desarrollo
+
+**04. Validación del detector autónomo**
+
+Pendiente
+
+**05. Piloto institucional · Nivel 3**
+
+Propuesto
+
+Actualizar los estados únicamente cuando exista evidencia de la conclusión de cada fase.
+
+# **CATEGORÍA X. PRESENTACIÓN VISUAL Y COMPOSICIÓN**
+
+## **13. Diseño integral del cartel**
+
+Criterio 11
+
+**Valor máximo: 3 puntos**
+
+### **Instrucciones de diseño**
+
+Conservar el formato institucional, las proporciones de la plantilla, los encabezados horizontales, la distribución de dos columnas y la identidad visual de la versión V2.
+
+Utilizar una misma colorimetría, tipografía, grosor de líneas, márgenes, radios de esquina, flechas y composición gráfica en todos los recuadros.
+
+### **Paleta cromática propuesta**
+
+\#3B4968
+
+Azul institucional
+
+\#A8B3CA
+
+Azul secundario
+
+\#F1F3F7
+
+Gris frío
+
+\#B18444
+
+Ámbar
+
+\#C62435
+
+Rojo de énfasis
+
+Utilizar el azul oscuro para resultados medidos, azul secundario para simulaciones, ámbar para actividades pendientes y rojo para advertencias justificadas o referencias institucionales.
+
+### **Distribución propuesta del cartel final**
+
+Esquema de composición adaptable al formato institucional original. Dar prioridad al espacio destinado a los resultados E05.
+
+### **Requisitos técnicos de diseño**
+
+- Mantener todas las gráficas, diagramas y tablas como elementos vectoriales o editables.
+- Utilizar fotografías con resolución suficiente para impresión.
+- Mantener títulos, subtítulos y pies de figuras legibles.
+- Eliminar fórmulas LaTeX sin renderizar.
+- Utilizar unidades correctamente identificadas.
+- Evitar imágenes decorativas que no aporten evidencia.
+- Eliminar espacios vacíos excesivos.
+- Reducir párrafos redundantes.
+- Verificar alineación y simetría.
+- Numerar figuras y tablas consecutivamente.
+- Identificar todos los renders como ilustrativos.
+- Retirar el render con cámara o corregirlo para que corresponda con los componentes reales.
+- No incorporar la página de observaciones de los evaluadores al cartel que será impreso.
+
+# **CATEGORÍA XI. REFERENCIAS Y TRAZABILIDAD DOCUMENTAL**
+
+## **14. Recuadro de referencias APA 7.ª edición**
+
+Conservar las referencias verificadas del cartel e incorporar las nuevas fuentes solicitadas.
+
+### **Fuentes obligatorias por categoría**
+
+| Categoría                 | Referencias requeridas                           |
+| ------------------------- | ------------------------------------------------ |
+| Estadísticas de violencia | SESNSP                                           |
+| Población femenina        | INEGI o CONAPO                                   |
+| Contexto social           | ENDIREH                                          |
+| LoRa y LPWAN              | Augustin et al. y estudios recientes             |
+| Propagación               | Rappaport                                        |
+| Computación en el borde   | Shi et al.                                       |
+| Wearables                 | Miranda et al. y estudios recientes              |
+| Integridad digital        | Fuentes técnicas correspondientes                |
+| Regulación                | NOM-151 y disposiciones radioeléctricas vigentes |
+| Estadística               | Wilson                                           |
+| Hardware                  | Hojas de datos de los fabricantes utilizados     |
+
+Verificar que cada referencia aparezca citada en el cuerpo del cartel y que cada cita tenga su referencia correspondiente.
+
+No generar DOI ficticios ni referencias académicas inexistentes.
+
+# **CATEGORÍA XII. COMUNICACIÓN ORAL Y DEMOSTRACIÓN**
+
+## **15. Preparación de exposición ante evaluadores**
+
+Criterio 12
+
+**Valor máximo: 3 puntos**
+
+### **Tarea 15.1. Video demostrativo de 60 segundos**
+
+Preparar un video con la siguiente estructura:
+
+00–08 s
+
+**Problema**
+
+Violencia de género y desconexión tecnológica.
+
+08–16 s
+
+**Solución**
+
+Presentación de SENTINEL y su arquitectura.
+
+16–28 s
+
+**Hardware**
+
+Mostrar los componentes y el montaje real disponible.
+
+28–42 s
+
+**Demostración**
+
+Enviar una alerta sintética y mostrar la recepción real.
+
+42–52 s
+
+**Resultados**
+
+Mostrar PDR, latencia y RSSI disponibles.
+
+52–60 s
+
+**Impacto**
+
+Aplicación en La Paz y próximos pasos.
+
+Si la transmisión física todavía no está disponible, mostrar el banco experimental existente e identificar expresamente el tipo de prueba.
+
+### **Tarea 15.2. Preparar respuestas técnicas**
+
+Elaborar respuestas sustentadas para las siguientes preguntas del jurado:
+
+- ¿Cómo se comprobó el alcance de 15 km?
+- ¿Por qué se seleccionó la frecuencia de 915 MHz?
+- ¿Cuál es el modelo exacto de radio y microcontrolador?
+- ¿Cuál es la diferencia entre LoRa, LoRaWAN y LoRa Mesh?
+- ¿Qué resultados corresponden a simulaciones?
+- ¿Qué resultados provienen de pruebas físicas?
+- ¿Cómo se demuestra que el PDR alcanza el 95 %?
+- ¿Cómo se calcula la latencia extremo a extremo?
+- ¿Cómo se controlan los falsos positivos?
+- ¿Cómo se protege la privacidad de la usuaria?
+- ¿Qué sucede si falla uno de los nodos?
+- ¿Qué sucede si el gateway pierde acceso a internet?
+- ¿Cuál es el alcance legal de la NOM-151?
+- ¿Existe una colaboración formal con C5?
+- ¿Qué distingue a SENTINEL de Bindi?
+- ¿Cuánto cuesta implementar un piloto?
+- ¿Cuántas mujeres podrían beneficiarse?
+- ¿Qué falta para avanzar al Nivel 3?
+
+Preparar respuestas breves que diferencien las capacidades propuestas de aquellas que ya fueron comprobadas.
+
+# **CATEGORÍA XIII. INVENTARIO GENERAL DE IMÁGENES, GRÁFICOS Y TABLAS**
+
+## **16. Recursos visuales que deberán producirse**
+
+Generar, actualizar o recopilar los siguientes elementos gráficos, priorizando aquellos que atienden directamente las observaciones de los evaluadores.
+
+| ID  | Recurso visual                            | Ubicación                 | Prioridad      |
+| --- | ----------------------------------------- | ------------------------- | -------------- |
+| V01 | Mapa de Baja California Sur               | Problema                  | Alta           |
+| V02 | Mapa del polígono piloto                  | Problema e impacto        | Alta           |
+| V03 | Indicadores estadísticos oficiales        | Problema                  | Alta           |
+| V04 | Tarjetas PDR, latencia y falsos positivos | Objetivos                 | Alta           |
+| V05 | Esquema de fundamentación tecnológica     | Marco teórico             | Complementaria |
+| V06 | Diagrama de etapas E01–E06                | Metodología               | Alta           |
+| V07 | Arquitectura de SENTINEL                  | Resultados                | Obligatoria    |
+| V08 | Fotografías reales del prototipo          | Resultados                | Obligatoria    |
+| V09 | Fotografías del banco experimental        | Metodología o repositorio | Alta           |
+| V10 | Gráfica de presupuesto de enlace          | Resultados                | Obligatoria    |
+| V11 | Gráfica PDR con IC de Wilson              | Resultados y análisis     | Obligatoria    |
+| V12 | Distribución de latencias                 | Resultados                | Obligatoria    |
+| V13 | Diagrama de rutas multisalto              | Resultados                | Alta           |
+| V14 | Gráfica PDR frente a distancia real       | E05                       | Crítica        |
+| V15 | Gráfica RSSI frente a distancia real      | E05                       | Crítica        |
+| V16 | Gráfica SNR frente a distancia            | E05                       | Alta           |
+| V17 | Comparación teórica y experimental        | Análisis                  | Crítica        |
+| V18 | Matriz de confusión                       | Análisis del detector     | Alta           |
+| V19 | Tabla comparativa con Bindi               | Originalidad              | Obligatoria    |
+| V20 | Gráfica CAPEX por categoría               | Impacto                   | Alta           |
+| V21 | Gráfica TCO por escenario                 | Impacto                   | Alta           |
+| V22 | Mapa de cobertura piloto                  | Impacto                   | Obligatoria    |
+| V23 | Indicador de costo por beneficiaria       | Impacto                   | Obligatoria    |
+| V24 | Diagrama de aplicación comunitaria        | Aplicación                | Complementaria |
+| V25 | Diagrama de madurez tecnológica           | Conclusiones              | Alta           |
+| V26 | Código QR funcional                       | Repositorio               | Obligatoria    |
+| V27 | Capturas reales de código y firmware      | Repositorio               | Alta           |
+| V28 | Video demostrativo de 60 segundos         | Exposición                | Obligatoria    |
+
+Integrar en el cartel los recursos prioritarios y trasladar las evidencias complementarias al repositorio cuando el espacio sea insuficiente.
+
+# **CATEGORÍA XIV. ORDEN DE EJECUCIÓN DE LAS CORRECCIONES**
+
+## **17. Plan de trabajo por fases**
+
+**01**
+
+**Investigación y verificación documental**
+
+Fuentes oficiales, población, bibliografía reciente, referencias APA y antecedentes de Bindi.
+
+**02**
+
+**Corrección metodológica**
+
+Hardware, sitios, instrumentos, variables, muestra y protocolos.
+
+**03**
+
+**Implementación y pruebas físicas**
+
+Construcción, comunicación real de 915 MHz, evidencia fotográfica y registros CSV.
+
+**04**
+
+**Análisis de datos**
+
+PDR, Wilson, RSSI, SNR, latencias y evaluación del detector cuando esté disponible.
+
+**05**
+
+**Impacto y vinculación**
+
+Dimensionamiento del piloto, costos, beneficiarias y evidencia institucional.
+
+**06**
+
+**Rediseño y preparación final**
+
+Cartel, tablas, gráficas, fotografías, referencias, QR y exposición.
+
+# **CATEGORÍA XV. CONTROL FINAL DE CALIDAD**
+
+## **18. Lista de comprobación de la rúbrica completa**
+
+Antes de considerar concluido el cartel, comprobar de forma individual los doce criterios de evaluación y exigir evidencia verificable para cada uno.
+
+Puntaje máximo asociado a criterios comprobados
+
+# **0**
+
+/ 60 puntos
+
+## **0 %**
+
+**1. Problema**
+
+Cifras oficiales, citas y delimitación geográfica.
+
+3 pts
+
+**2. Objetivos**
+
+PDR, latencia y meta justificada de falsos positivos.
+
+6 pts
+
+**3. Marco teórico**
+
+Dos estudios adicionales de 2021–2025 y referencias verificadas.
+
+6 pts
+
+**4. Metodología**
+
+Hardware exacto, sitios, instrumentos, muestra y condiciones.
+
+3 pts
+
+**5. Resultados**
+
+Prueba física de 915 MHz con PDR y RSSI a diferentes distancias.
+
+9 pts
+
+**6. Aplicación del conocimiento**
+
+Fotografías reales, firmware, repositorio y QR funcional.
+
+3 pts
+
+**7. Análisis**
+
+IC de Wilson, ampliación de muestra y comparación experimental.
+
+9 pts
+
+**8. Problema real**
+
+Evidencia de necesidad y vinculación institucional.
+
+3 pts
+
+**9. Impacto**
+
+Cobertura piloto, número de nodos y costo por beneficiaria.
+
+6 pts
+
+**10. Originalidad**
+
+Comparativa científica con Bindi y aportación diferenciada.
+
+6 pts
+
+**11. Presentación visual**
+
+Diseño institucional, gráficas editables y renders identificados.
+
+3 pts
+
+**12. Comunicación oral**
+
+Video de 60 segundos y respuestas técnicas sustentadas.
+
+3 pts
+
+Lista de autocontrol. La asignación efectiva de puntos corresponde al jurado.Reiniciar comprobación
+
+# **INSTRUCCIÓN FINAL DE GENERACIÓN**
+
+Entregar una versión integralmente corregida del cartel científico SENTINEL que conserve su identidad institucional y fortalezca su calidad científica, tecnológica, estadística y visual.
+
+Cada recuadro deberá contener información concisa, verificable y directamente relacionada con los requisitos de la rúbrica. Cada gráfica deberá identificar sus unidades, fuente, muestra, metodología y naturaleza de los datos. Cada fotografía deberá corresponder a evidencia real o estar expresamente identificada como ilustrativa.
+
+Priorizar la demostración experimental sobre la decoración, el rigor metodológico sobre las afirmaciones promocionales y la evidencia reproducible sobre las capacidades hipotéticas.
+
+No eliminar resultados válidos de las versiones anteriores. No confundir metas con resultados, simulaciones con pruebas físicas, costos estimados con gastos realizados ni instituciones potenciales con colaboradores confirmados.
+
+**El objetivo final es atender los 12 criterios de evaluación, cubrir las observaciones correspondientes a los 60 puntos disponibles y presentar SENTINEL como un proyecto de investigación de Nivel 2 científicamente sustentado, reproducible, técnicamente viable y con una ruta claramente definida hacia el Nivel 3.**

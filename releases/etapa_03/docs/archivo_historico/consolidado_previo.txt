@@ -1,0 +1,203 @@
+La generación automática de archivos descargables encontró un inconveniente técnico en este intento; por ello, a continuación se entrega el **paquete maestro completo, conciliado y depurado de la Etapa 3 de SENTINEL** en formato estructurado listo para copiar, guardar, compilar y subir a GitHub. Si deseas generar los archivos descargables (`.pdf` o `.zip`) a partir de este consolidado, puedes solicitarlo en un siguiente mensaje.
+
+---
+
+## Sistema de Diseño Institucional y Control de Evidencia
+
+Todo el documento, los gráficos a 300 DPI y el cartel final unifican la identidad visual definida para el proyecto y clasifican cada dato según su naturaleza para impedir confusiones entre metas, simulaciones y mediciones reales.
+
+| Token / Código | Color HEX | Aplicación visual obligatoria | Naturaleza del dato |
+| :--- | :--- | :--- | :--- |
+| **Azul institucional** | `#3B4968` | Encabezados, estructura principal, datos observados (`OBS`) y cálculos (`CALC`) | Medido en software/LAN o teórico exacto |
+| **Azul secundario** | `#A8B3CA` | Simulaciones discretas y paramétricas (`MOD`), subtítulos y barras de apoyo | Simulado computacionalmente |
+| **Gris frío** | `#F1F3F7` | Fondos de recuadros, tarjetas métricas y áreas de gráficos | Base limpia sin ruido visual |
+| **Ámbar** | `#B18444` | Actividades pendientes (`PEND`), metas propuestas y estimaciones (`EST`) | Pendiente de campo / estimación |
+| **Rojo de énfasis** | `#C62435` | Umbrales críticos ($\text{PDR} \ge 95\\%$), alertas, líneas futuras discontinuas (`PROP`) | Advertencia / límite técnico |
+
+---
+
+## Parte I. Instrucciones Maestras Reescritas y Depuradas (Fuente de Verdad)
+
+Esta reescritura elimina las repeticiones de los documentos previos y establece la hoja de ruta definitiva sobre `SENTINEL COMPLETO 3ER ETAPA.txt` e `instrucciones.txt` para cubrir los **12 criterios (60/60 puntos)** de la rúbrica UVM Nivel 2.
+
+1. **Regla absoluta de integridad científica:** Queda prohibido inventar mediciones RF de campo, porcentajes del detector autónomo, fotografías del hardware, cotizaciones firmadas, convenios institucionales o DOI inexistentes. Todo elemento dependiente de ejecución física o gestión externa se marca explícitamente como **Pendiente de validación (`PEND`)**.
+2. **Jerarquía documental:** La versión más reciente del cartel (`V2`), `SENTINEL COMPLETO 3ER ETAPA.txt` e `instrucciones.txt` prevalecen sobre `1-1.pdf`. Se conserva la evidencia válida de `E01–E04` y se elimina la página 2 de `1-1.pdf` (*"NO IMPRIMIR"*).
+3. **Flujo modular obligatorio en 6 fases:**
+   * **Fase 1 (Auditoría documental y citas):** Verificar cifras oficiales con periodo exacto (SESNSP / ISMujeres BCS / ENDIREH 2021 / CONAPO), diferenciar `LoRa` (modulación), `LoRaWAN` (protocolo), `LoRa Mesh` (multisalto) e `IEEE 802.15.4`, incorporar a **Bindi (Miranda et al., 2022)** en la comparativa y completar los dos estudios verificables de 2021–2025 con DOI real.
+   * **Fase 2 (Corrección metodológica y objetivos):** Reescribir el resumen (100–150 palabras) sin afirmar funcionamiento *"100 % autónomo"*, declarar meta propuesta de falsos positivos ($\le 5\\%$), separar hardware implementado (banco local) del candidato propuesto (`ESP32-S3 + SX1262`), agregar `E05` y `E06` y delimitar tres escenarios en La Paz.
+   * **Fase 3 (Evidencia física y repositorio):** Ejecutar `E05` a 915 MHz ($n \ge 150$ por condición en 2–3 distancias), fotografiar el montaje real en protoboard y publicar todo en un repositorio GitHub público con **código QR ISO/IEC 18004 verificado**.
+   * **Fase 4 (Estadística y arquitectura):** Calcular `PDR` sin duplicados e intervalos de Wilson al 95 %, superponer pérdidas medidas sobre `FSPL`, resolver la discrepancia entre trama SOS de 21 bytes y hash `SHA-256` (32 bytes), eliminar la cámara del render del arete y moderar las 9 afirmaciones cuestionadas.
+   * **Fase 5 (Vinculación social e impacto):** Documentar gestiones con ISMujeres / Mesa Morada y Ayuntamiento de La Paz sin usar logotipos ajenos, dimensionar el polígono piloto ($\approx 1\text{ km}^2$) con alcance efectivo real y calcular el costo por mujer sobre el polígono (nunca sobre las 163,291 mujeres municipales).
+   * **Fase 6 (Maquetación y defensa oral):** Maquetar en dos columnas con el Design System oficial, incluir ODS 5, 9, 11 y 16, grabar el video de 60 segundos y preparar las 18 respuestas técnicas ante el jurado.
+
+---
+
+## Parte II. Whitepaper Técnico-Científico Final Completo (SENTINEL | Etapa 3)
+
+### 1. Resumen Ejecutivo
+**SENTINEL** es un proyecto de investigación aplicada de Nivel 2 (UVM Campus En Línea, ciclo 03-2026) que propone una arquitectura de alerta comunitaria basada en una red mesh Sub-GHz a 915 MHz con procesamiento en el borde (*Edge AI*) para escenarios de violencia de género con conectividad celular limitada en Baja California Sur[cite: 3, 4]. En el estado se documentaron 6,869 llamadas al 911 por violencia contra la mujer entre enero y agosto de 2024 y 8 feminicidios al cierre de 2024 (ISMujeres BCS / SESNSP, 2024), junto con una prevalencia estatal de 62.4 % de violencia a lo largo de la vida en mujeres de 15 años y más (ENDIREH 2021)[cite: 4]. A la fecha se validó en software y red local el transporte con 100 % de entrega en `E01` ($n=50$), `E02` ($n=50$) y `E03` ($n=60$ por ruta), y 97 % en la simulación multisalto `E04` ($n=100$, p50 $44.96\text{ ms}$, p95 $67.48\text{ ms}$)[cite: 3, 4]. La prueba física RF a 915 MHz (`E05`, $n \ge 150$) y la evaluación del detector autónomo (`E06`) permanecen pendientes de ejecución en La Paz[cite: 3, 4].
+
+### 2. Fundamentación Social, Delimitación y Alineación Estadística
+Para evitar mezclar escalas geográficas ni unidades de registro, las estadísticas oficiales se desagregan en cuatro niveles:
+
+| Nivel geográfico | Indicador verificado | Cifra y periodo | Fuente / Estatus |
+| :--- | :--- | :--- | :--- |
+| **Nacional (México)** | Prevalencia de violencia en mujeres de 15+ años a lo largo de la vida | **70.1 %** (acumulado) | ENDIREH 2021 (INEGI, 2022) — Verificado |
+| **Estatal (BCS)** | Prevalencia de violencia en mujeres de 15+ años a lo largo de la vida | **62.4 %** ($\approx 218,174$ mujeres sobre 349,638 de 15+ años; universo estatal proyectado 451,515) | Diagnóstico ISMujeres / E040 (ENDIREH 2021 × CONAPO 2026) |
+| **Estatal (BCS)** | Llamadas al 911 por violencia contra la mujer | **6,869** (**ene–ago 2024**, $\sim 28/\text{día}$; solo 53.8 % derivó en denuncia en violencia familiar) | Diagnóstico ISMujeres / SESNSP 2024 (aclarado periodo parcial) |
+| **Estatal (BCS)** | Carpetas de investigación por violencia familiar y feminicidios | **3,344** carpetas y **8 feminicidios** (cierre anual 2024) | SESNSP / ISMujeres BCS 2024 |
+| **Municipal (La Paz)** | Universo poblacional femenino municipal | **163,291** (proyección cartel/CONAPO 2026) vs. **146,438** (Censo INEGI 2020) | Cotejar tabla exacta de origen antes de imprimir; **no** usar como denominador del piloto |
+| **Polígono Piloto (La Paz)** | Población potencial en cobertura efectiva ($\approx 1.08\text{ km}^2$) | **250** (rural), **600** (periurbano) o **1,200** (urbano denso) mujeres | Estimación por densidad AGEB sujeta a validación de campo (`P01–P06`)[cite: 4] |
+
+**Pregunta de investigación:** *¿Puede una red mesh Sub-GHz de 915 MHz con procesamiento en el borde transmitir alertas SOS autónomas con integridad verificable, una tasa de entrega igual o superior al 95 % y una latencia inferior a 2.5 segundos, sin depender de la red celular en el tramo local ni requerir activación manual?*[cite: 3, 4]
+
+### 3. Marco Teórico y Precisión Tecnológica
+* **Diferenciación de capas inalámbricas:** **LoRa** es una modulación de espectro ensanchado por *chirp* (`CSS`) en capa física; **LoRaWAN** es un protocolo y arquitectura en estrella con servidor central; **LoRa Mesh** es una topología descentralizada multisalto con retransmisión y recuperación de rutas ante fallos. Se elimina toda equivalencia errónea con **IEEE 802.15.4** y se aclara que el alcance de 15 km nunca es una propiedad automática del estándar IEEE.
+* **Propagación a 915 MHz:** La pérdida en espacio libre sigue $$FSPL = 20\log_{10}(d) + 20\log_{10}(f) + 32.44$$ con $d$ en km y $f$ en MHz, y el margen de enlace es $$M = P_{TX} + G_{TX} + G_{RX} - L - L_{sist} - S_{RX}$$ considerando degradación urbana ($n = 2.7\text{ a }3.5$) en entornos `NLOS`.
+* **Edge AI y antecedente Bindi:** El procesamiento local reduce latencia y dependencia de la nube (Shi et al., 2016). Como antecedente directo, **Bindi** (Miranda et al., 2022) demostró detección multimodal afectiva en wearables contra la violencia de género; SENTINEL retoma el procesamiento cercano al origen y añade transporte comunitario multisalto sin red celular local.
+* **Integridad y marco regulatorio:** Se distingue entre integridad (`SHA-256`), autenticación y cifrado. La norma **NOM-151-SCFI-2016** sirve como referencia metodológica para conservación de mensajes de datos; su mención no otorga admisibilidad ni valor probatorio judicial pleno sin constancia de un PSC acreditado.
+* **Control de referencias 2021–2025:** El expediente documenta `Miranda et al. (2022)` y `Deb, Tripathi & Reed (2026)` (6G rural). En la auditoría se detectó que dos menciones del Criterio 03 (*vector-distancia LoRa mesh 2024* y *evaluación de malla LoRa 2025*) carecían de ficha APA 7 completa; para no inventar DOI ni dejar citas huérfanas, deben incorporarse sus DOI verificados de IEEE/Scopus/Springer antes de impresión o sostener el recuadro exclusivamente con las fuentes verificadas[cite: 3, 4].
+
+### 4. Arquitectura de 4 Capas, Trama de 21 Bytes y Cadena de 4 Estados SOS
+* **Corrección física del wearable (`PROP`):** Se elimina cualquier cámara del diseño conceptual del arete/collar; el nodo portátil contempla únicamente sensores biométricos (`PPG`), de movimiento (`IMU`), acústico (`MEMS`), microcontrolador y radio Sub-GHz.
+* **Resolución técnica de los 21 bytes frente a `SHA-256` (32 bytes):** La trama aérea mínima transporta **21 bytes (168 bits)** de carga útil compacta (identificador de nodo, número de secuencia, marca de evento y suma de verificación `CRC-8`) para minimizar tiempo en el aire. El resumen criptográfico **`SHA-256` completo (32 bytes / 64 hex)** se calcula y asienta en la bitácora de la estación receptora al momento de recibir la trama (dejando como extensión futura un `MAC` truncado o cifrado `AES` en el enlace aéreo).
+* **Separación estricta de estados:**
+  1. `GENERADO`: evento sintético o disparo del detector con `seq_id` y marca $t_0$.
+  2. `RECIBIDO`: arribo a relé o pasarela con registro `RSSI`/`SNR` y deduplicación.
+  3. `ENTREGADO (ACK)`: confirmación técnica de recepción en estación (**no equivale a atención humana ni despacho policial**).
+  4. `ATENDIDO`: confirmación humana explícita de la persona operadora comunitaria.
+* **Integraciones futuras (`PROP`, líneas discontinuas):** Interconexión con `C5/911`, túneles `IPsec`, `blockchain` y sellado oficial `NOM-151` vía PSC[cite: 3, 4].
+
+### 5. Hardware, Banco Experimental y Etapas `E01–E06`
+* **Banco experimental implementado (`OBS` en `E01–E03`):** Laptop con Kali Linux (servidor, estación receptora y cálculo `SHA-256`), iPhone 17 (cliente `HOT` en Safari), teléfono Oppo Android, módem ZTE y router Steren COM-852 (infraestructura LAN/Wi-Fi).
+* **Hardware candidato seleccionado (`PROP` / `PEND` de adquisición y montaje en `E05`):** Microcontrolador y radio integrados tipo `ESP32-S3 + Semtech SX1262` (915 MHz, banda ISM México/IFT), antena 915 MHz (ganancia referencial $2\text{ dBi}$), sensor `PPG` (`MAX30102`), acelerómetro/IMU (`MPU6050`), micrófono `MEMS` (`INMP441`), batería `LiPo` 3.7 V, relevadores exteriores con panel solar de 20 W y pasarela comunitaria local.
+* **Sincronización y relojes:** Las mediciones `E01–E03` emplean reloj monótono para medir tiempo de ida y vuelta (`RTT`), no latencia unidireccional; para latencia unidireccional en `E05` se documentará sincronización `NTP`/`GPS`.
+
+| Etapa | Experimento | Naturaleza | Muestra ($n$) | PDR / Resultado | IC Wilson 95 % | Latencia p50 / p95 | Estatus |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **E01** | Loopback local (Kali `127.0.0.1`) | `OBS` Software | 50 | 100.0 % (50/50) | 92.87–100.00 % | 1.05 / 2.50 ms (`RTT`) | Concluida |
+| **E02** | `HOT` LAN/Wi-Fi (iPhone 17–ZTE–Kali) | `OBS` Red local | 50 | 100.0 % (50/50) | 92.87–100.00 % | 26.00 / 48.20 ms (`RTT`) | Concluida |
+| **E03** | HTTP Directo $A\rightarrow C$ (orig. / rep.) | `OBS` HTTP local | 60 / 60 | 100.0 % (60/60) | 93.98–100.00 % | 1.07–0.61 / 1.90–0.88 ms | Concluida |
+| **E03** | HTTP 2 Relés $A\rightarrow B_1\rightarrow B_2\rightarrow C$ | `OBS` HTTP local | 60 / 60 | 100.0 % (60/60) | 93.98–100.00 % | 4.11–1.68 / 7.54–2.27 ms | Concluida |
+| **E04** | Rutas $A\rightarrow B\rightarrow C$ y $A\rightarrow D\rightarrow C$ (sem. 42) | `MOD` Simulación | 100 | 97.0 % (97/100) | 91.55–98.97 % | 44.96 / 67.48 ms | Concluida |
+| **E04-S** | Sensibilidad `LOS`/`NLOS` 0.1–5 km (sem. `20261123`) | `MOD` Bernoulli | 2,000 | 100–84 % `LOS`; 95–35.5 % `NLOS` | Por distancia | N/A | Concluida |
+| **E05** | Radio físico 915 MHz en La Paz (`P01–P06`) | `PEND` Campo RF | $\ge 150$/cond. | Pendiente | Pendiente | Pendiente | **Crítico PEND** |
+| **E06** | Detector autónomo `VP/FP/VN/FN` (meta `FPR` $\le 5\\%$) | `PEND` Controlado | Por justificar | Pendiente | Pendiente | Pendiente | **PEND**[cite: 3, 4] |
+
+### 6. Análisis Estadístico, Presupuesto de Enlace y Viabilidad Económica
+* **Justificación de muestra $n \ge 150$:** Con $50/50$ (IC Wilson 95 %: $[92.87\\%, 100\\%]$) o $60/60$ ($[93.98\\%, 100\\%]$), el límite inferior queda debajo de la meta del 95 %. Ampliando a $n = 150$ por condición en `E05`, un desempeño de $148/150$ ($98.67\\%$) produce un IC de Wilson de $[95.27\\%, 99.63\\%]$, demostrando estadísticamente el umbral del 95 %.
+* **Presupuesto de enlace teórico a 915 MHz (`CALC`):** $1\text{ km} = 91.7\text{ dB}$, $2.5\text{ km} = 99.6\text{ dB}$, $5\text{ km} = 105.6\text{ dB}$ y $15\text{ km} = 115.2\text{ dB}$ en espacio libre ideal (nunca cobertura urbana garantizada). En `NLOS` (`E04-S`), el `PDR` cae a 82 % en 1 km y 35.5 % en 5 km, justificando saltos conservadores de $0.25\text{–}0.50\text{ km}$ mediante relés intermedios.
+* **Modelo financiero (`EST`, MXN 2026 antes de IVA):**
+  * **1 relé (mínimo):** CAPEX $57,000 | OPEX $1,780/mes | TCO 36 m **$121,080 MXN**.
+  * **3 relés (piloto base: 5 portátiles $9,500 + 3 relés solares $12,750 + 1 pasarela $4,650 + instrumentos $3,000 + ingeniería NRE $34,000 + instalación $2,900):** CAPEX **$66,800** (+10 % reserva: $73,480) | OPEX **$2,140/mes** ($1,790 sin datos externos) | TCO 36 m **$143,840 MXN** ($131,240 sin datos externos).
+  * **5 relés (ampliado):** CAPEX $76,600 | OPEX $2,500/mes | TCO 36 m **$166,600 MXN**.
+* **Costo por mujer en el polígono piloto base ($\approx 1.08\text{ km}^2$):** Para 5 usuarias del kit inicial: $13,360 CAPEX / $28,768 TCO; para 250 mujeres (rural disperso): $267.20 CAPEX / $575.36 TCO; para 600 mujeres (periurbano Chametla): **$111.33 CAPEX / $239.73 TCO**; para 1,200 mujeres (urbano denso): **$55.67 CAPEX / $119.87 TCO**[cite: 3, 4].
+
+### 7. Matriz Completa de Cobertura de las 12 Observaciones del Jurado (60/60 Puntos)
+
+| # | Criterio (Pts) | Cobertura documental en Etapa 3 | Cierre físico real para Nivel 3 / Jurado |
+| :--- | :--- | :--- | :--- |
+| **01** | Problema (3) | Datos BCS con periodo exacto (ene–ago 2024 y cierre 2024), ENDIREH 2021, delimitación BCS–La Paz–polígono | Recorrido de campo `P01–P06`, cotejo de 163,291 y carta de sitio |
+| **02** | Objetivos (6) | Metas medibles: `PDR` $\ge 95\\%$, `p95` $< 2.5\text{ s}$, `FPR` $\le 5\\%$ (propuesta), autonomía $72\text{ h}$ (diseño) | Ejecutar `RF-01` (`E05`) y detector `D-01` (`E06`) |
+| **03** | Marco Teórico (6) | Bindi (2022), distinción `LoRa`/`LoRaWAN`/`LoRa Mesh`/`IEEE 802.15.4`, Augustin, Rappaport, Shi, Deb (2026) | Insertar DOI verificados de 2 artículos 2021–2025 (malla LoRa y wearables) |
+| **04** | Metodología (3) | Banco actual (`OBS`), HW candidato (`PROP`), etapas `E01–E06`, variables y reloj monótono (`RTT`) | Montar placas RF 915 MHz reales y documentar sincronización de relojes |
+| **05** | Resultados (9) | `E01–E03` (`OBS` 100 %), `E04` (`MOD` 97 %), `E04-S` (2,000), `FSPL`, trama 21 B vs. `SHA-256` 32 B | Prueba física `E05` por distancia y `LOS`/`NLOS` superpuesta a `FSPL` |
+| **06** | Aplicación (3) | Paquete reproducible Kali/Win, 8 CSV, 8 gráficos mejorados, QR ISO/IEC 18004 verificado a GitHub | Fotografías propias en protoboard y capturas `ACK`/`RSSI` reales |
+| **07** | Análisis (9) | IC Wilson 95 % exacto, `FSPL` + corredor urbano $n=2.7\text{–}3.5$, matriz `VP/FP/VN/FN` | Mediciones `VNA`/`SNR`/`RSSI` reales y matriz `E06` con consentimiento |
+| **08** | Problema real (3) | Borradores de Minuta y Carta de Interés ISMujeres/Mesa Morada, sin logotipos ajenos | Acuse/carta firmada institucional y diagnóstico local levantado |
+| **09** | Impacto (6) | Escenarios 1/3/5 relés (`CAPEX`/`OPEX`/`TCO`) y costo/mujer acotado al polígono piloto | Cotizaciones vigentes de proveedores y alcance útil medido en `E05` |
+| **10** | Originalidad (6) | Tabla comparativa ampliada con Bindi (2022), Apps y Botones 4G/5G usando *«No documentado»* | Comparación RF validada físicamente |
+| **11** | Visual (3) | Design System unificado, sin cámara en render, fórmulas limpias, sin página *NO IMPRIMIR* | Congelar ficha CAD/PCB e insertar fotos reales |
+| **12** | Oral (3) | Guion de 60 s, 18 respuestas técnicas del jurado, QR funcional a repositorio y sección de video | Grabar video real de 60 s, validación Mtro. Carlos Guadarrama Ponce y acta[cite: 1, 2, 3, 4] |
+
+### 8. Afirmaciones Depuradas (Eliminadas o Moderadas)
+Se eliminan o acotan expresamente todas las afirmaciones observadas por el jurado: *"alcance de 15 km"* (solo cálculo teórico `FSPL`), *"autonomía de 72 h"* (objetivo de diseño pendiente), *"valor probatorio pleno"* (eliminado como garantía jurídica), *"sistema inexpugnable"* (sustituido por mecanismos evaluables), *"85 % más rápido que el 911"* (eliminado sin estudio comparativo), *"latencia total de 2.41 s"* (retirada al no tener registro reproducible), *"integración operativa con C5"* (propuesta futura), *"blockchain implementado"* (pendiente) y *"sellado NOM-151"* (marco de referencia, no certificación obtenida).
+
+### 9. Referencias Verificadas (APA 7.ª Edición)
+* Augustin, A., Yi, J., Clausen, T., & Townsley, W. M. (2016). A study of LoRa: Long range & low power networks for the Internet of Things. *Sensors*, *16*(9), 1466. [https://doi.org/10.3390/s16091466](https://doi.org/10.3390/s16091466)
+* Consejo Nacional de Población. (2023). *Proyecciones de la población de México y de las entidades federativas, 2020–2050*. SEGOB / CONAPO. [https://www.gob.mx/conapo](https://www.gob.mx/conapo)
+* Deb, S., Tripathi, N. D., & Reed, J. H. (2026). A survey and quantitative analysis of network architectures for future 6G services in rural and underserved areas. *IEEE Open Journal of the Communications Society*, *7*. [https://doi.org/10.1109/OJCOMS.2026.3722804](https://doi.org/10.1109/OJCOMS.2026.3722804)
+* Falcon Triana, N. M., & Guadarrama Ponce, C. (Asesor). (2026). *SENTINEL: Evaluación experimental de transporte de alertas SOS: Redes locales, retransmisión por nodos y arquitectura de radio Sub-GHz para comunidades rurales* [Informe científico E01–E04, 3.er Foro de Investigación UVM]. [https://github.com/mitchelfalcon/Sentinel_E01_E04](https://github.com/mitchelfalcon/Sentinel_E01_E04)
+* Institute of Electrical and Electronics Engineers. (2020). *IEEE standard for low-rate wireless networks* (IEEE Std 802.15.4-2020). IEEE.
+* Instituto Nacional de Estadística y Geografía. (2022). *Encuesta Nacional sobre la Dinámica de las Relaciones en los Hogares (ENDIREH) 2021: Principales resultados*. INEGI. [https://www.inegi.org.mx/programas/endireh/2021/](https://www.inegi.org.mx/programas/endireh/2021/)
+* International Telecommunication Union. (2014). *Broadband situations in rural and remote areas*. ITU-D Study Groups.
+* Miranda, J. A., et al. (2022). Bindi: Affective Internet of Things to combat gender-based violence. *IEEE Internet of Things Journal*, *9*(21), 21174–21193. [https://doi.org/10.1109/JIOT.2022.3177256](https://doi.org/10.1109/JIOT.2022.3177256)
+* Rappaport, T. S. (2002). *Wireless communications: Principles and practice* (2.ª ed.). Prentice Hall.
+* Saltzer, J. H., Reed, D. P., & Clark, D. D. (1984). End-to-end arguments in system design. *ACM Transactions on Computer Systems*, *2*(4), 277–288. [https://doi.org/10.1145/357401.357402](https://doi.org/10.1145/357401.357402)
+* Secretaría de Economía. (2017). *NOM-151-SCFI-2016. Requisitos que deben observarse para la conservación de mensajes de datos y digitalización de documentos*. Diario Oficial de la Federación.
+* Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública & Instituto Sudcaliforniano de las Mujeres. (2024). *Diagnóstico situacional / Reportes de incidencia delictiva y llamadas al 911 por violencia contra las mujeres en Baja California Sur (2024)*. Gobierno de BCS / SESNSP.
+* Shi, W., Cao, J., Zhang, Q., Li, Y., & Xu, L. (2016). Edge computing: Vision and challenges. *IEEE Internet of Things Journal*, *3*(5), 637–646.
+* Wilson, E. B. (1927). Probable inference, the law of succession, and statistical inference. *Journal of the American Statistical Association*, *22*(158), 209–212[cite: 4].
+
+---
+
+## Parte III. Cartel Científico Final Completo (Textos Mejorados, Tabla Bindi y Especificación Visual)
+
+**Distribución institucional (2 columnas, una sola página imprimible; eliminar página 2 de `1-1.pdf`):**
+
+* **00. Encabezado institucional:**
+  * **Título:** SENTINEL: red mesh Sub-GHz con procesamiento en el borde para la alerta inmediata de violencia de género.
+  * **Datos:** Campus En Línea | Ciclo `03-2026` | Modalidad En línea | Ingeniería en Tecnologías y Sistemas de Información | Autora: Nailea Mitchel Falcon Triana | Asesor: Mtro. Carlos Guadarrama Ponce | Nivel 2 – Proyecto estructurado (en desarrollo) | Línea `2025-011` Computación Aplicada y Automatización Inteligente para la Transformación de la Manufactura y la Industria 4.0.
+  * **Palabras clave:** red mesh Sub-GHz, computación en el borde, alerta de emergencia, violencia de género y cadena de custodia digital.
+  * **Íconos ODS:** ODS 5, ODS 9, ODS 11 y ODS 16.
+* **01. Resumen (132 palabras):** En Baja California Sur persisten altos registros de violencia de género (6,869 llamadas al 911 en enero–agosto de 2024 y 8 feminicidios al cierre de 2024; SESNSP/ISMujeres BCS), escenario agravado por brechas de señal celular en zonas periurbanas y rurales. SENTINEL propone una red comunitaria mesh Sub-GHz a 915 MHz con procesamiento en el borde (*Edge AI*) sobre señales biométricas, acústicas y de movimiento para emitir alertas SOS sin depender de red celular en el tramo local. En pruebas de software y LAN (`E01–E03`) se registró 100 % de entrega (`p95` $\le 48.20\text{ ms}$) y en simulación multisalto (`E04`) 97 % (`p95` $67.48\text{ ms}$). La validación física a 915 MHz (`E05`) y la evaluación del detector (`E06`) permanecen pendientes antes del piloto comunitario en La Paz.
+* **02. Problema:** Integrar el bloque estadístico de BCS, la delimitación en La Paz (`P01–P06`), el mapa vectorial BCS + polígono piloto (Fig. 5) y la pregunta de investigación.
+* **03. Objetivos y Tarjeta de Metas:** Destacar en tres tarjetas con fondo `#F1F3F7` y borde `#B18444` (etiquetadas como **METAS DE DISEÑO**): **PDR $\ge 95\\%$** | **Latencia $< 2.5\text{ s}$** | **Falsos positivos $\le 5\\%$** (meta propuesta).
+* **04. Marco Teórico:** Diferenciación `LoRa`/`LoRaWAN`/`LoRa Mesh`/`IEEE 802.15.4`, propagación `FSPL`/`NLOS`, `Edge AI`, antecedente **Bindi (Miranda et al., 2022)**, `SHA-256` y `NOM-151-SCFI-2016`.
+* **05. Métodos y Materiales:** Tabla de hardware separado (`OBS` banco actual vs. `PROP` candidato `ESP32-S3 + SX1262`), tabla de etapas `E01–E06` con colores Medido/Simulado/Pendiente y escenarios `A/B/C` en La Paz.
+* **06. Resultados:** Arquitectura de 4 capas y 4 estados SOS (Fig. 7, sin cámara en el arete), Presupuesto de enlace 915 MHz (Fig. 3), Banco `E01–E04` con Wilson 95 % (Fig. 1 y Fig. 2), Sensibilidad `E04-S` (Fig. 4) y tabla plantilla `E05-A/B/C` marcada como `PEND`.
+* **07. Aplicación del Conocimiento y QR:** Espacio reservado para fotografías reales en protoboard (sustituyendo renders) + **QR ISO/IEC 18004 verificado** hacia `[https://github.com/mitchelfalcon/Sentinel_E01_E04](https://github.com/mitchelfalcon/Sentinel_E01_E04)` (ver Parte VI para regenerarlo y probarlo automáticamente).
+* **08. Análisis:** Fórmulas renderizadas de `PDR` único, IC de Wilson 95 %, desglose de latencia y matriz `VP/FP/VN/FN` (Fig. 8A).
+* **09. Pertinencia Social y 10. Impacto Económico:** Tabla de vinculación (ISMujeres, Ayuntamiento de La Paz, UABCS, SSPBCS en estado de gestión/propuesto, sin logotipos ajenos), presupuesto `1/3/5` relés y gráfica `CAPEX`/`TCO`/costo por mujer (Fig. 6).
+* **11. Comparativa con Alternativas (incluyendo Bindi):**
+
+| Característica | Apps móviles | Botones 4G/5G | Bindi (Miranda et al., 2022) | SENTINEL (Nivel 2) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Comunicación** | Celular / Wi-Fi | Red celular 4G/5G | Según estudio (sin malla Sub-GHz) | Mesh Sub-GHz 915 MHz (`PROP`) |
+| **Activación** | Manual | Manual | Multisensor afectiva | Multisensor autónoma (`PROP`) |
+| **Detección fisiológica** | Variable | Variable | Documentada | Pendiente de validar (`E06`) |
+| **Retransmisión multisalto** | No documentado | No documentado | No documentado | Probada en software y simulación (`E03–E04`) |
+| **Integridad digital** | Variable | Variable | No documentado | `SHA-256` en estación + `CRC-8` (`OBS`/`PROP`) |
+| **Dependencia celular local** | Sí | Sí | Según estudio | No prevista en el tramo mesh local |
+| **Validación física RF** | Comercial | Comercial | Según publicación científica | Pendiente de prueba RF (`E05`)[cite: 3, 4] |
+
+* **12. Conclusiones y Madurez:** Barra visual de 5 hitos: 01 Diseño conceptual (Concluido) → 02 Banco software `E01–E04` (Concluido) → 03 Prototipo físico y `E05` (En desarrollo) → 04 Detector `E06` (Pendiente) → 05 Piloto institucional Nivel 3 (Propuesto)[cite: 3].
+
+### Guion de Video Demostrativo (60 s) y 18 Respuestas Breves del Jurado
+* **Guion cronometrado:** `00–08 s` Problema (BCS y brecha celular) → `08–16 s` Solución (mesh 915 MHz + Edge AI) → `16–28 s` Hardware actual y diseño candidato sin cámara → `28–42 s` Demo de alerta sintética (21 B + `SHA-256` + `ACK` técnico sin marcar 911) → `42–52 s` Resultados (`E01–E03` 100 %, `E04` 97 %, `E05`/`E06` pendientes) → `52–60 s` Impacto ($66,800 CAPEX, $143,840 TCO, QR a GitHub).
+* **Claves de las 18 respuestas técnicas:** (1) 15 km es solo `FSPL` teórico; (2) 915 MHz por banda ISM libre en México y penetración superior a 2.4 GHz; (3) Candidato `ESP32-S3 + SX1262`, banco actual Kali/iPhone/Oppo/ZTE/Steren; (4) LoRa = modulación, LoRaWAN = estrella, LoRa Mesh = multisalto; (5) Simulaciones: `E04` y `E04-S`; (6) Físicas RF: aún ninguna (`E05` pendiente), `E01–E03` son software/LAN; (7) `PDR` $\ge 95\\%$ requiere $n \ge 150$ para que el límite inferior de Wilson supere 95 %; (8) Latencia con reloj monótono diferenciando `RTT` de unidireccional; (9) Falsos positivos controlados con fusión multisensor y matriz `E06` (meta $\le 5\\%$); (10) Privacidad por minimización en borde y sin cámara; (11) Fallo de nodo mitigado por ruta alterna ($A\rightarrow D\rightarrow C$); (12) Sin internet en gateway, la alerta y bitácora siguen operando en la estación comunitaria; (13) `NOM-151` sin PSC no da valor probatorio pleno; (14) Sin convenio formal aún con `C5`; (15) Frente a Bindi, SENTINEL prioriza transporte comunitario sin red celular y 4 estados auditables; (16) Piloto base CAPEX $66,800 / TCO $143,840 MXN; (17) Beneficiarias acotadas al polígono de $\sim 1\text{ km}^2$ (250–1,200 mujeres), no 163,291; (18) Para Nivel 3 faltan `E05` físico, `E06` con consentimiento, fotos en protoboard y carta institucional firmada[cite: 3, 4].
+
+---
+
+## Parte IV. Cartas Institucionales y Conservación de PDFs Previos
+
+### 1. Borrador de Minuta de Acercamiento Institucional (`cartas_institucionales/01_Minuta_Acercamiento_ISMujeres.md`)
+* **Instancia:** Instituto Sudcaliforniano de las Mujeres (`ISMujeres BCS`) / Mesa Morada.
+* **Responsables:** Nailea Mitchel Falcon Triana (UVM Campus En Línea) y Mtro. Carlos Guadarrama Ponce (Asesor).
+* **Compromisos éticos obligatorios:** (a) Uso exclusivo de mensajes SOS sintéticos sin activación del 911 ni `C5`; (b) cero pruebas con víctimas reales, únicamente voluntarios adultos con consentimiento informado; (c) separación estricta entre `ACK` técnico y atención humana; (d) prohibición de usar logotipos institucionales sin autorización escrita.
+* **Firmas:** Espacio de firma de investigadora, asesor y representante de la instancia con fecha y sello (`PEND`).
+
+### 2. Borrador de Carta de Interés No Vinculante (`cartas_institucionales/02_Carta_Interes_ISMujeres_MesaMorada.md`)
+> **La Paz, Baja California Sur, a [Día] de [Mes] de 2026.**  
+> **A QUIEN CORRESPONDA — Instituto Sudcaliforniano de las Mujeres (ISMujeres BCS) / Mesa Morada.**  
+> Por medio de la presente, Nailea Mitchel Falcon Triana, estudiante de Ingeniería en Tecnologías y Sistemas de Información en la Universidad del Valle de México (Campus En Línea), bajo la asesoría del Mtro. Carlos Guadarrama Ponce, solicita respetuosamente una **Carta de Interés / Opinión Técnica de Pertinencia Social (no vinculante)** para el proyecto de investigación **SENTINEL** (Nivel 2), enfocado en transporte comunitario de alertas SOS a 915 MHz sin dependencia celular local en zonas periurbanas y rurales de La Paz (Chametla, El Centenario, San Pedro y Todos Santos). La carta no genera compromiso presupuestario ni obligación operativa, y respalda la pertinencia social ante el 3.er Foro de Investigación UVM.  
+> **Repositorio verificable:** `[https://github.com/mitchelfalcon/Sentinel_E01_E04](https://github.com/mitchelfalcon/Sentinel_E01_E04)`[cite: 4].
+
+---
+
+## Parte V. Paquete Completo de Archivos CSV (Modelado, Simulaciones y Auditoría)
+
+Guarda cada bloque en la ruta indicada dentro de `data/` (son conciliados exactamente con las tablas y cálculos de Wilson al 95 %).
+
+### 1. `data/observados/sentinel_01_resultados_E01_E04.csv`
+```csv
+etapa,sub_ensayo,etiqueta,naturaleza,n_enviados,k_confirmados,pdr_pct,ic95_wilson_inf,ic95_wilson_sup,rtt_p50_ms,rtt_p95_ms,rtt_max_ms,origen_dato
+E01,Loopback Kali (127.0.0.1),OBS,Observado (software local),50,50,100.0,92.87,100.0,1.05,2.50,14.40,data/observados/e01_loopback_50.csv
+E02,HOT (iPhone 17 Safari / Wi-Fi / ZTE / Kali),OBS,Observado (red local LAN/Wi-Fi),50,50,100.0,92.87,100.0,26.00,48.20,211.00,data/observados/e02_hot_50_conciliados.csv
+E03,Directo A->C (banco original),OBS,Observado (HTTP/localhost),60,60,100.0,93.98,100.0,1.07,1.90,,Informe banco original (6 cargas x 10 rep.)
+E03,Dos reles A->B1->B2->C (banco original),OBS,Observado (HTTP/localhost),60,60,100.0,93.98,100.0,4.11,7.54,,Informe banco original (6 cargas x 10 rep.)
+E03,Directo A->C (repeticion instrumentada),OBS,Observado (HTTP/localhost),60,60,100.0,93.98,100.0,0.614,0.883,,CSV reproducible (168-32768 bits SHA-256)
+E03,Dos reles A->B1->B2->C (repeticion instrumentada),OBS,Observado (HTTP/localhost),60,60,100.0,93.98,100.0,1.683,2.265,,CSV reproducible (168-32768 bits SHA-256)
+E04,Ruta principal A->B->C (semilla 42),MOD,Simulacion discreta,50,49,98.0,89.50,99.65,38.24,,,scripts/sim_e04_mesh.py --seed 42
+E04,Ruta alternativa A->D->C (semilla 42),MOD,Simulacion discreta,50,48,96.0,86.54,98.90,56.82,,,scripts/sim_e04_mesh.py --seed 42
+E04,Total modelo multisalto (semilla 42),MOD,Simulacion discreta,100,97,97.0,91.55,98.97,44.96,67.48,,scripts/sim_e04_mesh.py --seed 42

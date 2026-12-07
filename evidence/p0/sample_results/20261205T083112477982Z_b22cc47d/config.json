@@ -1,0 +1,105 @@
+{
+  "provenance": "MOD_EXPLORATORY_NO_RF",
+  "radio_reference": {
+    "provenance": "SIMULACION_EXPLORATORIA_NO_RF_NO_HARDWARE",
+    "seed": 7072026,
+    "trials_per_scenario": 500,
+    "frequency_mhz": 915,
+    "bandwidth_hz": 125000,
+    "spreading_factor": 7,
+    "coding_rate_offset": 1,
+    "preamble_symbols": 8,
+    "payload_bytes": 21,
+    "ack_bytes": 10,
+    "tx_dbm": 20,
+    "antenna_gain_db_each": 0,
+    "system_loss_db": 2,
+    "noise_figure_db": 6,
+    "snr_threshold_db": -7.5,
+    "path_loss_exponent": {
+      "LOS": 2.0,
+      "NLOS": 3.4
+    },
+    "shadow_std_db": {
+      "LOS": 3.0,
+      "NLOS": 7.0
+    },
+    "fast_variation_std_db": 2.0,
+    "distances_km": [
+      0.5,
+      1,
+      2.5,
+      5,
+      10
+    ],
+    "hop_counts": [
+      1,
+      2,
+      3
+    ],
+    "max_attempts_per_hop": 3,
+    "turnaround_ms": 15,
+    "ack_timeout_ms": 120,
+    "retry_gap_ms": 20,
+    "deadline_ms": 1000
+  },
+  "nodes_km": {
+    "A": [
+      0,
+      0
+    ],
+    "B": [
+      1.25,
+      0.25
+    ],
+    "D": [
+      1.25,
+      -0.35
+    ],
+    "C": [
+      2.5,
+      0
+    ]
+  },
+  "links": [
+    [
+      "A",
+      "B"
+    ],
+    [
+      "B",
+      "C"
+    ],
+    [
+      "A",
+      "D"
+    ],
+    [
+      "D",
+      "C"
+    ],
+    [
+      "B",
+      "D"
+    ]
+  ],
+  "mesh_seed": 8082026,
+  "events_per_scenario": 500,
+  "fail_after": 250,
+  "recovery_ms": 80.0,
+  "deadline_ms": 2500.0,
+  "detector_seed": 9082026,
+  "windows": 40000,
+  "positive_prevalence": 0.02,
+  "score_beta_positive": [
+    5,
+    2
+  ],
+  "score_beta_negative": [
+    2,
+    5
+  ],
+  "processing_ms": 150,
+  "assumed_tx_mA": 100,
+  "assumed_rx_mA": 15
+}

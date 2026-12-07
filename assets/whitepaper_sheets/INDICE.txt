@@ -1,0 +1,80 @@
+SENTINEL | ATLAS GRAFICO I-VII
+
+01 | Cap. 01 | folio 1 | Introducción y contexto
+02 | Cap. 01 | folio 2 | Propósito, alcance y estructura
+03 | Cap. 01 | folio 3 | Fundamento metodológico y estado de la problemática
+04 | Cap. 01 | folio 4 | Epistemología y paradigmas
+05 | Cap. 01 | folio 5 | Fases de la investigación
+06 | Cap. 01 | folio 6 | Elección del método y visión profesional
+07 | Cap. 01 | folio 7 | Problema de investigación
+08 | Cap. 01 | folio 7 | Indicadores de contexto territorial
+09 | Cap. 01 | folio 8 | Delimitación del problema
+10 | Cap. 01 | folio 9 | Objetivos y metas de investigación
+11 | Cap. 01 | folio 9 | Condiciones conjuntas de aceptación
+12 | Cap. 01 | folio 10 | Supuesto técnico y preguntas
+13 | Cap. 01 | folio 11 | Justificación del estudio
+14 | Cap. 01 | folio 12 | Hipótesis y criterios de decisión
+15 | Cap. 01 | folio 13 | Conclusiones y plan de trabajo
+16 | Cap. 02 | folio 14 | Antecedentes y estado del arte
+17 | Cap. 02 | folio 15 | Definiciones y capas tecnológicas
+18 | Cap. 02 | folio 16 | Topologías de comunicación
+19 | Cap. 02 | folio 16 | Ejemplo ilustrativo de redundancia
+20 | Cap. 02 | folio 17 | Investigación reciente en mallas LoRa
+21 | Cap. 02 | folio 17 | Resultados del estudio de malla externo
+22 | Cap. 02 | folio 18 | Bindi y los wearables de seguridad
+23 | Cap. 02 | folio 19 | Comparativa tecnológica
+24 | Cap. 02 | folio 20 | Impacto social y prospectiva
+25 | Cap. 02 | folio 21 | Síntesis comparativa y criterios de selección
+26 | Cap. 03 | folio 22 | Base legal, normativa y salvaguardas éticas
+27 | Cap. 03 | folio 23 | Espectro libre y banda 902–928 MHz
+28 | Cap. 03 | folio 24 | Conformidad RF y homologación
+29 | Cap. 03 | folio 24 | Parámetros de referencia regulatoria
+30 | Cap. 03 | folio 25 | NOM-151 y mensajes de datos
+31 | Cap. 03 | folio 26 | Privacidad y protección de datos
+32 | Cap. 03 | folio 27 | Seguridad y ciclo de vida de los datos
+33 | Cap. 03 | folio 28 | Consentimiento informado y salvaguardas
+34 | Cap. 03 | folio 29 | Estados auditables y atención humana
+35 | Cap. 03 | folio 30 | Matriz de cumplimiento y conclusiones
+36 | Cap. 04 | folio 31 | Gestión, gobernanza comunitaria y vinculación institucional
+37 | Cap. 04 | folio 32 | Gobernanza comunitaria y distribución de responsabilidades
+38 | Cap. 04 | folio 33 | Vinculación institucional en La Paz
+39 | Cap. 04 | folio 34 | Escalamiento, control y gestión de riesgos
+40 | Cap. 05 | folio 35 | Arquitectura del proyecto SENTINEL e ingeniería del sistema
+41 | Cap. 05 | folio 36 | Hardware y diseño del nodo portátil
+42 | Cap. 05 | folio 37 | Trama SOS y cadena de trazabilidad
+43 | Cap. 05 | folio 37 | Comparación de tamaños y límites
+44 | Cap. 05 | folio 38 | Lógica del sistema y requisitos de software
+45 | Cap. 05 | folio 39 | Presupuesto de enlace a 915 MHz
+46 | Cap. 05 | folio 39 | Supuestos del presupuesto de enlace
+47 | Cap. 05 | folio 40 | Corredor urbano y sensibilidad del modelo
+48 | Cap. 05 | folio 41 | Energía, autonomía y diseño físico
+49 | Cap. 05 | folio 42 | Factibilidad económica: inversión y operación
+50 | Cap. 05 | folio 42 | Composición de inversión inicial
+51 | Cap. 05 | folio 43 | Escenarios de escalabilidad y costo total
+52 | Cap. 05 | folio 43 | Reserva y horizonte económico
+53 | Cap. 05 | folio 44 | Costo por población potencial y alcance
+54 | Cap. 05 | folio 44 | Costo paramétrico por denominador
+55 | Cap. 06 | folio 45 | Estudio experimental, análisis estadístico y estrategias
+56 | Cap. 06 | folio 46 | Banco experimental y entorno de trabajo
+57 | Cap. 06 | folio 47 | Resultados históricos observados E01–E03
+58 | Cap. 06 | folio 48 | Simulación multisalto E04 y control de versiones
+59 | Cap. 06 | folio 48 | Dos versiones de E04
+60 | Cap. 06 | folio 49 | Sensibilidad LOS/NLOS · E04-S
+61 | Cap. 06 | folio 49 | Diseño de sensibilidad LOS/NLOS
+62 | Cap. 06 | folio 50 | Inferencia estadística: PDR e IC de Wilson
+63 | Cap. 06 | folio 50 | Ejemplo de aceptación E05
+64 | Cap. 06 | folio 51 | Resultados gráficos: entrega y latencia
+65 | Cap. 06 | folio 52 | Protocolo E05: prueba física a 915 MHz
+66 | Cap. 06 | folio 53 | E05: plan analítico y criterio de avance
+67 | Cap. 06 | folio 53 | Regla de avance por condición
+68 | Cap. 06 | folio 54 | Protocolo E06: evaluación del detector
+69 | Cap. 06 | folio 55 | E06 sintético y límites de interpretación
+70 | Cap. 06 | folio 55 | Indicadores E06 sintético
+71 | Cap. 06 | folio 56 | Estrategia de análisis y reproducibilidad
+72 | Cap. 07 | folio 57 | Conclusiones generales y validación parcial de la hipótesis
+73 | Cap. 07 | folio 57 | Balance de resultados y metas
+74 | Cap. 07 | folio 58 | Prospectivas, madurez y alcance de la contribución
+75 | Cap. 07 | folio 59 | Roadmap G0–G4: hoja de ruta de maduración
+76 | Cap. 07 | folio 60 | Decisión propuesta y limitaciones finales
+
+Fuente: SENTINEL_Whitepaper_Completo_I_VII.pdf. Todas las cifras conservan su alcance documental.

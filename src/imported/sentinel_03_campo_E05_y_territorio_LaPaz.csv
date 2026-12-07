@@ -1,0 +1,7 @@
+punto_id,sitio_la_paz,lat,lon,zona,distancia_nominal_m,condicion,n_objetivo,k_confirmados,pdr_pct,rssi_med_dbm,snr_med_db,rtt_p50_ms,rtt_p95_ms,operador_celular,cobertura_util,energia,estado
+P01,Malecón de La Paz,24.16,-110.32,Urbana,25,LOS,150,,,,,,,Por registrar,Por medir,Por medir,Pendiente autorización y campo
+P02,UABCS,24.1,-110.32,Urbana,100,LOS/NLOS,150,,,,,,,Por registrar,Por medir,Por medir,Pendiente autorización y campo
+P03,Chametla,24.1,-110.37,Periurbana,100,NLOS,150,,,,,,,Por registrar,Por medir,Por medir,Pendiente autorización y campo
+P04,El Centenario,24.11,-110.43,Periurbana,500,NLOS,150,,,,,,,Por registrar,Por medir,Por medir,Pendiente autorización y campo
+P05,San Pedro,23.92,-110.26,Rural,500,LOS/NLOS,150,,,,,,,Por registrar,Por medir,Por medir,Pendiente autorización y campo
+P06,Todos Santos,23.45,-110.22,Rural,500,LOS/NLOS,150,,,,,,,Por registrar,Por medir,Por medir,Pendiente autorización y campo

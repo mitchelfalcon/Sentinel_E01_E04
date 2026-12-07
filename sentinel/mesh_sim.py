@@ -40,7 +40,16 @@ def simulate(seed=42,count=100,fail_after=50,attend=True,output=None):
             if attend:write(seq,'OPERADOR_PRUEBA','ATENDIDO_SIMULADO',route,len(route)-1,now+5.0,digest,'Confirmacion manual simulada')
             elapsed.append(now)
         delivered.append(ok)
-    summary={'provenance':'SIMULADO_NO_RF','seed':seed,'total':count,'delivered':sum(delivered), 'pdr_pct':round(100*sum(delivered)/count,3),'p50_ms':round(statistics.median(elapsed),3) if elapsed else None,'after_failure':sum(delivered[fail_after:]),'after_failure_attempts':len(delivered[fail_after:]),'routes':['A>B>C','A>D>C'],'note':'Las perdidas/latencias son sintéticas; no representan PDR real de LoRa'}
+    if elapsed:
+        ordered_elapsed = sorted(elapsed)
+        percentile_index = (len(ordered_elapsed) - 1) * 0.95
+        lower_index = int(percentile_index)
+        upper_index = min(len(ordered_elapsed) - 1, lower_index + 1)
+        fraction = percentile_index - lower_index
+        p95_ms = round(ordered_elapsed[lower_index] + (ordered_elapsed[upper_index] - ordered_elapsed[lower_index]) * fraction, 3)
+    else:
+        p95_ms = None
+    summary={'provenance':'SIMULADO_NO_RF','seed':seed,'total':count,'delivered':sum(delivered), 'pdr_pct':round(100*sum(delivered)/count,3),'p50_ms':round(statistics.median(elapsed),3) if elapsed else None,'p95_ms':p95_ms,'after_failure':sum(delivered[fail_after:]),'after_failure_attempts':len(delivered[fail_after:]),'routes':['A>B>C','A>D>C'],'note':'Las perdidas/latencias son sintéticas; no representan PDR real de LoRa'}
     if output:
         out=Path(output);out.parent.mkdir(parents=True,exist_ok=True)
         with out.open('w',encoding='utf-8',newline='') as f:

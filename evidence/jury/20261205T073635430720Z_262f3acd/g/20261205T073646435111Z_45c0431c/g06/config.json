@@ -1,0 +1,16 @@
+{
+  "model_version": "1.0.0-proposed",
+  "seed": 4062026,
+  "replications": 8,
+  "windows_per_replication": 5000,
+  "synthetic_positive_prevalence": 0.02,
+  "positive_score_beta": [5, 2],
+  "negative_score_beta": [2, 5],
+  "thresholds": [0.3, 0.4, 0.5, 0.6, 0.7, 0.8],
+  "processing_s": 0.15,
+  "deadline_s": 1.0,
+  "transport_scenarios": {
+    "nominal": {"delivery_probability": 0.97, "latency_median_s": 0.2, "lognormal_sigma": 0.7},
+    "degraded": {"delivery_probability": 0.75, "latency_median_s": 0.8, "lognormal_sigma": 0.7}
+  }
+}

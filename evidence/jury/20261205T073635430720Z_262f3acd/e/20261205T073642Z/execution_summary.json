@@ -1,0 +1,564 @@
+{
+  "experimentos": [
+    {
+      "experiment": "E01",
+      "started_at_utc": "2026-12-05T07:36:42+00:00",
+      "environment": {
+        "python": "3.14.7",
+        "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43"
+      },
+      "procedencia": "ANALISIS_RETROSPECTIVO_NO_NUEVA_MEDICION",
+      "exit_code": 0,
+      "elapsed_seconds": 0.0,
+      "outputs": [],
+      "summary": {
+        "method": "percentil interpolado de posiciones (n-1)*p/100",
+        "e01": {
+          "n": 50,
+          "ack": 50,
+          "pdr_pct": 100.0,
+          "p50_ms": 1.05,
+          "p95_ms": 2.504,
+          "mean_ms": 1.46,
+          "max_ms": 14.4,
+          "wilson95_pct": [
+            92.87,
+            100
+          ]
+        },
+        "e02_hot": {
+          "n": 50,
+          "ack": 50,
+          "pdr_pct": 100.0,
+          "p50_ms": 26.0,
+          "p95_ms": 48.2,
+          "mean_ms": 30.38,
+          "max_ms": 211.0,
+          "wilson95_pct": [
+            92.87,
+            100
+          ]
+        },
+        "by_bits": {
+          "e01": {
+            "168": {
+              "n": 10,
+              "ack": 10,
+              "pdr_pct": 100.0,
+              "p50_ms": 1.135,
+              "p95_ms": 8.595,
+              "mean_ms": 2.498,
+              "max_ms": 14.4,
+              "wilson95_pct": [
+                72.25,
+                100.0
+              ]
+            },
+            "336": {
+              "n": 10,
+              "ack": 10,
+              "pdr_pct": 100.0,
+              "p50_ms": 1.055,
+              "p95_ms": 1.638,
+              "mean_ms": 1.125,
+              "max_ms": 1.98,
+              "wilson95_pct": [
+                72.25,
+                100.0
+              ]
+            },
+            "672": {
+              "n": 10,
+              "ack": 10,
+              "pdr_pct": 100.0,
+              "p50_ms": 1.17,
+              "p95_ms": 2.658,
+              "mean_ms": 1.384,
+              "max_ms": 2.82,
+              "wilson95_pct": [
+                72.25,
+                100.0
+              ]
+            },
+            "1344": {
+              "n": 10,
+              "ack": 10,
+              "pdr_pct": 100.0,
+              "p50_ms": 0.985,
+              "p95_ms": 1.284,
+              "mean_ms": 0.999,
+              "max_ms": 1.32,
+              "wilson95_pct": [
+                72.25,
+                100.0
+              ]
+            },
+            "8192": {
+              "n": 10,
+              "ack": 10,
+              "pdr_pct": 100.0,
+              "p50_ms": 0.975,
+              "p95_ms": 2.315,
+              "mean_ms": 1.293,
+              "max_ms": 2.54,
+              "wilson95_pct": [
+                72.25,
+                100.0
+              ]
+            }
+          },
+          "e02_hot": {
+            "168": {
+              "n": 20,
+              "ack": 20,
+              "pdr_pct": 100.0,
+              "p50_ms": 17.0,
+              "p95_ms": 46.65,
+              "mean_ms": 29.45,
+              "max_ms": 211.0,
+              "wilson95_pct": [
+                83.89,
+                100
+              ]
+            },
+            "1344": {
+              "n": 10,
+              "ack": 10,
+              "pdr_pct": 100.0,
+              "p50_ms": 37.5,
+              "p95_ms": 59.9,
+              "mean_ms": 41.0,
+              "max_ms": 68.0,
+              "wilson95_pct": [
+                72.25,
+                100.0
+              ]
+            },
+            "8192": {
+              "n": 10,
+              "ack": 10,
+              "pdr_pct": 100.0,
+              "p50_ms": 31.0,
+              "p95_ms": 39.6,
+              "mean_ms": 31.7,
+              "max_ms": 45.0,
+              "wilson95_pct": [
+                72.25,
+                100.0
+              ]
+            },
+            "32768": {
+              "n": 10,
+              "ack": 10,
+              "pdr_pct": 100.0,
+              "p50_ms": 17.0,
+              "p95_ms": 34.45,
+              "mean_ms": 20.3,
+              "max_ms": 43.0,
+              "wilson95_pct": [
+                72.25,
+                100.0
+              ]
+            }
+          }
+        },
+        "notes": [
+          "E01 es loopback en Kali. E02 es RTT HTTP Safari - Kali sobre LAN HOT. No se midió Sub-GHz.",
+          "Los 180 registros de Safari incluyen etiquetas de escenario, no prueban aislamiento WAN.",
+          "Los intervalos de confianza deben considerar el tamaño de muestra y método de selección."
+        ]
+      },
+      "resultados": {
+        "n": 50,
+        "ack": 50,
+        "pdr_pct": 100.0,
+        "p50_ms": 1.05,
+        "p95_ms": 2.504,
+        "mean_ms": 1.46,
+        "max_ms": 14.4,
+        "wilson95_pct": [
+          92.87,
+          100
+        ]
+      }
+    },
+    {
+      "experiment": "E02",
+      "started_at_utc": "2026-12-05T07:36:42+00:00",
+      "environment": {
+        "python": "3.14.7",
+        "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43"
+      },
+      "procedencia": "ANALISIS_RETROSPECTIVO_NO_NUEVA_MEDICION",
+      "exit_code": 0,
+      "elapsed_seconds": 0.0,
+      "outputs": [],
+      "summary": {
+        "method": "percentil interpolado de posiciones (n-1)*p/100",
+        "e01": {
+          "n": 50,
+          "ack": 50,
+          "pdr_pct": 100.0,
+          "p50_ms": 1.05,
+          "p95_ms": 2.504,
+          "mean_ms": 1.46,
+          "max_ms": 14.4,
+          "wilson95_pct": [
+            92.87,
+            100
+          ]
+        },
+        "e02_hot": {
+          "n": 50,
+          "ack": 50,
+          "pdr_pct": 100.0,
+          "p50_ms": 26.0,
+          "p95_ms": 48.2,
+          "mean_ms": 30.38,
+          "max_ms": 211.0,
+          "wilson95_pct": [
+            92.87,
+            100
+          ]
+        },
+        "by_bits": {
+          "e01": {
+            "168": {
+              "n": 10,
+              "ack": 10,
+              "pdr_pct": 100.0,
+              "p50_ms": 1.135,
+              "p95_ms": 8.595,
+              "mean_ms": 2.498,
+              "max_ms": 14.4,
+              "wilson95_pct": [
+                72.25,
+                100.0
+              ]
+            },
+            "336": {
+              "n": 10,
+              "ack": 10,
+              "pdr_pct": 100.0,
+              "p50_ms": 1.055,
+              "p95_ms": 1.638,
+              "mean_ms": 1.125,
+              "max_ms": 1.98,
+              "wilson95_pct": [
+                72.25,
+                100.0
+              ]
+            },
+            "672": {
+              "n": 10,
+              "ack": 10,
+              "pdr_pct": 100.0,
+              "p50_ms": 1.17,
+              "p95_ms": 2.658,
+              "mean_ms": 1.384,
+              "max_ms": 2.82,
+              "wilson95_pct": [
+                72.25,
+                100.0
+              ]
+            },
+            "1344": {
+              "n": 10,
+              "ack": 10,
+              "pdr_pct": 100.0,
+              "p50_ms": 0.985,
+              "p95_ms": 1.284,
+              "mean_ms": 0.999,
+              "max_ms": 1.32,
+              "wilson95_pct": [
+                72.25,
+                100.0
+              ]
+            },
+            "8192": {
+              "n": 10,
+              "ack": 10,
+              "pdr_pct": 100.0,
+              "p50_ms": 0.975,
+              "p95_ms": 2.315,
+              "mean_ms": 1.293,
+              "max_ms": 2.54,
+              "wilson95_pct": [
+                72.25,
+                100.0
+              ]
+            }
+          },
+          "e02_hot": {
+            "168": {
+              "n": 20,
+              "ack": 20,
+              "pdr_pct": 100.0,
+              "p50_ms": 17.0,
+              "p95_ms": 46.65,
+              "mean_ms": 29.45,
+              "max_ms": 211.0,
+              "wilson95_pct": [
+                83.89,
+                100
+              ]
+            },
+            "1344": {
+              "n": 10,
+              "ack": 10,
+              "pdr_pct": 100.0,
+              "p50_ms": 37.5,
+              "p95_ms": 59.9,
+              "mean_ms": 41.0,
+              "max_ms": 68.0,
+              "wilson95_pct": [
+                72.25,
+                100.0
+              ]
+            },
+            "8192": {
+              "n": 10,
+              "ack": 10,
+              "pdr_pct": 100.0,
+              "p50_ms": 31.0,
+              "p95_ms": 39.6,
+              "mean_ms": 31.7,
+              "max_ms": 45.0,
+              "wilson95_pct": [
+                72.25,
+                100.0
+              ]
+            },
+            "32768": {
+              "n": 10,
+              "ack": 10,
+              "pdr_pct": 100.0,
+              "p50_ms": 17.0,
+              "p95_ms": 34.45,
+              "mean_ms": 20.3,
+              "max_ms": 43.0,
+              "wilson95_pct": [
+                72.25,
+                100.0
+              ]
+            }
+          }
+        },
+        "notes": [
+          "E01 es loopback en Kali. E02 es RTT HTTP Safari - Kali sobre LAN HOT. No se midió Sub-GHz.",
+          "Los 180 registros de Safari incluyen etiquetas de escenario, no prueban aislamiento WAN.",
+          "Los intervalos de confianza deben considerar el tamaño de muestra y método de selección."
+        ]
+      },
+      "resultados": {
+        "n": 50,
+        "ack": 50,
+        "pdr_pct": 100.0,
+        "p50_ms": 26.0,
+        "p95_ms": 48.2,
+        "mean_ms": 30.38,
+        "max_ms": 211.0,
+        "wilson95_pct": [
+          92.87,
+          100
+        ]
+      }
+    },
+    {
+      "experiment": "E03",
+      "started_at_utc": "2026-12-05T07:36:42+00:00",
+      "environment": {
+        "python": "3.14.7",
+        "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43"
+      },
+      "procedencia": "MEDIDO_HTTP_LOCALHOST_REPETICION",
+      "exit_code": 0,
+      "elapsed_seconds": 2.7922,
+      "outputs": []
+    },
+    {
+      "experiment": "E04",
+      "started_at_utc": "2026-12-05T07:36:45+00:00",
+      "environment": {
+        "python": "3.14.7",
+        "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43"
+      },
+      "procedencia": "SIMULADO_NO_RF",
+      "exit_code": 0,
+      "elapsed_seconds": 0.0,
+      "outputs": [],
+      "summary": {
+        "provenance": "SIMULADO_NO_RF",
+        "seed": 42,
+        "total": 100,
+        "delivered": 97,
+        "pdr_pct": 97.0,
+        "p50_ms": 44.964,
+        "p95_ms": 67.484,
+        "after_failure": 48,
+        "after_failure_attempts": 50,
+        "routes": [
+          "A>B>C",
+          "A>D>C"
+        ],
+        "note": "Las perdidas/latencias son sintéticas; no representan PDR real de LoRa"
+      },
+      "resultados": {
+        "provenance": "SIMULADO_NO_RF",
+        "seed": 42,
+        "total": 100,
+        "delivered": 97,
+        "pdr_pct": 97.0,
+        "p50_ms": 44.964,
+        "p95_ms": 67.484,
+        "after_failure": 48,
+        "after_failure_attempts": 50,
+        "routes": [
+          "A>B>C",
+          "A>D>C"
+        ],
+        "note": "Las perdidas/latencias son sintéticas; no representan PDR real de LoRa"
+      }
+    },
+    {
+      "experiment": "E04-S",
+      "started_at_utc": "2026-12-05T07:36:45+00:00",
+      "environment": {
+        "python": "3.14.7",
+        "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43"
+      },
+      "procedencia": "SIMULACION_PARAMETRICA_NO_RF",
+      "exit_code": 0,
+      "elapsed_seconds": 0.0,
+      "outputs": [],
+      "summary": {
+        "seed": 20261123,
+        "n_por_condicion": 200,
+        "filas": 10
+      },
+      "resultados": [
+        {
+          "modelo": "E04-S_PARAMETRICO_NO_RF",
+          "seed": 20261123,
+          "condicion": "LOS",
+          "distancia_km": 0.1,
+          "probabilidad_configurada": 0.995,
+          "n": 200,
+          "entregados": 200,
+          "pdr_pct": 100.0,
+          "ic95_wilson_inferior_pct": 98.12,
+          "ic95_wilson_superior_pct": 100
+        },
+        {
+          "modelo": "E04-S_PARAMETRICO_NO_RF",
+          "seed": 20261123,
+          "condicion": "LOS",
+          "distancia_km": 0.5,
+          "probabilidad_configurada": 0.99,
+          "n": 200,
+          "entregados": 198,
+          "pdr_pct": 99.0,
+          "ic95_wilson_inferior_pct": 96.43,
+          "ic95_wilson_superior_pct": 99.73
+        },
+        {
+          "modelo": "E04-S_PARAMETRICO_NO_RF",
+          "seed": 20261123,
+          "condicion": "LOS",
+          "distancia_km": 1.0,
+          "probabilidad_configurada": 0.98,
+          "n": 200,
+          "entregados": 196,
+          "pdr_pct": 98.0,
+          "ic95_wilson_inferior_pct": 94.97,
+          "ic95_wilson_superior_pct": 99.22
+        },
+        {
+          "modelo": "E04-S_PARAMETRICO_NO_RF",
+          "seed": 20261123,
+          "condicion": "LOS",
+          "distancia_km": 2.5,
+          "probabilidad_configurada": 0.94,
+          "n": 200,
+          "entregados": 185,
+          "pdr_pct": 92.5,
+          "ic95_wilson_inferior_pct": 88.0,
+          "ic95_wilson_superior_pct": 95.4
+        },
+        {
+          "modelo": "E04-S_PARAMETRICO_NO_RF",
+          "seed": 20261123,
+          "condicion": "LOS",
+          "distancia_km": 5.0,
+          "probabilidad_configurada": 0.82,
+          "n": 200,
+          "entregados": 168,
+          "pdr_pct": 84.0,
+          "ic95_wilson_inferior_pct": 78.29,
+          "ic95_wilson_superior_pct": 88.43
+        },
+        {
+          "modelo": "E04-S_PARAMETRICO_NO_RF",
+          "seed": 20261123,
+          "condicion": "NLOS",
+          "distancia_km": 0.1,
+          "probabilidad_configurada": 0.98,
+          "n": 200,
+          "entregados": 190,
+          "pdr_pct": 95.0,
+          "ic95_wilson_inferior_pct": 91.04,
+          "ic95_wilson_superior_pct": 97.26
+        },
+        {
+          "modelo": "E04-S_PARAMETRICO_NO_RF",
+          "seed": 20261123,
+          "condicion": "NLOS",
+          "distancia_km": 0.5,
+          "probabilidad_configurada": 0.94,
+          "n": 200,
+          "entregados": 186,
+          "pdr_pct": 93.0,
+          "ic95_wilson_inferior_pct": 88.59,
+          "ic95_wilson_superior_pct": 95.78
+        },
+        {
+          "modelo": "E04-S_PARAMETRICO_NO_RF",
+          "seed": 20261123,
+          "condicion": "NLOS",
+          "distancia_km": 1.0,
+          "probabilidad_configurada": 0.83,
+          "n": 200,
+          "entregados": 164,
+          "pdr_pct": 82.0,
+          "ic95_wilson_inferior_pct": 76.09,
+          "ic95_wilson_superior_pct": 86.71
+        },
+        {
+          "modelo": "E04-S_PARAMETRICO_NO_RF",
+          "seed": 20261123,
+          "condicion": "NLOS",
+          "distancia_km": 2.5,
+          "probabilidad_configurada": 0.56,
+          "n": 200,
+          "entregados": 128,
+          "pdr_pct": 64.0,
+          "ic95_wilson_inferior_pct": 57.14,
+          "ic95_wilson_superior_pct": 70.33
+        },
+        {
+          "modelo": "E04-S_PARAMETRICO_NO_RF",
+          "seed": 20261123,
+          "condicion": "NLOS",
+          "distancia_km": 5.0,
+          "probabilidad_configurada": 0.3,
+          "n": 200,
+          "entregados": 71,
+          "pdr_pct": 35.5,
+          "ic95_wilson_inferior_pct": 29.2,
+          "ic95_wilson_superior_pct": 42.35
+        }
+      ]
+    }
+  ],
+  "base_output": "/mnt/c/Users/naile/source/repos/sentinel_integrado/runs/jury/20261205T073635430720Z_262f3acd/e/20261205T073642Z"
+}

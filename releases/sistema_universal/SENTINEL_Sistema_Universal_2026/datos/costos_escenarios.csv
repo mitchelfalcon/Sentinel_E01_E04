@@ -1,0 +1,5 @@
+escenario,capex_mxn,opex_mensual_mxn,opex_anual_mxn,tco_36m_mxn,clase
+base,66800,2140,25680,143840,EST
+base_contingencia,73480,2140,25680,150520,EST
+auditoria_A,73480,,14600,117280,EST
+auditoria_B,73480,,20600,135280,EST
