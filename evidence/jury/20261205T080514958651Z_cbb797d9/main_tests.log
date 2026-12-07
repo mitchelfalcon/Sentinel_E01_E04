@@ -1,0 +1,44 @@
+test_deterministic_sensitivity (test_distance_model.TestDistance.test_deterministic_sensitivity) ... ok
+test_e04_reference (test_distance_model.TestDistance.test_e04_reference) ... ok
+test_budget_balances (test_finances.TestFinances.test_budget_balances) ... ok
+test_g04_arrivals_reproducible (test_g_simulations.TestGModels.test_g04_arrivals_reproducible) ... ok
+test_g04_failover_and_fixed_route (test_g_simulations.TestGModels.test_g04_failover_and_fixed_route) ... ok
+test_g04_finite_queue (test_g_simulations.TestGModels.test_g04_finite_queue) ... ok
+test_g05_nonoverlapping_charge (test_g_simulations.TestGModels.test_g05_nonoverlapping_charge) ... ok
+test_g05_workload_deterministic (test_g_simulations.TestGModels.test_g05_workload_deterministic) ... ok
+test_g05_zero_workload (test_g_simulations.TestGModels.test_g05_zero_workload) ... ok
+test_g06_confusion_and_transport (test_g_simulations.TestGModels.test_g06_confusion_and_transport) ... ok
+test_g06_threshold_and_pairing (test_g_simulations.TestGModels.test_g06_threshold_and_pairing) ... ok
+test_invalid_probability (test_g_simulations.TestGModels.test_invalid_probability) ... ok
+test_manifest_detects_mutation_and_extra (test_g_simulations.TestGModels.test_manifest_detects_mutation_and_extra) ... ok
+test_percentile_interpolation (test_g_simulations.TestGModels.test_percentile_interpolation) ... ok
+test_protected_output (test_g_simulations.TestGModels.test_protected_output) ... ok
+test_unique_run_and_manifest (test_g_simulations.TestGModels.test_unique_run_and_manifest) ... G04: completed (0.876 s)
+{
+  "run_directory": "C:\\Users\\naile\\AppData\\Local\\Temp\\tmps95_xbwd\\20261205T080517015266Z_efc1be56",
+  "exit_code": 0,
+  "verified_files": 9
+}
+G04: completed (0.861 s)
+ok
+test_e04_is_isolated_and_reproducible (test_run_experiments.TestExperimentRunner.test_e04_is_isolated_and_reproducible) ... ok
+test_sha256_is_available (test_run_experiments.TestExperimentRunner.test_sha256_is_available) ... ok
+test_e04_is_deterministic (test_suite.TestSuite.test_e04_is_deterministic) ... ok
+test_four_states (test_suite.TestSuite.test_four_states) ... ok
+test_reference_csv (test_suite.TestSuite.test_reference_csv) ... ok
+test_rf_empty_template (test_suite.TestSuite.test_rf_empty_template) ... ok
+test_routing_fails_over (test_suite.TestSuite.test_routing_fails_over) ... ok
+test_wilson_50_of_50 (test_suite.TestSuite.test_wilson_50_of_50) ... ok
+test_crc_detects_change (test_uart_mesh.TestUART.test_crc_detects_change) ... ok
+test_frame_size_and_payload (test_uart_mesh.TestUART.test_frame_size_and_payload) ... ok
+test_payload_crc (test_uart_mesh.TestUART.test_payload_crc) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 3.288s
+
+OK
+{
+  "run_directory": "C:\\Users\\naile\\AppData\\Local\\Temp\\tmps95_xbwd\\20261205T080518668264Z_3e67fc67",
+  "exit_code": 0,
+  "verified_files": 9
+}

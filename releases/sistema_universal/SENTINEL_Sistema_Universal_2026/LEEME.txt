@@ -1,0 +1,7 @@
+SENTINEL / SISTEMA UNIVERSAL 2026
+
+Abra index.html localmente en navegador. El menu enlaza todos los temas; Imprimir/PDF usa el mismo sistema de tokens. El PDF generado es la version imprimible. biblioteca_historica.html conserva referencias previas (NO evidencia de campo).
+
+recursos/graficos_8K: familia corregida, cartel y anexos originales. recursos/ilustraciones: figuras extraidas del PDF y SVG previos. recursos/historico: variantes originales; pueden contener errores y no deben usarse como resultados. datos: resumenes y plantillas vacias, no CSV crudos experimentales. fuentes_originales: documentos aportados.
+
+Prioridad: whitepaper v2.0 auditado. Normita y Lakin son casos distintos; no son pruebas de SENTINEL. RF E05, detector E06, autonomia, convenio C5/911 y fotos reales siguen pendientes. Metadatos bibliograficos y regulacion requieren cotejo profesional.

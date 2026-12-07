@@ -1,0 +1,8 @@
+etapa_id,experimento,naturaleza,paquetes_enviados,paquetes_recibidos_unicos,pdr_porcentaje,latencia_p50_ms,latencia_p95_ms,estado,notas
+E01,Loopback local,Computacional,50,50.0,100.0,,,Completado (software),"Registro agregado del cartel actual (E01, n=50, PDR=100%)"
+E02,Comunicación LAN,Experimental sin RF Sub-GHz,50,50.0,100.0,,,Completado (LAN),"Registro agregado del cartel actual (E02, n=50, PDR=100%)"
+E03,HTTP directo y retransmisión,Experimental sin RF Sub-GHz,60,60.0,100.0,,,Completado (HTTP),"Registro agregado del cartel actual (E03, n=60 por configuración, PDR=100%)"
+E04,Rutas alternativas multisalto,Simulación,100,97.0,97.0,44.96,67.48,Completado (simulación),"Modelo computacional de rutas A->B->C / A->D->C (n=100, PDR=97%, p50=44.96 ms, p95=67.48 ms)"
+E05-A,Prueba física 915 MHz - 100 m (LOS),Experimental RF,150,,,,,Pendiente de validación en campo,"Plantilla lista para llenar con corridas reales en La Paz, BCS"
+E05-B,Prueba física 915 MHz - 250 m (LOS/NLOS),Experimental RF,150,,,,,Pendiente de validación en campo,"Plantilla lista para llenar con corridas reales en La Paz, BCS"
+E05-C,Prueba física 915 MHz - 500 m (LOS/NLOS),Experimental RF,150,,,,,Pendiente de validación en campo,"Plantilla lista para llenar con corridas reales en La Paz, BCS"

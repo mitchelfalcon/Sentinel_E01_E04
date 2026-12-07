@@ -1,0 +1,12 @@
+{
+  "experiment": "E03",
+  "started_at_utc": "2026-12-05T08:05:28+00:00",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Windows-10-10.0.19045-SP0"
+  },
+  "procedencia": "MEDIDO_HTTP_LOCALHOST_REPETICION",
+  "exit_code": 0,
+  "elapsed_seconds": 10.0091,
+  "outputs": []
+}

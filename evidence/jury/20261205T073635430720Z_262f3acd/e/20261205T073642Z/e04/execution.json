@@ -1,0 +1,44 @@
+{
+  "experiment": "E04",
+  "started_at_utc": "2026-12-05T07:36:45+00:00",
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43"
+  },
+  "procedencia": "SIMULADO_NO_RF",
+  "exit_code": 0,
+  "elapsed_seconds": 0.0,
+  "outputs": [],
+  "summary": {
+    "provenance": "SIMULADO_NO_RF",
+    "seed": 42,
+    "total": 100,
+    "delivered": 97,
+    "pdr_pct": 97.0,
+    "p50_ms": 44.964,
+    "p95_ms": 67.484,
+    "after_failure": 48,
+    "after_failure_attempts": 50,
+    "routes": [
+      "A>B>C",
+      "A>D>C"
+    ],
+    "note": "Las perdidas/latencias son sintéticas; no representan PDR real de LoRa"
+  },
+  "resultados": {
+    "provenance": "SIMULADO_NO_RF",
+    "seed": 42,
+    "total": 100,
+    "delivered": 97,
+    "pdr_pct": 97.0,
+    "p50_ms": 44.964,
+    "p95_ms": 67.484,
+    "after_failure": 48,
+    "after_failure_attempts": 50,
+    "routes": [
+      "A>B>C",
+      "A>D>C"
+    ],
+    "note": "Las perdidas/latencias son sintéticas; no representan PDR real de LoRa"
+  }
+}

@@ -1,0 +1,13 @@
+id,criterio,puntos_maximos,evidencia_documental,estado,cierre_pendiente,archivo
+01,Problema,3,ENDIREH 63.3%; SETUE 163291; SESNSP 8; 6869 fuente secundaria,PARCIAL,Serie primaria 911 y diagnostico por operador,docs/FUENTES_Y_AUDITORIA.md
+02,Objetivos,6,Metas PDR e IC Wilson y p95 y FPR,PARCIAL,E05/E06 reales,docs/PROTOCOLOS_E05_E06.md
+03,Marco teorico,6,DOI Bindi 2022 y LoRa mesh 2024/2025,ATENDIDO_DOCUMENTAL,Revision bibliografica asesor,docs/FUENTES_Y_AUDITORIA.md
+04,Metodologia,3,Hardware candidato y variables y banco local,PARCIAL,BOM real y configuracion radio y permisos,docs/PROTOCOLOS_E05_E06.md
+05,Resultados,9,E01-E04 historicos; modelos nuevos independientes,PARCIAL,CSV E05 y calibracion RF,data/observados/sentinel_01_resultados_E01_E04.csv
+06,Aplicacion,3,Codec y scripts y QR,PARCIAL,Fotos propias y evidencia banco RF,docs/PROTOCOLOS_E05_E06.md
+07,Analisis,9,Wilson y FSPL y matriz E06 correcta,PARCIAL,RSSI SNR VNA y detector real,figuras/
+08,Pertinencia,3,Cartas y minuta borrador,PARCIAL,Acuse real y diagnostico,cartas_institucionales/
+09,Impacto,6,CAPEX OPEX TCO y escenarios poblacionales,PARCIAL,Cotizaciones y poligono efectivo,data/financiero/
+10,Originalidad,6,Comparativa documental sin superioridad,ATENDIDO_DOCUMENTAL,Revision de asesor y ensayo comparativo si procede,docs/FUENTES_Y_AUDITORIA.md
+11,Visual,3,Cartel una pagina y figuras separadas,PARCIAL,Plantilla oficial y ODS autorizados; fotos reales,cartel/
+12,Oral,3,Guion 60 s y 18 preguntas y QR,PARCIAL,Grabar y publicar video real y revision asesor,cartas_institucionales/03_Guion_Video_60s_y_18_Preguntas_Jurado.md

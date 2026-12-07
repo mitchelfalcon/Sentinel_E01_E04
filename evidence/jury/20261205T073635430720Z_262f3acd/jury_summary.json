@@ -1,0 +1,134 @@
+{
+  "scope": "FULL_INTEGRATED",
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43"
+  },
+  "elapsed_seconds": 15.2764117480001,
+  "steps": [
+    {
+      "name": "rf_tests",
+      "command": [
+        "/home/mitcheladaa/.venvs/sentinel-analysis/bin/python3",
+        "-m",
+        "unittest",
+        "lab_sentinel.test_models",
+        "-v"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.3196968039992498,
+      "log": "rf_tests.log"
+    },
+    {
+      "name": "rf_virtual",
+      "command": [
+        "/home/mitcheladaa/.venvs/sentinel-analysis/bin/python3",
+        "-m",
+        "lab_sentinel.run",
+        "--output-root",
+        "/mnt/c/Users/naile/source/repos/sentinel_integrado/runs/jury/20261205T073635430720Z_262f3acd/rf"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.2251474629993027,
+      "log": "rf_virtual.log"
+    },
+    {
+      "name": "main_tests",
+      "command": [
+        "/home/mitcheladaa/.venvs/sentinel-analysis/bin/python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.68252270299854,
+      "log": "main_tests.log"
+    },
+    {
+      "name": "legacy_tests",
+      "command": [
+        "/home/mitcheladaa/.venvs/sentinel-analysis/bin/python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "legacy/e01_e02/tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.364888575997611,
+      "log": "legacy_tests.log"
+    },
+    {
+      "name": "observed_integrity",
+      "command": [
+        "/home/mitcheladaa/.venvs/sentinel-analysis/bin/python3",
+        "-m",
+        "scripts.verify_data_integrity"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.22009107299891184,
+      "log": "observed_integrity.log"
+    },
+    {
+      "name": "e_experiments",
+      "command": [
+        "/home/mitcheladaa/.venvs/sentinel-analysis/bin/python3",
+        "scripts/run_experiments.py",
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E04-S",
+        "--seed",
+        "42",
+        "--seed-e04-s",
+        "20261123",
+        "--count",
+        "100",
+        "--n",
+        "200",
+        "--output-root",
+        "/mnt/c/Users/naile/source/repos/sentinel_integrado/runs/jury/20261205T073635430720Z_262f3acd/e"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.754040620999149,
+      "log": "e_experiments.log"
+    },
+    {
+      "name": "g_experiments",
+      "command": [
+        "/home/mitcheladaa/.venvs/sentinel-analysis/bin/python3",
+        "scripts/run_g_simulations.py",
+        "all",
+        "--output-root",
+        "/mnt/c/Users/naile/source/repos/sentinel_integrado/runs/jury/20261205T073635430720Z_262f3acd/g"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.3274165820002963,
+      "log": "g_experiments.log"
+    }
+  ],
+  "verification": {
+    "rf": {
+      "files": 10,
+      "verified": true,
+      "differences": []
+    },
+    "g": {
+      "files": 24,
+      "verified": true,
+      "differences": []
+    },
+    "e": {
+      "manifests": 5,
+      "listed_entries_verified": 13,
+      "coverage": "listed files; outer jury manifest covers all generated files"
+    }
+  },
+  "error": null,
+  "exit_code": 0
+}

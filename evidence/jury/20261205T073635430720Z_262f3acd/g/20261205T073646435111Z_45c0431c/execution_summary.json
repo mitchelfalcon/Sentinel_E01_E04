@@ -1,0 +1,148 @@
+{
+  "provenance": "SIMULACION_EXPLORATORIA_NO_RF_NO_HARDWARE",
+  "status": "completed",
+  "exit_code": 0,
+  "started_at_utc": "2026-12-05T07:36:46.436998+00:00",
+  "finished_at_utc": "2026-12-05T07:36:48.471317+00:00",
+  "elapsed_seconds": 2.034288307000679,
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43"
+  },
+  "experiments": [
+    {
+      "experiment": "G04",
+      "started_at_utc": "2026-12-05T07:36:46.578982+00:00",
+      "provenance": "SIMULACION_EXPLORATORIA_NO_RF_NO_HARDWARE",
+      "configuration_sha256": "8c9781feec5ccd64556372f31259b8b55a865fa17d6bede140710d5a1357a900",
+      "source_sha256": {
+        "scripts/run_g_simulations.py": "83ecdf2d2b6672aaae855a8bba16795c45a9071e628d3a657156521de9ba4a3a",
+        "sentinel/g_simulation_utils.py": "77e2eba4ad237c15f0119c068ac546a3fe7733436355281ef9802bf0f7d6044e",
+        "experiments/simulated/g04/src/g04_load_model.py": "5e9c498fa4e1e9b7c5c9a9ed5880b60aea821e916f561625a33ebfd67f84d7a0"
+      },
+      "status": "completed",
+      "exit_code": 0,
+      "scenario_rows": 8,
+      "elapsed_seconds": 0.7734062039999117,
+      "finished_at_utc": "2026-12-05T07:36:47.352414+00:00",
+      "outputs": {
+        "config.json": {
+          "bytes": 440,
+          "sha256": "8c9781feec5ccd64556372f31259b8b55a865fa17d6bede140710d5a1357a900"
+        },
+        "events.csv": {
+          "bytes": 5585216,
+          "sha256": "ccedc4fe7e6f44ccaf3451469de6a29fbd6c3840f89eacb8c39d828d25dc9f1a"
+        },
+        "metrics.csv": {
+          "bytes": 828,
+          "sha256": "9489dc8ea924030f488701bc384baa71226dc66a2c869717b283caf1a8eb7e34"
+        },
+        "on_time.svg": {
+          "bytes": 2932,
+          "sha256": "75ef5ba33bae76a4ce281e934be85ca3ff1e75942aad2a2163457aae7f143318"
+        },
+        "pdr.svg": {
+          "bytes": 2906,
+          "sha256": "759aa62a31fe3f816b480616c1650c282bdf46c22967353a34529cd5d89d1a53"
+        },
+        "replications.csv": {
+          "bytes": 5689,
+          "sha256": "0f0b5b4dc3d48af2936f6fd032e442c7ba4dd46d11b4f1abb482381f6b2fc1ae"
+        },
+        "summary.json": {
+          "bytes": 3320,
+          "sha256": "75406f2c957eeaba351c28263bab41b53b770d48eae957d3a0190307fd4ce465"
+        }
+      }
+    },
+    {
+      "experiment": "G05",
+      "started_at_utc": "2026-12-05T07:36:47.578293+00:00",
+      "provenance": "SIMULACION_EXPLORATORIA_NO_RF_NO_HARDWARE",
+      "configuration_sha256": "b66d6ec081f164b25fd121d15379e244428f0818a9d2786be66dd400e013c91c",
+      "source_sha256": {
+        "scripts/run_g_simulations.py": "83ecdf2d2b6672aaae855a8bba16795c45a9071e628d3a657156521de9ba4a3a",
+        "sentinel/g_simulation_utils.py": "77e2eba4ad237c15f0119c068ac546a3fe7733436355281ef9802bf0f7d6044e",
+        "experiments/simulated/g05/src/g05_energy_model.py": "8d1d23be5a8505b6f3e94cb99844bc84e1afb237378885958324f81cd778abf5"
+      },
+      "status": "completed",
+      "exit_code": 0,
+      "scenario_rows": 18,
+      "elapsed_seconds": 0.17836399999941932,
+      "finished_at_utc": "2026-12-05T07:36:47.756685+00:00",
+      "outputs": {
+        "autonomy.svg": {
+          "bytes": 2623,
+          "sha256": "9fb08ebf689fa96a03d7bdce48f77e660d442a2676925f21ff8685c3901521af"
+        },
+        "charge_budget.svg": {
+          "bytes": 2602,
+          "sha256": "45d09134c360e5debda025c9a84e88f4002f73a5532aff6a2f0b65b02e191764"
+        },
+        "config.json": {
+          "bytes": 528,
+          "sha256": "b66d6ec081f164b25fd121d15379e244428f0818a9d2786be66dd400e013c91c"
+        },
+        "metrics.csv": {
+          "bytes": 2221,
+          "sha256": "f6656080e515dda24c6ea9a232c48f7e8453ae7046506c1b815ecb69c1772193"
+        },
+        "replications.csv": {
+          "bytes": 717249,
+          "sha256": "32a52272f19bdb35f308407535e28b942699bc089e25cdc45024f6472e391c4b"
+        },
+        "summary.json": {
+          "bytes": 7303,
+          "sha256": "f475f097b5036c5fe17ee86f11e1d91b826d9ca4e18d1723080ce38732f708dd"
+        }
+      }
+    },
+    {
+      "experiment": "G06",
+      "started_at_utc": "2026-12-05T07:36:47.857083+00:00",
+      "provenance": "SIMULACION_EXPLORATORIA_NO_RF_NO_HARDWARE",
+      "configuration_sha256": "c547336ab3e4ca2d2940d1b5ee58c55e042e1704279f9549c0ef45985e3da415",
+      "source_sha256": {
+        "scripts/run_g_simulations.py": "83ecdf2d2b6672aaae855a8bba16795c45a9071e628d3a657156521de9ba4a3a",
+        "sentinel/g_simulation_utils.py": "77e2eba4ad237c15f0119c068ac546a3fe7733436355281ef9802bf0f7d6044e",
+        "experiments/simulated/g06/src/g06_alert_chain_model.py": "5f15d884ef94c99168f0d9940c5f29a5831e1faa59833179acb3bc49d78337bf"
+      },
+      "status": "completed",
+      "exit_code": 0,
+      "scenario_rows": 12,
+      "elapsed_seconds": 0.5064175590014202,
+      "finished_at_utc": "2026-12-05T07:36:48.363525+00:00",
+      "outputs": {
+        "config.json": {
+          "bytes": 539,
+          "sha256": "c547336ab3e4ca2d2940d1b5ee58c55e042e1704279f9549c0ef45985e3da415"
+        },
+        "false_alerts.svg": {
+          "bytes": 3529,
+          "sha256": "bdcc2f07cac1c6a7151b40b2aaf4ef707e05f59bbbd202f94696e84367a12d5d"
+        },
+        "metrics.csv": {
+          "bytes": 2155,
+          "sha256": "5fe4e1b04125864d1132e130bebc64a50767f0079431729082a6098100192233"
+        },
+        "on_time_recall.svg": {
+          "bytes": 3530,
+          "sha256": "01b1a3eb38836b211e642303e4f64505cc42fda70da842788990393e71e31c92"
+        },
+        "replications.csv": {
+          "bytes": 14558,
+          "sha256": "0996b1f6666fc55e4e6642569d0feead739135b54d9ef543c78b199bbac62c32"
+        },
+        "summary.json": {
+          "bytes": 8933,
+          "sha256": "8f908307fa5e7f0079b4802c2c6977eda499745fcec691c58128b5dbfc3fed5f"
+        },
+        "synthetic_windows.csv": {
+          "bytes": 3047486,
+          "sha256": "864528c7fcf4bb86d137a74f50ab6c4d597e539466b823d1d0bf1e33e883bb00"
+        }
+      }
+    }
+  ]
+}

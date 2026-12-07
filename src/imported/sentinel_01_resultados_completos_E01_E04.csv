@@ -1,0 +1,10 @@
+etapa,sub_ensayo,naturaleza,n_enviados,k_confirmados,pdr_pct,ic95_inf,ic95_sup,rtt_p50_ms,rtt_p95_ms,rtt_max_ms,origen_dato
+E01,Loopback Kali (127.0.0.1),Observado (software local),50,50,100.0,92.86,100.0,1.05,2.5,14.4,CSV original reanalizado (data/observados/e01_loopback_50.csv)
+E02,HOT (iPhone 17 Safari / Wi-Fi / ZTE / Kali),Observado (red local LAN/Wi-Fi),50,50,100.0,92.86,100.0,26.0,48.2,211.0,CSV conciliado (data/observados/e02_hot_50_conciliados.csv)
+E03,Directo A->C (banco original),Observado (HTTP/localhost),60,60,100.0,93.98,100.0,1.07,1.9,,Informe del banco original (6 cargas x 10 repeticiones)
+E03,Dos relés A->B1->B2->C (banco original),Observado (HTTP/localhost),60,60,100.0,93.98,100.0,4.11,7.54,,Informe del banco original (6 cargas x 10 repeticiones)
+E03,Directo A->C (repetición instrumentada),Observado (HTTP/localhost),60,60,100.0,93.98,100.0,0.614,0.883,,"CSV reproducible (cargas 168-32768 bits, SHA-256 verificado)"
+E03,Dos relés A->B1->B2->C (repetición instrumentada),Observado (HTTP/localhost),60,60,100.0,93.98,100.0,1.683,2.265,,"CSV reproducible (cargas 168-32768 bits, SHA-256 verificado)"
+E04,Ruta principal A->B->C (semilla 42),Simulación discreta,50,49,98.0,89.5,99.65,38.24,,,sentinel.mesh_sim --seed 42 --count 100 --fail-after 50
+E04,Ruta alternativa A->D->C (semilla 42),Simulación discreta,50,48,96.0,86.54,98.9,56.82,,,sentinel.mesh_sim --seed 42 --count 100 --fail-after 50
+E04,Total modelo multisalto (semilla 42),Simulación discreta,100,97,97.0,91.55,98.97,44.96,67.48,,sentinel.mesh_sim --seed 42 --count 100 --fail-after 50

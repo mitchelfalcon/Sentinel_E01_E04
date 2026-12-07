@@ -1,0 +1,6 @@
+distancia_km,n_por_condicion,pdr_los_pct,pdr_nlos_pct,procedencia
+0.1,200,100,95,MOD
+0.5,200,99,93,MOD
+1,200,98,82,MOD
+2.5,200,92.5,64,MOD
+5,200,84,35.5,MOD

@@ -1,0 +1,139 @@
+{
+  "experiment": "E04-S",
+  "started_at_utc": "2026-12-05T08:05:38+00:00",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Windows-10-10.0.19045-SP0"
+  },
+  "procedencia": "SIMULACION_PARAMETRICA_NO_RF",
+  "exit_code": 0,
+  "elapsed_seconds": 0.0,
+  "outputs": [],
+  "summary": {
+    "seed": 20261123,
+    "n_por_condicion": 200,
+    "filas": 10
+  },
+  "resultados": [
+    {
+      "modelo": "E04-S_PARAMETRICO_NO_RF",
+      "seed": 20261123,
+      "condicion": "LOS",
+      "distancia_km": 0.1,
+      "probabilidad_configurada": 0.995,
+      "n": 200,
+      "entregados": 200,
+      "pdr_pct": 100.0,
+      "ic95_wilson_inferior_pct": 98.12,
+      "ic95_wilson_superior_pct": 100
+    },
+    {
+      "modelo": "E04-S_PARAMETRICO_NO_RF",
+      "seed": 20261123,
+      "condicion": "LOS",
+      "distancia_km": 0.5,
+      "probabilidad_configurada": 0.99,
+      "n": 200,
+      "entregados": 198,
+      "pdr_pct": 99.0,
+      "ic95_wilson_inferior_pct": 96.43,
+      "ic95_wilson_superior_pct": 99.73
+    },
+    {
+      "modelo": "E04-S_PARAMETRICO_NO_RF",
+      "seed": 20261123,
+      "condicion": "LOS",
+      "distancia_km": 1.0,
+      "probabilidad_configurada": 0.98,
+      "n": 200,
+      "entregados": 196,
+      "pdr_pct": 98.0,
+      "ic95_wilson_inferior_pct": 94.97,
+      "ic95_wilson_superior_pct": 99.22
+    },
+    {
+      "modelo": "E04-S_PARAMETRICO_NO_RF",
+      "seed": 20261123,
+      "condicion": "LOS",
+      "distancia_km": 2.5,
+      "probabilidad_configurada": 0.94,
+      "n": 200,
+      "entregados": 185,
+      "pdr_pct": 92.5,
+      "ic95_wilson_inferior_pct": 88.0,
+      "ic95_wilson_superior_pct": 95.4
+    },
+    {
+      "modelo": "E04-S_PARAMETRICO_NO_RF",
+      "seed": 20261123,
+      "condicion": "LOS",
+      "distancia_km": 5.0,
+      "probabilidad_configurada": 0.82,
+      "n": 200,
+      "entregados": 168,
+      "pdr_pct": 84.0,
+      "ic95_wilson_inferior_pct": 78.29,
+      "ic95_wilson_superior_pct": 88.43
+    },
+    {
+      "modelo": "E04-S_PARAMETRICO_NO_RF",
+      "seed": 20261123,
+      "condicion": "NLOS",
+      "distancia_km": 0.1,
+      "probabilidad_configurada": 0.98,
+      "n": 200,
+      "entregados": 190,
+      "pdr_pct": 95.0,
+      "ic95_wilson_inferior_pct": 91.04,
+      "ic95_wilson_superior_pct": 97.26
+    },
+    {
+      "modelo": "E04-S_PARAMETRICO_NO_RF",
+      "seed": 20261123,
+      "condicion": "NLOS",
+      "distancia_km": 0.5,
+      "probabilidad_configurada": 0.94,
+      "n": 200,
+      "entregados": 186,
+      "pdr_pct": 93.0,
+      "ic95_wilson_inferior_pct": 88.59,
+      "ic95_wilson_superior_pct": 95.78
+    },
+    {
+      "modelo": "E04-S_PARAMETRICO_NO_RF",
+      "seed": 20261123,
+      "condicion": "NLOS",
+      "distancia_km": 1.0,
+      "probabilidad_configurada": 0.83,
+      "n": 200,
+      "entregados": 164,
+      "pdr_pct": 82.0,
+      "ic95_wilson_inferior_pct": 76.09,
+      "ic95_wilson_superior_pct": 86.71
+    },
+    {
+      "modelo": "E04-S_PARAMETRICO_NO_RF",
+      "seed": 20261123,
+      "condicion": "NLOS",
+      "distancia_km": 2.5,
+      "probabilidad_configurada": 0.56,
+      "n": 200,
+      "entregados": 128,
+      "pdr_pct": 64.0,
+      "ic95_wilson_inferior_pct": 57.14,
+      "ic95_wilson_superior_pct": 70.33
+    },
+    {
+      "modelo": "E04-S_PARAMETRICO_NO_RF",
+      "seed": 20261123,
+      "condicion": "NLOS",
+      "distancia_km": 5.0,
+      "probabilidad_configurada": 0.3,
+      "n": 200,
+      "entregados": 71,
+      "pdr_pct": 35.5,
+      "ic95_wilson_inferior_pct": 29.2,
+      "ic95_wilson_superior_pct": 42.35
+    }
+  ]
+}

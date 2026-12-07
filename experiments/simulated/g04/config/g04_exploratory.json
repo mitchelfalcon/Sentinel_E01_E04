@@ -1,0 +1,16 @@
+{
+  "model_version": "1.0.0-proposed",
+  "seed": 4042026,
+  "replications": 8,
+  "horizon_s": 120,
+  "arrival_rates_per_s": [1, 4, 8, 12],
+  "outage_fraction": 0.5,
+  "hop_service_s": 0.06,
+  "failed_ack_wait_s": 0.10,
+  "primary_hop_success_probability": 0.98,
+  "backup_hop_success_probability": 0.95,
+  "max_attempts": 3,
+  "queue_capacity_including_service": 64,
+  "deadline_s": 1.0,
+  "policies": ["fixed_primary", "ideal_failover"]
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570">
+<rect width="100%" height="100%" fill="#fcfafb"/>
+<g font-family="Arial, sans-serif" fill="#253d60">
+<text x="38" y="42" font-size="24" font-weight="bold">G04 | PDR eventual (%)</text>
+<text x="38" y="68" font-size="13" fill="#7f294d">SENTINEL | SIMULACION EXPLORATORIA | NO RF / NO HARDWARE</text>
+<path d="M88 462.0 H970" stroke="#dcd5dc"/>
+<text x="76" y="467.0" font-size="13" text-anchor="end">0</text>
+<path d="M88 389.6 H970" stroke="#dcd5dc"/>
+<text x="76" y="394.6" font-size="13" text-anchor="end">20</text>
+<path d="M88 317.2 H970" stroke="#dcd5dc"/>
+<text x="76" y="322.2" font-size="13" text-anchor="end">40</text>
+<path d="M88 244.8 H970" stroke="#dcd5dc"/>
+<text x="76" y="249.8" font-size="13" text-anchor="end">60</text>
+<path d="M88 172.39999999999998 H970" stroke="#dcd5dc"/>
+<text x="76" y="177.39999999999998" font-size="13" text-anchor="end">80</text>
+<path d="M88 100.0 H970" stroke="#dcd5dc"/>
+<text x="76" y="105.0" font-size="13" text-anchor="end">100</text>
+<path d="M88.0 100 V462" stroke="#ece6ea"/>
+<text x="88.0" y="486" font-size="13" text-anchor="middle">1</text>
+<path d="M328.5454545454545 100 V462" stroke="#ece6ea"/>
+<text x="328.5454545454545" y="486" font-size="13" text-anchor="middle">4</text>
+<path d="M649.2727272727273 100 V462" stroke="#ece6ea"/>
+<text x="649.2727272727273" y="486" font-size="13" text-anchor="middle">8</text>
+<path d="M970.0 100 V462" stroke="#ece6ea"/>
+<text x="970.0" y="486" font-size="13" text-anchor="middle">12</text>
+<path d="M88 100 V462 H970" stroke="#253d60" fill="none"/>
+<text x="529.0" y="511" font-size="15" text-anchor="middle">Alertas ofrecidas por segundo</text>
+<text transform="translate(24 281.0) rotate(-90)" font-size="15" text-anchor="middle">PDR eventual (%)</text>
+<polyline points="88.00,276.01 328.55,279.05 649.27,292.16 970.00,345.42" fill="none" stroke="#7f294d" stroke-width="3"/>
+<circle cx="88.00" cy="276.01" r="4.5" fill="#7f294d" stroke="white"/>
+<circle cx="328.55" cy="279.05" r="4.5" fill="#7f294d" stroke="white"/>
+<circle cx="649.27" cy="292.16" r="4.5" fill="#7f294d" stroke="white"/>
+<circle cx="970.00" cy="345.42" r="4.5" fill="#7f294d" stroke="white"/>
+<path d="M88 541 h24" stroke="#7f294d" stroke-width="3"/>
+<text x="118" y="545" font-size="13">fixed_primary</text>
+<polyline points="88.00,100.00 328.55,100.00 649.27,114.59 970.00,222.30" fill="none" stroke="#253d60" stroke-width="3"/>
+<circle cx="88.00" cy="100.00" r="4.5" fill="#253d60" stroke="white"/>
+<circle cx="328.55" cy="100.00" r="4.5" fill="#253d60" stroke="white"/>
+<circle cx="649.27" cy="114.59" r="4.5" fill="#253d60" stroke="white"/>
+<circle cx="970.00" cy="222.30" r="4.5" fill="#253d60" stroke="white"/>
+<path d="M308 541 h24" stroke="#253d60" stroke-width="3"/>
+<text x="338" y="545" font-size="13">ideal_failover</text>
+</g></svg>

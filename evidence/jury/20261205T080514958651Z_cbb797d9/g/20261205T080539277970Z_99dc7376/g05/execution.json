@@ -1,0 +1,42 @@
+{
+  "experiment": "G05",
+  "started_at_utc": "2026-12-05T08:05:40.263855+00:00",
+  "provenance": "SIMULACION_EXPLORATORIA_NO_RF_NO_HARDWARE",
+  "configuration_sha256": "b66d6ec081f164b25fd121d15379e244428f0818a9d2786be66dd400e013c91c",
+  "source_sha256": {
+    "scripts/run_g_simulations.py": "83ecdf2d2b6672aaae855a8bba16795c45a9071e628d3a657156521de9ba4a3a",
+    "sentinel/g_simulation_utils.py": "77e2eba4ad237c15f0119c068ac546a3fe7733436355281ef9802bf0f7d6044e",
+    "experiments/simulated/g05/src/g05_energy_model.py": "8d1d23be5a8505b6f3e94cb99844bc84e1afb237378885958324f81cd778abf5"
+  },
+  "status": "completed",
+  "exit_code": 0,
+  "scenario_rows": 18,
+  "elapsed_seconds": 0.18345459999909508,
+  "finished_at_utc": "2026-12-05T08:05:40.447329+00:00",
+  "outputs": {
+    "autonomy.svg": {
+      "bytes": 2661,
+      "sha256": "92243e2b7a70ad6e884568928b32a0e66e9e3d6d9f40785864bee5c55e3a41ae"
+    },
+    "charge_budget.svg": {
+      "bytes": 2640,
+      "sha256": "68e0d804354b282366ad19d75679f24f8496ffecf676810da3209ea036268c87"
+    },
+    "config.json": {
+      "bytes": 528,
+      "sha256": "b66d6ec081f164b25fd121d15379e244428f0818a9d2786be66dd400e013c91c"
+    },
+    "metrics.csv": {
+      "bytes": 2221,
+      "sha256": "f6656080e515dda24c6ea9a232c48f7e8453ae7046506c1b815ecb69c1772193"
+    },
+    "replications.csv": {
+      "bytes": 717249,
+      "sha256": "32a52272f19bdb35f308407535e28b942699bc089e25cdc45024f6472e391c4b"
+    },
+    "summary.json": {
+      "bytes": 7543,
+      "sha256": "a683e11fc15b286e857b935a208e18f716f1121dc7f07cdce392fbfee22509a1"
+    }
+  }
+}

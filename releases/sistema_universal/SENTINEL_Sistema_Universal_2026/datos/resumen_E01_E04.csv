@@ -1,0 +1,6 @@
+etapa,intentos,entregas,pdr_pct,p50_ms,p95_ms,procedencia
+E01,50,50,100,1.05,2.50,OBS_RTT_HTTP
+E02_HOT,50,50,100,26.00,48.20,OBS_RTT_HTTP
+E03_directo,60,60,100,1.07,1.90,OBS_RTT_HTTP
+E03_2_reles,60,60,100,4.11,7.54,OBS_RTT_HTTP
+E04,100,97,97,44.96,67.48,MOD_seed42

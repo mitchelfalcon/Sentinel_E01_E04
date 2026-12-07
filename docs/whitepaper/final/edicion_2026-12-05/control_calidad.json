@@ -1,0 +1,21 @@
+{
+  "pages": 99,
+  "figures": 47,
+  "tables": 88,
+  "equations": 32,
+  "indicators": 1473,
+  "svg": 83,
+  "format": "A4 vertical, 5 preliminares + 94 folios arabigos",
+  "weasyprint_pages": 99,
+  "chromium_pages": 99,
+  "browser_overflows": 0,
+  "latex_compiled_pages": 5,
+  "source_package_verified_entries": {
+    "sentinel_cierre_final.zip": 158,
+    "SENTINEL_CIERRE_P0_FIRMWARE_xBTw6rGA.zip": 57
+  },
+  "rubric_rows": 12,
+  "physical_status": "PEND",
+  "firmware": "TX compile-only SUCCESS; RX incompleto; SX1262 no validado",
+  "source_notes": "Logo y mapa originales del cartel v2 se conservan como raster; demas esquemas y ecuaciones SVG. Referencias heredadas y cotejos primarios incompletos se marcan. No se modificaron resultados ni carteles fuente."
+}

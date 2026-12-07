@@ -1,0 +1,17 @@
+{
+  "provenance": "PEND_TEMPLATE_NO_MEASUREMENTS",
+  "experiment": null,
+  "protocol_version": null,
+  "run_id": null,
+  "firmware_sha256": null,
+  "board_revision": null,
+  "instrument_model_calibration_ref": null,
+  "approval_reference": null,
+  "site_code_or_stratum": null,
+  "configuration": null,
+  "sample_plan": null,
+  "start_utc": null,
+  "stop_reason": null,
+  "operator_alias": null,
+  "notes": "Do not include names, raw audio, personal coordinates or identification keys."
+}

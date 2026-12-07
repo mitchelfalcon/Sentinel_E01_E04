@@ -1,0 +1,136 @@
+﻿tipo,titulo,folio
+figura,Figura 1. Ruta de evidencia a validación,III
+figura,Figura 2. Arquitectura de lectura,1
+figura,Figura 3. Prevalencia de violencia a lo largo de la vida,3
+figura,Figura 4. Esquema 1 · fuerzas de diseño,4
+figura,Figura 5. Sitios de referencia propuestos,5
+figura,Figura 6. Cartografía municipal recuperada del cartel v2,6
+figura,Figura 7. Concepto de servicio local,9
+figura,Figura 8. Esquema 2 · proceso metodológico,11
+figura,Figura 9. Cronograma propuesto,11
+figura,Figura 10. Relación de áreas,12
+figura,Figura 11. Cadena conceptual de procesamiento,14
+figura,Figura 12. Barrera de estados auditables,16
+figura,Figura 13. Gobernanza condicionada,17
+figura,Figura 14. Límite Wilson con distintos resultados,20
+figura,Figura 15. Distribución de RTT por tamaño de carga,21
+figura,Figura 16. Latencia por etiqueta Safari,22
+figura,Figura 17. Percentiles en las muestras principales,23
+figura,Figura 18. Coste de retransmisión lógica,24
+figura,Figura 19. Estadística del benchmark Windows,25
+figura,Figura 20. Comparación p95 en Windows y WSL,26
+figura,Figura 21. Entrega antes y después del fallo,27
+figura,Figura 22. PDR simulado e IC95 de Wilson,28
+figura,Figura 23. Matriz normalizada por clase,30
+figura,Figura 24. PDR eventual y entrega oportuna,31
+figura,Figura 25. Autonomía mediana a 120 eventos diarios,33
+figura,Figura 26. Fracción de réplicas con carga suficiente,34
+figura,Figura 27. Comportamiento del detector hipotético,35
+figura,Figura 28. Recall oportuno extremo a extremo,36
+figura,Figura 29. PDR por distancia y cantidad de saltos,38
+figura,Figura 30. PDR por distancia y cantidad de saltos,39
+figura,Figura 31. Potencia central modelada por enlace,40
+figura,Figura 32. Topología y rutas de la nueva corrida,42
+figura,"Figura 33. PDR postfallo, ACK supuesto 12 B",42
+figura,Figura 34. Energía incremental de ruta adaptativa,45
+figura,Figura 35. Recall oportuno por umbral,46
+figura,Figura 36. Arquitectura por capas,49
+figura,Figura 37. Plano de estudio acotado,50
+figura,Figura 38. Repetidor solar conceptual,51
+figura,Figura 39. Trama conceptual vs. prototipos,52
+figura,Figura 40. Alcance del avance de firmware,54
+figura,Figura 41. Curvas de pérdida a 915 MHz,55
+figura,Figura 42. ToA según SF y longitud,57
+figura,Figura 43. Flujo y separación de responsabilidades,58
+figura,Figura 44. Composición de CAPEX,62
+figura,Figura 45. Escalabilidad financiera,63
+figura,Figura 46. Sensibilidad al denominador hipotético,64
+figura,Figura 47. Orden de actividades restantes,74
+tabla,Tabla 1. Ficha de investigación · PROP,II
+tabla,Tabla 2. Convenciones de evidencia · PROP,II
+tabla,Tabla 3. Áreas y contribuciones · PROP,2
+tabla,Tabla 4. Indicadores del contexto · OBS,3
+tabla,Tabla 5. Procedimiento a–g · PROP,4
+tabla,Tabla 6. Ponderación ilustrativa · PROP,4
+tabla,Tabla 7. Registro previo de sitio · PEND,5
+tabla,Tabla 8. Instrumento de diagnóstico previo · PEND,6
+tabla,Tabla 9. Dimensiones de pertinencia · PROP,7
+tabla,Tabla 10. Trabajos relacionados · PROP,7
+tabla,Tabla 11. Metas y estado · PROP,8
+tabla,Tabla 12. Comparativa cualitativa de alternativas · PROP,9
+tabla,Tabla 13. Objetivos específicos y verificación · PROP,10
+tabla,Tabla 14. Compuertas de maduración · PROP,11
+tabla,Tabla 15. Esquema 3 · seis dimensiones · PROP,12
+tabla,Tabla 16. Distinciones de capa y red · PROP,13
+tabla,Tabla 17. Brechas de investigación · PROP,14
+tabla,Tabla 18. Revisión de parámetros · PROP,15
+tabla,Tabla 19. Controles de seguridad y alcance · PROP,16
+tabla,Tabla 20. Matriz de gobernanza y responsabilidades · PROP,17
+tabla,Tabla 21. 3.3 Diseño del instrumento / 3.4 fines · PROP,18
+tabla,Tabla 22. Muestras y procedencia · PROP,19
+tabla,Tabla 23. Ejemplos de aceptación de proporción · CALC,19
+tabla,Tabla 24. Secuencia de control · PROP,20
+tabla,Tabla 25. Resultados por tamaño de carga,21
+tabla,Tabla 26. Distribución de los 180 registros,22
+tabla,Tabla 27. Estadísticos recalculados desde los registros,23
+tabla,Tabla 28. Comparación de ejecuciones · ms,24
+tabla,Tabla 29. Estadísticos recalculados desde los registros,25
+tabla,Tabla 30. Corridas integradas del laboratorio · OBS,26
+tabla,Tabla 31. Diez condiciones completas,28
+tabla,Tabla 32. Condiciones de levantamiento · PEND,29
+tabla,Tabla 33. Matriz de confusión E06 sintético · MOD,30
+tabla,Tabla 34. Resumen por carga,31
+tabla,Tabla 35. Conteos de las ocho combinaciones,32
+tabla,Tabla 36. Indicadores de las ocho combinaciones,32
+tabla,Tabla 37. Suficiencia de carga bajo mayor actividad,33
+tabla,"Tabla 38. Las 18 combinaciones, 200 réplicas por fila",34
+tabla,Tabla 39. Matriz de confusión por umbral,35
+tabla,Tabla 40. Doce combinaciones umbral/red,36
+tabla,Tabla 41. Configuración de RF virtual,37
+tabla,"Tabla 42. Quince condiciones LOS · 7,500 intentos",38
+tabla,"Tabla 43. Quince condiciones NLOS · 7,500 intentos",39
+tabla,Tabla 44. Recepción de datos frente a ACK,40
+tabla,Tabla 45. Casos de la máquina de estados,41
+tabla,Tabla 46. Métricas P0 globales (n=500) · MOD,43
+tabla,Tabla 47. Desglose antes del fallo (ACK 12 B) · MOD,43
+tabla,Tabla 48. Métricas P0 postfallo (n=250) · MOD,44
+tabla,Tabla 49. Desglose antes del fallo (ACK 12 B) · MOD,44
+tabla,Tabla 50. Carga media posterior al fallo · EST,45
+tabla,"Tabla 51. Matriz común de clasificación, umbral 0.6 · MOD",46
+tabla,Tabla 52. Confusión y métricas por umbral · MOD,47
+tabla,Tabla 53. Recall oportuno (% sobre los 761 positivos) · MOD,47
+tabla,Tabla 54. Entregas verdaderas / falsas a umbral 0.6 · MOD,47
+tabla,Tabla 55. 4.1 Requerimientos del problema · PROP,48
+tabla,Tabla 56. 4.2 Requerimientos de la propuesta · PROP,48
+tabla,Tabla 57. Componentes y banco objetivo · PROP,49
+tabla,Tabla 58. Versiones y compatibilidad · PROP,52
+tabla,Tabla 59. Trama conceptual de 21 B (especificación previa) · PROP,53
+tabla,Tabla 60. Candidato P0 0x31: trama y ACK · PROP,53
+tabla,Tabla 61. ACK C++ original: 10 B · PROP,53
+tabla,Tabla 62. Entorno y estado del build · OBS,54
+tabla,Tabla 63. Valores de espacio libre · CALC,55
+tabla,Tabla 64. No mezclar supuestos de modelos · PROP,56
+tabla,"Tabla 65. ToA en ms (cabecera explícita, CRC físico, CR4/5) · CALC",57
+tabla,Tabla 66. Ontología y estado de operación · PROP,58
+tabla,Tabla 67. CAPEX base recuperado (MXN) · EST,62
+tabla,Tabla 68. OPEX mensual base (MXN) · EST,63
+tabla,Tabla 69. Escenarios a 36 meses (MXN) · EST,63
+tabla,"Tabla 70. Sensibilidad hipotética del costo, no padrón real · EST",64
+tabla,Tabla 71. FMEA cualitativo · PROP,65
+tabla,Tabla 72. Matriz de trazabilidad de las observaciones · PROP,66
+tabla,Tabla 73. Matriz de trazabilidad de las observaciones · PROP,67
+tabla,Tabla 74. Matriz de trazabilidad de las observaciones · PROP,68
+tabla,Tabla 75. Depuración de afirmaciones previas · PROP,69
+tabla,Tabla 76. Depuración de afirmaciones previas · PROP,70
+tabla,Tabla 77. Esquema 4 · comparación de soluciones · PROP,71
+tabla,Tabla 78. Evidencia y criterio de decisión · PROP,72
+tabla,Tabla 79. Pendientes priorizados · PEND,74
+tabla,Tabla 80. Definiciones · PROP,81
+tabla,Tabla 81. Diccionario mínimo de bitácora · PEND,82
+tabla,Tabla 82. Plantilla de matriz real (sin datos) · PEND,83
+tabla,Tabla 83. Procedimiento de banco · PEND,83
+tabla,Tabla 84. Corridas integradas verificadas · OBS,84
+tabla,Tabla 85. Modalidades de reproducción · PROP,85
+tabla,Tabla 86. Storyboard propuesto · PROP,86
+tabla,Tabla 87. Registro de fuentes del expediente · OBS,90
+tabla,Tabla 88. Control de revisión · PROP,91

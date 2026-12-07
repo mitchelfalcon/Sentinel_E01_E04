@@ -1,0 +1,39 @@
+{
+  "modelo": "nuevo_v1_no_original",
+  "global": {
+    "n": 100,
+    "delivered": 95,
+    "pdr_pct": 95.0,
+    "wilson_low_pct": 88.825,
+    "wilson_high_pct": 97.8456,
+    "p50_ms": 45.7452,
+    "p95_ms": 59.0012
+  },
+  "por_ruta": {
+    "A-B-C": {
+      "n": 50,
+      "delivered": 48,
+      "pdr_pct": 96.0,
+      "wilson_low_pct": 86.5399,
+      "wilson_high_pct": 98.8961,
+      "p50_ms": 45.1798,
+      "p95_ms": 58.3248
+    },
+    "A-D-C": {
+      "n": 50,
+      "delivered": 47,
+      "pdr_pct": 94.0,
+      "wilson_low_pct": 83.7829,
+      "wilson_high_pct": 97.9385,
+      "p50_ms": 46.4629,
+      "p95_ms": 62.0215
+    }
+  },
+  "referencia_historica": {
+    "n": 100,
+    "delivered": 97,
+    "p50_ms": 44.96,
+    "p95_ms": 67.48,
+    "seed": 42
+  }
+}

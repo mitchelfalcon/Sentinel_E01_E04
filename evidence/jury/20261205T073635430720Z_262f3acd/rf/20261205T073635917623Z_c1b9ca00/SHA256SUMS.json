@@ -1,0 +1,42 @@
+{
+  "config.json": {
+    "sha256": "e504a6cebe2a1daf4746805c77a5763a28a5641903ceae034328686cb40e9965",
+    "bytes": 784
+  },
+  "execution_summary.json": {
+    "sha256": "de3b16b196df3644cc937d22ccf610423a49b32dc4861c60766639cb0f74a109",
+    "bytes": 1173
+  },
+  "hardware_cases.csv": {
+    "sha256": "c9bbcb0e1c50423e6b46b162ccb96eece5f43697c895914580365564c40b7f6e",
+    "bytes": 238
+  },
+  "hardware_trace.json": {
+    "sha256": "e765bcb9bb686b005fb32b338f2fe716f9b3f8901d9227259051428963afa2a1",
+    "bytes": 3597
+  },
+  "latency_los.svg": {
+    "sha256": "648d46ae58a68f135536d4c33cac7dac82711ef746ed05e444eb5ba025670650",
+    "bytes": 3237
+  },
+  "latency_nlos.svg": {
+    "sha256": "b74d17d44d2ba4cb71e2d5eb925526fdc9a1865ad8e90fa2bd30a41878565634",
+    "bytes": 2845
+  },
+  "pdr_los.svg": {
+    "sha256": "a016b0717fdce4b32be0dd84976d7bbd6a27a370c0a58f85400c9ee16eba59b0",
+    "bytes": 3140
+  },
+  "pdr_nlos.svg": {
+    "sha256": "b2b18514b879e48c1f32bcf262a1b73b27bb2ab11843f71162947ec8f6ee77b5",
+    "bytes": 3197
+  },
+  "radio_metrics.csv": {
+    "sha256": "eff3811adbbce440903be4354f936b5c174c1934e22af20df0bd79e83c281b8f",
+    "bytes": 2797
+  },
+  "radio_trials.csv": {
+    "sha256": "d21ac757d31fa25010fb41fb75ee8409cafd17dfea7e94be92c863fa21fc2fff",
+    "bytes": 664030
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "provenance": "SIMULACION_EXPLORATORIA_NO_RF_NO_HARDWARE",
+  "exit_code": 0,
+  "scenarios": 30,
+  "trials": 15000,
+  "virtual_cases": 6,
+  "virtual_passed": 6,
+  "elapsed_seconds": 0.7094451010016201,
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43"
+  },
+  "airtime_data_ms": 56.57599999999999,
+  "airtime_ack_ms": 41.215999999999994,
+  "assumed_sensitivity_dbm": -124.53089986991944,
+  "sources": {
+    "export_jury.py": "4a2cd04a223a4958cc5f956962a8b1b9f8e30fa518098395856b13c228257a20",
+    "hardware.py": "7bd2fe9912eddfb9c1fac06750451754f3b8cbf40ca66b513bbde880e28547e5",
+    "io_utils.py": "e39b30e1255fdfcff62f281a2635fe7644df0ebe98841e5de46005b4819790fa",
+    "jury.py": "52689d8d990162e4b82ac33362f3d324c2e17ef0ceaea8f1725fe2af1dd3bc6f",
+    "radio.py": "0e7f82b4218d4d9fb6af062cd3ca358bce5a1c5f50d1e0b24e403b2b18bb5f97",
+    "run.py": "7ff1959708d662534c3278a83191fa320e0fdf1a08a7fff7d3c6739fb27d0671",
+    "test_models.py": "e1374d214f1b383087ba6f4a181d5d269fa30da4a5ee897d8d7312ced88cc382",
+    "__init__.py": "ae23433fda10cfc3b646c27d45f51fe19e846526c16d5157b2037e8deebef15b"
+  }
+}

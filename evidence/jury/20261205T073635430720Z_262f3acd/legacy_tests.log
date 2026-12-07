@@ -1,0 +1,14 @@
+test_bad_packet_rejected (test_lab.TestGEALab.test_bad_packet_rejected) ... /usr/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 400: 'Bad Request'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_client_rtt (test_lab.TestGEALab.test_client_rtt) ... RECIBIDO 2026-12-05T07:36:41.456+00:00 scenario='hot' seq=123 bytes=42 bits=336
+ok
+test_health (test_lab.TestGEALab.test_health) ... ok
+test_payload_sizes (test_lab.TestGEALab.test_payload_sizes) ... ok
+test_post_and_csv (test_lab.TestGEALab.test_post_and_csv) ... RECIBIDO 2026-12-05T07:36:41.471+00:00 scenario='cold' seq=992 bytes=21 bits=168
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.717s
+
+OK

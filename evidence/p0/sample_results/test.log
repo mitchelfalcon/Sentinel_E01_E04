@@ -1,0 +1,18 @@
+test_ack (test_closure.Closure.test_ack) ... ok
+test_airtime (test_closure.Closure.test_airtime) ... ok
+test_detector (test_closure.Closure.test_detector) ... ok
+test_energy (test_closure.Closure.test_energy) ... ok
+test_energy_order (test_closure.Closure.test_energy_order) ... ok
+test_failure (test_closure.Closure.test_failure) ... ok
+test_length_crc (test_closure.Closure.test_length_crc) ... ok
+test_rf (test_closure.Closure.test_rf) ... ok
+test_roundtrip (test_closure.Closure.test_roundtrip) ... ok
+test_route (test_closure.Closure.test_route) ... ok
+test_timely_denominator (test_closure.Closure.test_timely_denominator) ... ok
+test_ttl (test_closure.Closure.test_ttl) ... ok
+test_wilson (test_closure.Closure.test_wilson) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.001s
+
+OK

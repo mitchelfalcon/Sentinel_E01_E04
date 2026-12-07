@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570">
+<rect width="100%" height="100%" fill="#fcfafb"/>
+<g font-family="Arial, sans-serif" fill="#253d60">
+<text x="38" y="42" font-size="24" font-weight="bold">G06 | Falsas alertas entregadas</text>
+<text x="38" y="68" font-size="13" fill="#7f294d">SENTINEL | SIMULACION EXPLORATORIA | NO RF / NO HARDWARE</text>
+<path d="M88 462.0 H970" stroke="#dcd5dc"/>
+<text x="76" y="467.0" font-size="13" text-anchor="end">0</text>
+<path d="M88 389.6 H970" stroke="#dcd5dc"/>
+<text x="76" y="394.6" font-size="13" text-anchor="end">89.6</text>
+<path d="M88 317.2 H970" stroke="#dcd5dc"/>
+<text x="76" y="322.2" font-size="13" text-anchor="end">179</text>
+<path d="M88 244.8 H970" stroke="#dcd5dc"/>
+<text x="76" y="249.8" font-size="13" text-anchor="end">269</text>
+<path d="M88 172.39999999999998 H970" stroke="#dcd5dc"/>
+<text x="76" y="177.39999999999998" font-size="13" text-anchor="end">359</text>
+<path d="M88 100.0 H970" stroke="#dcd5dc"/>
+<text x="76" y="105.0" font-size="13" text-anchor="end">448</text>
+<path d="M88.0 100 V462" stroke="#ece6ea"/>
+<text x="88.0" y="486" font-size="13" text-anchor="middle">0.3</text>
+<path d="M264.4000000000001 100 V462" stroke="#ece6ea"/>
+<text x="264.4000000000001" y="486" font-size="13" text-anchor="middle">0.4</text>
+<path d="M440.8 100 V462" stroke="#ece6ea"/>
+<text x="440.8" y="486" font-size="13" text-anchor="middle">0.5</text>
+<path d="M617.1999999999999 100 V462" stroke="#ece6ea"/>
+<text x="617.1999999999999" y="486" font-size="13" text-anchor="middle">0.6</text>
+<path d="M793.5999999999999 100 V462" stroke="#ece6ea"/>
+<text x="793.5999999999999" y="486" font-size="13" text-anchor="middle">0.7</text>
+<path d="M970.0 100 V462" stroke="#ece6ea"/>
+<text x="970.0" y="486" font-size="13" text-anchor="middle">0.8</text>
+<path d="M88 100 V462 H970" stroke="#253d60" fill="none"/>
+<text x="529.0" y="511" font-size="15" text-anchor="middle">Umbral del puntaje</text>
+<text transform="translate(24 281.0) rotate(-90)" font-size="15" text-anchor="middle">Falsas entregas / 1000 ventanas negativas</text>
+<polyline points="88.00,132.91 264.40,279.02 440.80,375.95 617.20,430.72 793.60,453.48 970.00,460.91" fill="none" stroke="#7f294d" stroke-width="3"/>
+<circle cx="88.00" cy="132.91" r="4.5" fill="#7f294d" stroke="white"/>
+<circle cx="264.40" cy="279.02" r="4.5" fill="#7f294d" stroke="white"/>
+<circle cx="440.80" cy="375.95" r="4.5" fill="#7f294d" stroke="white"/>
+<circle cx="617.20" cy="430.72" r="4.5" fill="#7f294d" stroke="white"/>
+<circle cx="793.60" cy="453.48" r="4.5" fill="#7f294d" stroke="white"/>
+<circle cx="970.00" cy="460.91" r="4.5" fill="#7f294d" stroke="white"/>
+<path d="M88 541 h24" stroke="#7f294d" stroke-width="3"/>
+<text x="118" y="545" font-size="13">nominal</text>
+<polyline points="88.00,207.00 264.40,319.29 440.80,395.20 617.20,437.57 793.60,455.19 970.00,461.15" fill="none" stroke="#253d60" stroke-width="3"/>
+<circle cx="88.00" cy="207.00" r="4.5" fill="#253d60" stroke="white"/>
+<circle cx="264.40" cy="319.29" r="4.5" fill="#253d60" stroke="white"/>
+<circle cx="440.80" cy="395.20" r="4.5" fill="#253d60" stroke="white"/>
+<circle cx="617.20" cy="437.57" r="4.5" fill="#253d60" stroke="white"/>
+<circle cx="793.60" cy="455.19" r="4.5" fill="#253d60" stroke="white"/>
+<circle cx="970.00" cy="461.15" r="4.5" fill="#253d60" stroke="white"/>
+<path d="M308 541 h24" stroke="#253d60" stroke-width="3"/>
+<text x="338" y="545" font-size="13">degraded</text>
+</g></svg>

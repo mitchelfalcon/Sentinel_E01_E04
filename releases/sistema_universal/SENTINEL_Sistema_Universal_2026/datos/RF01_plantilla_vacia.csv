@@ -1,0 +1,1 @@
+fecha_iso,sitio_autorizado,trial_id,seq,emisor,receptor,payload_bytes,frecuencia_mhz,bw_khz,sf,cr,ptx_dbm,antena,distancia_m,los_nlos,tx_monotonic_ms,ack_final,rtt_ms,rssi_dbm,snr_db,temperatura_c,bateria_v,modo_criptografico,firmware,operador,permiso
