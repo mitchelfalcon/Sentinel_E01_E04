@@ -1,4 +1,4 @@
-# SENTINEL 2026 — Red micelial de alertamiento distribuido
+# SENTINEL 2026 — Red Sub de alertamiento distribuido
 
 **Investigación técnico-científica · Nivel 2 · Corte de evidencias: 5 de diciembre de 2026**
 
@@ -38,9 +38,8 @@ flowchart LR
 
 La radio LoRa/Sub-GHz y LoRaWAN no son sinónimos: LoRaWAN convencional utiliza una topología de estrella de estrellas con gateways y servidor; nuestra malla multisalto exige una capa de enrutamiento propia o una tecnología mesh compatible. Véase la [descripción de LoRaWAN de LoRa Alliance](https://lora-alliance.org/about-lorawan-old/).
 
-## 2. Qué funciona actualmente y qué no
+## 2. Presentacion del proyecto:
 
-Las etiquetas distinguen la procedencia, no una escala de madurez intercambiable:
 
 | Etiqueta | Significado |
 |---|---|
@@ -70,15 +69,16 @@ Las etiquetas distinguen la procedencia, no una escala de madurez intercambiable
 
 Las corridas integradas anteriores de Windows y WSL registraron 44/44 pruebas y verificaron 69 archivos por entorno. Las 13 pruebas P0 se ejecutaron aparte. No se declara una suite final de 57 pruebas hasta ejecutar y contar la versión integrada que se distribuya. El paquete definitivo offline sin red externa y la publicación revisada siguen sujetos a validación. Los datos de planificación institucional y presupuesto no acreditan por sí mismos un permiso o convenio firmado.
 
-### Limitación principal que motiva MICELIO
+### Limitación principal que motiva la red
 
 El código [sentinel_cierre/mesh.py](sentinel_cierre/mesh.py) define `NODES` y `LINKS` previamente. `route()` realiza una búsqueda en anchura (BFS) con costo uniforme; conoce los nodos que han fallado mediante el argumento `failed`. `simulate_event()` retira B a partir del intento 251 e introduce 80 ms ilustrativos de recuperación en el primer evento posterior. No hay descubrimiento de vecinos, propagación real de anuncios de rutas ni contención concurrente entre mensajes.
 
-En la [corrida P0 reproducida](evidence/p0/reproduced/20261205T091010384030Z_fbb36c36/mesh_metrics.csv), la estrategia adaptativa con ACK supuesto de 12 B obtiene tras el fallo 250/250 en LOS y 139/250 (55.6 %) en NLOS. El resultado NLOS no permite afirmar que la recuperación sea suficiente. La ruta fija obtiene 0/250 después de perder su relé. Son resultados de un modelo con topología y fallo conocidos; **no prueban autodescubrimiento ni una malla urbana funcionando**. No deben reemplazarse ni editarse para aparentar mejora.
+En la [corrida P0 reproducida](evidence/p0/reproduced/20261205T091010384030Z_fbb36c36/mesh_metrics.csv), la estrategia adaptativa con ACK supuesto de 12 B obtiene tras el fallo 250/250 en LOS y 139/250 (55.6 %) en NLOS. El resultado NLOS no permite afirmar que la recuperación sea suficiente. La ruta fija obtiene 0/250 después de perder su relé. Son resultados de un modelo con topología y fallo conocidos.
+
 
 ## 3. Cómo leer el repositorio
 
-Si eres integrante del jurado, comienza por este README y continúa en este orden:
+Si eres integrante del jurado o usuario que quiere conocer el proyecto, comienza por este README y continúa en este orden:
 
 | Orden | Archivo o carpeta | Qué revisar |
 |---|---|---|
@@ -111,7 +111,7 @@ SENTINEL/
   web/                         presentación del proyecto
 ```
 
-`evidence/` contiene evidencia preservada; no usarlo como destino de nuevas corridas. `runs/` es para resultados nuevos. `sample_results` identifica muestras de referencia; `reproduced` identifica una ejecución reproducida. Las rutas del cuadro corresponden a la versión candidata de publicación del 05-dic-2026; la carpeta de desarrollo puede tener material histórico adicional.
+`evidence/` contiene evidencia preservada. `runs/` es para resultados nuevos. `sample_results` identifica muestras de referencia; `reproduced` identifica una ejecución reproducida. Las rutas del cuadro corresponden a la versión candidata de publicación del 05-dic-2026; la carpeta de desarrollo puede tener material histórico adicional.
 
 ## 4. Ejecutar el laboratorio sin hardware
 
@@ -187,7 +187,7 @@ Los manifiestos verifican los bytes de archivos registrados, no la validez cient
 
 Ejemplo de lectura de la tabla P0: filtrar `condition=NLOS`, `policy=adaptive`, `ack_bytes=12`, `phase=post`. `n=250`, `confirmed=139`, `pdr_pct=55.6`. Revisar también `on_time_pct`, `p95_ms` y las causas de fallo en `mesh_events.csv`. El experimento MICELIO deberá comparar políticas de forma controlada, sin modificar esas cifras.
 
-## 6. Hacia una malla micelial falsable (MICELIO/M01)
+## 6. Hacia una malla falsable (MICELIO/M01)
 
 La propuesta de ingeniería conserva el wearable y el transporte existentes y sustituye, en una versión experimental independiente, el selector de rutas estáticas por estados locales:
 
@@ -202,7 +202,6 @@ La arquitectura se inspira en [RPL/RFC 6550](https://www.rfc-editor.org/rfc/rfc6
 
 **Hipótesis propuesta:** una política que aprende vecinos y rutas de forma distribuida aumenta la proporción de SOS únicos recibidos por el servidor dentro de un plazo frente a las rutas fijas y a una inundación limitada, bajo fallos y enlaces variables comparables. Puede refutarse si no mejora, si aumenta excesivamente la carga, si produce falsas confirmaciones o si pierde la ventaja frente a una estrategia de referencia razonable. El plan [MICELIO/M01](docs/m01-micelio-plan.md) fija escenarios, métricas, umbrales ilustrativos y reglas de decisión antes de correrlo.
 
-No hay todavía un comando M01 implementado. No ejecutar nombres de módulos futuros ni atribuirlos a resultados anteriores.
 
 ## 7. Seguridad, privacidad y alcance del firmware
 
@@ -223,8 +222,6 @@ No hay todavía un comando M01 implementado. No ejecutar nombres de módulos fut
 6. Revisar privacidad, licencias, archivos privados, tamaño e historial antes de publicar. La rama limpia de publicación no reemplaza el respaldo completo del proyecto. Actualizar el inventario y auditar cualquier cambio posterior.
 7. Actualizar el whitepaper mediante un anexo M01 con hipótesis, código, semillas, resultados favorables y desfavorables y límites; no modificar el significado de los experimentos originales.
 
-El manual y el plan nuevos no ejecutan ninguna conexión, no instalan paquetes y no modifican el código. Las propuestas de MICELIO no son una validación concluida.
-
 ## 9. Fuentes y trazabilidad
 
 **Fuentes internas:** whitepaper final, §3.8/P0, §4.9 y §4.12; paquetes originales del laboratorio RF y de P0; corridas Windows, WSL y P0 reproducida enlazadas arriba. Los comandos se cotejaron con los ejecutores archivados y las rutas con el inventario de publicación `INCLUIDOS.tsv`. La revisión del README no supone acceso a la computadora del autor ni verificación del estado remoto actual.
@@ -238,5 +235,5 @@ El manual y el plan nuevos no ejecutan ninguna conexión, no instalan paquetes y
 - [Índice de PDF](docs/INDICE_PDF.md)
 - [Cierre de investigación](docs/cierre/README.md)
 - [Arquitectura MICELIO / Youden](docs/arquitectura/CIERRE_MICELIO_YOUDEN.md)
-- [Whitepaper 206 páginas](docs/whitepaper/final/edicion_2026-12-06/SENTINEL_7_206_paginas_revision_Youden.pdf)
-- [Directriz 50 páginas](docs/whitepaper/final/edicion_2026-12-06/SENTINEL_7_50_paginas_revision_Youden.pdf)
+- [Whitepaper Técnico Completo 206 páginas](docs/whitepaper/final/edicion_2026-12-06/SENTINEL_7_206_paginas_revision_Youden.pdf)
+- [Directriz Muestra 50 páginas](docs/whitepaper/final/edicion_2026-12-06/SENTINEL_7_50_paginas_revision_Youden.pdf)
