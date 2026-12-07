@@ -1,4 +1,4 @@
-# SENTINEL 2026 — Red Sub de alertamiento distribuido
+# SENTINEL 2026 — Red Sub de Alertas para prevención de Violencia de Género.
 
 **Investigación técnico-científica · Nivel 2 · Corte de evidencias: 5 de diciembre de 2026**
 
