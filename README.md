@@ -1,4 +1,4 @@
-# SENTINEL 2026 — Red Sub de Alertas para prevención de Violencia de Género.
+# SENTINEL 2026 — RED MESH SUB-GHZ CON PROCESAMIENTO EN EL BORDE PARA LA ALERTA INMEDIATA DE VIOLENCIA DE GÉNERO.
 
 **Investigación técnico-científica · Nivel 2 · Corte de evidencias: 5 de diciembre de 2026**
 
